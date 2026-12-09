@@ -53,10 +53,10 @@ class AdminLevel:
     """
 
     pcode_regex = re.compile(r"^([a-zA-Z]{2,3})(\d+)$")
-    _admin_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/abc9bb55-c389-4221-9fa8-25b1d21df415/download/global_pcodes_adm_1_2.csv"
+    _admin_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/989adbb0-40e5-4ef6-8288-c9b1d401a5d1/download/legacy_global_pcodes_adm_1_2.csv"
     admin_url = _admin_url_default
-    admin_all_pcodes_url = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/71a63c2f-ba2f-4fef-8bf9-e4259dc41610/download/global_pcodes.csv"
-    _formats_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/67d09390-c5f8-40b7-9eef-704b189f3e5a/download/global_pcode_lengths.csv"
+    admin_all_pcodes_url = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/6fccf067-63fe-44b9-bb99-ef3b57fa3218/download/legacy_global_pcodes.csv"
+    _formats_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/f3291c38-a12d-4268-bd8e-162e5cfa7f77/download/legacy_global_pcode_lengths.csv"
     formats_url = _formats_url_default
 
     def __init__(
