@@ -24,8 +24,12 @@ class TestAdminLevel:
         return fixtures_dir / "download-global-pcodes-adm-1-2.csv"
 
     @pytest.fixture(scope="function")
+    def legacy_url(self, fixtures_dir):
+        return fixtures_dir / "download-legacy-global-pcodes-adm-1-2.csv"
+
+    @pytest.fixture(scope="function")
     def formats_url(self, fixtures_dir):
-        return fixtures_dir / "download-global-pcode-lengths.csv"
+        return fixtures_dir / "download-legacy-global-pcode-lengths.csv"
 
     def test_adminlevel(self, config):
         adminone = AdminLevel(config)
@@ -456,7 +460,7 @@ class TestAdminLevel:
             False,
         )
 
-    def test_adminlevel_with_url(self, config, url, fixtures_dir):
+    def test_adminlevel_with_url(self, config, url, legacy_url, fixtures_dir):
         with (
             temp_dir(
                 "TestAdminLevelWithUrl",
@@ -506,58 +510,59 @@ class TestAdminLevel:
 
             adminone = AdminLevel(config, retriever=retriever)
             adminone.setup_from_url()
+            adminone.load_legacy_pcodes(legacy_url)
             assert adminone.get_admin_level("YEM") == 1
-            assert len(adminone.get_pcode_list()) == 1888
-            assert adminone.get_pcode_length("YEM") == 4
+            assert len(adminone.get_pcode_list()) == 3724
+            assert adminone.get_pcode_length("YEM") == 7
             assert adminone.get_pcode("YEM", "YE30", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("YEM", "YE30", parent="YEM", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             # Exact match of p-code so doesn't need parent
             assert adminone.get_pcode(
                 "YEM", "YE30", parent="Blah1", logname="test"
             ) == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("YEM", "YEM30", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("YEM", "YEM030", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("NGA", "NG015", logname="test") == (
-                "NG015",
+                "NGA.015",
                 True,
             )
             assert adminone.get_pcode("NGA", "NG15", logname="test") == (
-                "NG015",
+                "NGA.015",
                 True,
             )
             assert adminone.get_pcode("NGA", "NGA015", logname="test") == (
-                "NG015",
+                "NGA.015",
                 True,
             )
             assert adminone.get_pcode("NER", "NER004", logname="test") == (
-                "NE004",
+                "NER.004",
                 True,
             )
             assert adminone.get_pcode("NER", "NE04", logname="test") == (
-                "NE004",
+                "NER.004",
                 True,
             )
             assert adminone.get_pcode("NER", "NE004", logname="test") == (
-                "NE004",
+                "NER.004",
                 True,
             )
             assert adminone.get_pcode("ABC", "NE004", logname="test") == (
-                "NE004",
+                None,
                 True,
             )
             assert adminone.get_pcode("ABC", "NER004", logname="test") == (
@@ -590,17 +595,17 @@ class TestAdminLevel:
                 False,
             )
             assert adminone.get_pcode("YEM", "Ad Dali", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("YEM", "Ad Dal", logname="test") == (
-                "YE30",
+                "YEM.020",
                 False,
             )
             assert adminone.get_pcode(
                 "YEM", "Ad Dal", parent="YEM", logname="test"
             ) == (
-                "YE30",
+                "YEM.020",
                 False,
             )
             # Invalid parent means fuzzy matching won't match
@@ -615,11 +620,11 @@ class TestAdminLevel:
                 False,
             )
             assert adminone.get_pcode("NGA", "FCT (Abuja)", logname="test") == (
-                "NG015",
+                "NGA.015",
                 True,
             )
             assert adminone.get_pcode("UKR", "Chernihiv Oblast", logname="test") == (
-                "UA74",
+                "UKR.025",
                 False,
             )
             assert adminone.get_pcode("ZWE", "ABCDEFGH", logname="test") == (
@@ -628,11 +633,11 @@ class TestAdminLevel:
             )
             output = adminone.output_matches()
             assert output == [
-                "test - NER: Matching (pcode length conversion) NE004 to Maradi on map",
-                "test - NGA: Matching (pcode length conversion) NG015 to Federal Capital Territory on map",
+                "test - NER: Matching (pcode length conversion) NER.004 to Maradi on map",
+                "test - NGA: Matching (pcode length conversion) NGA.015 to Federal Capital Territory on map",
                 "test - UKR: Matching (substring) Chernihiv Oblast to Chernihivska on map",
                 "test - YEM: Matching (substring) Ad Dal to Ad Dali' on map",
-                "test - YEM: Matching (pcode length conversion) YE30 to Ad Dali' on map",
+                "test - YEM: Matching (pcode length conversion) YEM.020 to Ad Dali' on map",
             ]
             output = adminone.output_ignored()
             assert output == [
@@ -648,7 +653,9 @@ class TestAdminLevel:
                 "test - YEM: Could not find Blah2 in map names!",
             ]
 
-    def test_adminlevel_pcode_formats(self, config, url, formats_url, fixtures_dir):
+    def test_adminlevel_pcode_formats(
+        self, config, url, legacy_url, formats_url, fixtures_dir
+    ):
         with (
             temp_dir(
                 "TestAdminLevelPCodeFormats",
@@ -667,42 +674,45 @@ class TestAdminLevel:
             )
             adminone = AdminLevel(config, retriever=retriever)
             adminone.setup_from_url(admin_url=url)
-            adminone.load_pcode_formats(formats_url=formats_url)
+            adminone.load_legacy_pcodes(legacy_url=legacy_url)
+            adminone.load_legacy_pcode_formats(legacy_formats_url=formats_url)
+            with pytest.warns(DeprecationWarning, match="load_pcode_formats"):
+                adminone.load_pcode_formats(formats_url=formats_url)
             assert adminone.convert_admin_pcode_length("YEM", "YEME123") is None
             assert adminone.get_pcode("YEM", "YE30", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("YEM", "YEM30", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("YEM", "YEM030", logname="test") == (
-                "YE30",
+                "YEM.020",
                 True,
             )
             assert adminone.get_pcode("NGA", "NG015", logname="test") == (
-                "NG015",
+                "NGA.015",
                 True,
             )
             assert adminone.get_pcode("NGA", "NG15", logname="test") == (
-                "NG015",
+                "NGA.015",
                 True,
             )
             assert adminone.get_pcode("NGA", "NGA015", logname="test") == (
-                "NG015",
+                "NGA.015",
                 True,
             )
             assert adminone.get_pcode("NER", "NE004", logname="test") == (
-                "NE004",
+                "NER.004",
                 True,
             )
             assert adminone.get_pcode("NER", "NE04", logname="test") == (
-                "NE004",
+                "NER.004",
                 True,
             )
             assert adminone.get_pcode("NER", "NER004", logname="test") == (
-                "NE004",
+                "NER.004",
                 True,
             )
             assert adminone.get_pcode("ABC", "NER004", logname="test") == (
@@ -712,61 +722,62 @@ class TestAdminLevel:
 
             admintwo = AdminLevel(config, admin_level=2, retriever=retriever)
             admintwo.setup_from_url(admin_url=url)
-            assert admintwo.pcode_to_parent["YE3001"] == "YE30"
+            admintwo.load_legacy_pcodes(legacy_url=legacy_url)
+            assert admintwo.pcode_to_parent["YEM.020.001"] == "YEM.020"
             assert admintwo.get_pcode("YEM", "YE03001", logname="test") == (
                 None,
                 True,
             )
 
-            admintwo.load_pcode_formats(formats_url=formats_url)
+            admintwo.load_legacy_pcode_formats(legacy_formats_url=formats_url)
             assert admintwo.get_pcode("YEM", "YE3001", logname="test") == (
-                "YE3001",
+                "YEM.020.001",
                 True,
             )
             assert admintwo.get_pcode("YEM", "YEM3001", logname="test") == (
-                "YE3001",
+                "YEM.020.001",
                 True,
             )
             assert admintwo.get_pcode(
                 "YEM", "YEM3001", parent="Blah", logname="test"
             ) == (
-                "YE3001",
+                "YEM.020.001",
                 True,
             )
             assert admintwo.get_pcode("YEM", "YEM03001", logname="test") == (
-                "YE3001",
+                "YEM.020.001",
                 True,
             )
             assert admintwo.get_pcode("YEM", "YE301", logname="test") == (
-                "YE3001",
+                "YEM.020.001",
                 True,
             )
             assert admintwo.get_pcode("YEM", "YEM30001", logname="test") == (
-                "YE3001",
+                "YEM.020.001",
                 True,
             )
             assert admintwo.get_pcode("YEM", "YEM030001", logname="test") == (
-                "YE3001",
+                "YEM.020.001",
                 True,
             )
             assert admintwo.get_pcode("NGA", "NG015001", logname="test") == (
-                "NG015001",
+                "NGA.015.001",
                 True,
             )
             assert admintwo.get_pcode("NGA", "NG15001", logname="test") == (
-                "NG015001",
+                "NGA.015.001",
                 True,
             )
             assert admintwo.get_pcode("NGA", "NGA015001", logname="test") == (
-                "NG015001",
+                "NGA.015.001",
                 True,
             )
             assert admintwo.get_pcode("NGA", "NG1501", logname="test") == (
-                "NG015001",
+                "NGA.015.001",
                 True,
             )
             assert admintwo.get_pcode("NGA", "NG3614", logname="test") == (
-                "NG036014",
+                "NGA.036.014",
                 True,
             )
             # Algorithm inserts 0 to make NG001501 and hence fails (NG001 is in any
@@ -785,11 +796,11 @@ class TestAdminLevel:
                 True,
             )
             assert admintwo.get_pcode("NER", "NER004009", logname="test") == (
-                "NE004009",
+                "NER.004.009",
                 True,
             )
             assert admintwo.get_pcode("NER", "NE04009", logname="test") == (
-                "NE004009",
+                "NER.004.009",
                 True,
             )
             # Algorithm inserts 0 to make NER000409 and hence fails (it has no
@@ -800,16 +811,16 @@ class TestAdminLevel:
             )
 
             assert admintwo.get_pcode("DZA", "DZ009009", logname="test") == (
-                "DZ009009",
+                None,
                 True,
             )
             assert admintwo.get_pcode("DZA", "DZ0090009", logname="test") == (
-                "DZ009009",
+                None,
                 True,
             )
 
             assert admintwo.get_pcode("COL", "CO08849", logname="test") == (
-                "CO08849",
+                "COL.002.023",
                 True,
             )
             # Algorithm removes 0 to make CO80849 and hence fails (it has no
@@ -830,7 +841,7 @@ class TestAdminLevel:
             # is not a valid admin1 (NER000) so the algorithm tries adding
             # the 0 prefix at the admin2 level instead and hence succeeds
             assert admintwo.get_pcode("NER", "NE00409", logname="test") == (
-                "NE004009",
+                "NER.004.009",
                 True,
             )
             # we don't use the parent because it could have a pcode length issue
@@ -838,31 +849,199 @@ class TestAdminLevel:
             assert admintwo.get_pcode(
                 "NER", "NE00409", parent="blah", logname="test"
             ) == (
-                "NE004009",
+                "NER.004.009",
                 True,
             )
             # The lookup in admin1 reveals that removing the 0 prefix from the
             # admin1 is not a valid admin1 (CO80849) so the algorithm tries
             # removing the 0 prefix at the admin2 level instead and hence succeeds
             assert admintwo.get_pcode("COL", "CO080849", logname="test") == (
-                "CO08849",
+                "COL.002.023",
                 True,
             )
 
-            admintwo.set_parent_admins([adminone.pcodes])
-            assert admintwo.get_pcode("YEM", "YEM03001", logname="test") == (
-                "YE3001",
+            # a parent with no legacy p-codes loaded still disambiguates using
+            # the Legacy P-Code column of its current data
+            parent = AdminLevel(config, retriever=retriever)
+            parent.setup_from_url(admin_url=url)
+            admintwo.set_parent_admins_from_adminlevels([parent])
+            assert admintwo.get_pcode("COL", "CO080849", logname="test") == (
+                "COL.002.023",
                 True,
             )
-            assert admintwo.get_pcode("NGA", "NG1501", logname="test") == (
-                "NG015001",
+
+    def test_adminlevel_new_pcodes(
+        self, config, url, legacy_url, formats_url, fixtures_dir
+    ):
+        with (
+            temp_dir(
+                "TestAdminLevelPCodeFormats",
+                delete_on_success=True,
+                delete_on_failure=False,
+            ) as tempdir,
+            Download(user_agent="test") as downloader,
+        ):
+            retriever = Retrieve(
+                downloader,
+                tempdir,
+                fixtures_dir,
+                tempdir,
+                save=False,
+                use_saved=True,
+            )
+            adminone = AdminLevel(config, retriever=retriever)
+            adminone.setup_from_url(admin_url=url)
+            adminone.load_legacy_pcodes(legacy_url=legacy_url)
+            adminone.load_legacy_pcode_formats(legacy_formats_url=formats_url)
+            assert adminone.convert_admin_pcode_length("YEM", "YEME123") is None
+            # new p-codes, dotted or not
+            assert adminone.get_pcode("YEM", "YEM.020") == ("YEM.020", True)
+            assert adminone.get_pcode("YEM", "yem.020") == ("YEM.020", True)
+            # a p-code of another country is not a match
+            assert adminone.get_pcode("AFG", "YEM.020") == (None, True)
+            # undotted new p-codes are read structurally only without legacy p-codes
+            newonly = AdminLevel(config, retriever=retriever)
+            newonly.setup_from_url(admin_url=url)
+            assert newonly.get_pcode("YEM", "YEM020") == ("YEM.020", True)
+            # with legacy p-codes loaded they are tried as legacy first (YE20)
+            assert adminone.get_pcode("YEM", "YEM020") == ("YEM.010", True)
+            assert adminone.get_pcode("YEM", "YEM.020") == ("YEM.020", True)
+            assert adminone.get_pcode("YEM", "YEM.999") == (None, True)
+            # length repair needs only formats, using the Legacy P-Code column
+            formatsonly = AdminLevel(config, retriever=retriever)
+            formatsonly.setup_from_url(admin_url=url)
+            formatsonly.load_legacy_pcode_formats(legacy_formats_url=formats_url)
+            for name in ("YE30", "YEM30", "YEM030", "ye30"):
+                assert formatsonly.get_pcode("YEM", name) == ("YEM.020", True)
+            # legacy p-codes including different zero padding and country code
+            for name in ("YE30", "YEM30", "YEM030", "ye30"):
+                assert adminone.get_pcode("YEM", name) == ("YEM.020", True)
+            assert adminone.get_pcode("NGA", "NG15", logname="test") == (
+                "NGA.015",
                 True,
             )
-            assert admintwo.get_pcode("JAM", "JM10001", logname="test") == (
-                "JM1001",
+            assert adminone.get_pcode("NER", "NER004") == ("NER.004", True)
+            assert adminone.get_pcode("ABC", "NER004") == (None, True)
+            # a legacy mapping value resolves to the new p-code and an unknown
+            # one is ignored instead of raising KeyError
+            mapped = AdminLevel(
+                {
+                    "admin_name_mappings": {
+                        "YEM|Dali": "YE30",
+                        "YEM|Nowhere": "YE99",
+                    }
+                },
+                retriever=retriever,
+            )
+            mapped.setup_from_url(admin_url=url)
+            assert mapped.get_pcode("YEM", "Dali") == ("YEM.020", True)
+            assert mapped.get_pcode("YEM", "Nowhere", fuzzy_match=False) == (
+                None,
                 True,
             )
-            assert admintwo.get_pcode("JAM", "JAM10001", logname="test") == (
-                "JM1001",
-                True,
+
+            admintwo = AdminLevel(config, admin_level=2, retriever=retriever)
+            admintwo.setup_from_url(admin_url=url)
+            admintwo.load_legacy_pcodes(legacy_url=legacy_url)
+            admintwo.load_legacy_pcode_formats(legacy_formats_url=formats_url)
+            assert admintwo.pcode_to_parent["YEM.020.001"] == "YEM.020"
+            assert admintwo.get_pcode("NGA", "NGA.015.001") == ("NGA.015.001", True)
+            assert admintwo.get_pcode("NGA", "NGA015001") == ("NGA.015.001", True)
+            assert admintwo.get_pcode("NGA", "NG015001") == ("NGA.015.001", True)
+            # structural normalisation of new codes
+            assert admintwo.get_pcode("NGA", "NGA.15.1") == ("NGA.015.001", True)
+            assert admintwo.get_pcode("NGA", "nga015001") == ("NGA.015.001", True)
+            assert admintwo.get_pcode("NGA", "NGA.015.999") == (None, True)
+            assert admintwo.get_pcode("NGA", "NGA.015.001.001") == (None, True)
+            assert admintwo.get_pcode("NGA", "NGA01500") == (None, True)
+            # exact legacy code wins over the structural reading of the same string
+            assert admintwo.get_pcode("MMR", "MMR015006") == ("MMR.015.004", True)
+            assert admintwo.convert_admin_pcode_length("MMR", "MMR015006") == (
+                "MMR.015.004"
             )
+            assert admintwo.get_pcode("MMR", "MMR.015.006") == ("MMR.015.006", True)
+            # a legacy code missing from the Legacy P-Code column cannot be translated
+            assert admintwo.get_pcode("DZA", "DZ009009") == (None, True)
+            assert admintwo.get_pcode("YEM", "YE3001") == ("YEM.020.001", True)
+
+            # legacy codes that are blank, placeholders or ambiguous are not mapped
+            adminone.setup_from_iterable(
+                [
+                    {
+                        "Location": "XYZ",
+                        "Admin Level": "1",
+                        "P-Code": "XYZ.001",
+                        "Legacy P-Code": "XY1",
+                        "Name": "A",
+                    },
+                    {
+                        "Location": "XYZ",
+                        "Admin Level": "1",
+                        "P-Code": "XYZ.002",
+                        "Legacy P-Code": "XY1",
+                        "Name": "B",
+                    },
+                    {
+                        "Location": "XYZ",
+                        "Admin Level": "1",
+                        "P-Code": "XYZ.003",
+                        "Legacy P-Code": "1_11",
+                        "Name": "C",
+                    },
+                    {
+                        "Location": "XYZ",
+                        "Admin Level": "1",
+                        "P-Code": "XYZ.004",
+                        "Legacy P-Code": "",
+                        "Name": "D",
+                    },
+                ]
+            )
+            assert adminone.get_pcode_from_legacy("XYZ", "XY1") is None
+            assert adminone.get_pcode_from_legacy("XYZ", "1_11") is None
+            assert adminone.get_pcode("XYZ", "XY1", fuzzy_match=False) == (None, True)
+
+    def test_new_pcode_regex_no_backtracking(self, config):
+        adminone = AdminLevel(config)
+        assert adminone.convert_new_pcode("AFG", "AFG" + "1" * 60 + "x") is None
+
+    def test_load_legacy_pcodes_idempotent(self, config):
+        adminone = AdminLevel(config)
+        rows = [{"Location": "AFG", "Admin Level": "1", "P-Code": "AF01"}]
+        adminone.load_legacy_pcodes_from_iterable(rows)
+        adminone.load_legacy_pcodes_from_iterable(rows)
+        assert adminone.legacy_pcodes == ["AF01"]
+
+    def test_load_legacy_pcode_formats_resets_repair_index(self, config):
+        adminone = AdminLevel(config)
+        adminone._get_repair_index()
+        assert adminone._repair_index is not None
+        adminone.load_legacy_pcode_formats_from_iterable(
+            [
+                {
+                    "Location": "AFG",
+                    "Country Length": "2",
+                    "Admin 1 Length": "2",
+                    "Admin 2 Length": "",
+                    "Admin 3 Length": "",
+                }
+            ]
+        )
+        assert adminone._repair_index is None
+
+    def test_get_parent_pcodes_per_country(self, config):
+        parent = AdminLevel(config)
+        # current p-codes for AFG and NER, legacy p-codes for AFG only
+        parent.pcode_to_iso3 = {"AFG.1": "AFG", "NER.1": "NER", "NER.2": "NER"}
+        parent.load_legacy_pcodes_from_iterable(
+            [{"Location": "AFG", "Admin Level": "1", "P-Code": "AF01"}]
+        )
+        child = AdminLevel(config)
+        child.set_parent_admins_from_adminlevels([parent])
+        # legacy p-codes for the country take precedence
+        assert child._get_parent_pcodes(0, "AFG") == {"AF01"}
+        # no legacy p-codes for NER, so current p-codes are used (check not skipped)
+        assert child._get_parent_pcodes(0, "NER") == {"NER.1", "NER.2"}
+        # no p-codes at all for the country, or no such parent: no check
+        assert child._get_parent_pcodes(0, "COL") is None
+        assert child._get_parent_pcodes(1, "AFG") is None

@@ -42,6 +42,20 @@ The code for the library is [here](https://github.com/OCHA-DAP/hdx-python-countr
 The library has detailed API documentation which can be found in the menu at the top.
 
 ## Breaking Changes
+*load_pcode_formats* is deprecated, use *load_legacy_pcode_formats*.
+*set_parent_admins* has been removed, use *set_parent_admins_from_adminlevels*.
+
+The global p-codes dataset on HDX now uses dotted p-codes (eg. "COD.011.001.002")
+with a "Legacy P-Code" column (eg. "CD510102"), so AdminLevel returns the new
+p-codes when set up from it (see docs/decisions/0006). New p-codes have a fixed
+format so are standardised structurally (eg. "COD011001002" or "COD.11.1.2" ->
+"COD.011.001.002"). Legacy p-codes in *admin_name_mappings* values and in input
+names are translated using the Legacy P-Code column, which does not cover every
+legacy p-code, and untranslatable ones do not match. Legacy p-code length
+repair now needs the legacy p-codes and formats (see *load_legacy_pcodes* and
+*load_legacy_pcode_formats*). Parent p-codes and *admin_name_mappings* keys such as
+"AF01|MAPPING" must use the new p-codes.
+
 From 4.2.6, Python 3.11 or later and HDX Python Utilities 4.2.5 or later are required.
 
 From 4.2.4, the AdminLevel matcher parameter is removed and HDX Python Utilities
@@ -216,21 +230,24 @@ Examples of usage:
     adminlevel.get_pcode("KHM", "Kampot & Kep")  # returns (None, False)
     admintwo.get_pcode("VEN", "Falcón, Acosta", parent="VE11")  # returns ("VE1101", False)
 
-There is basic admin 1 p-code length conversion by default. A more advanced
-p-code length conversion can be activated by calling *load_pcode_formats*
-which takes a URL that defaults to a resource in the global p-codes dataset on
-HDX:
+New format p-codes are standardised structurally without any extra data.
+Legacy p-codes can be repaired and translated to new p-codes (eg. "NG15" ->
+"NGA.015") by loading the legacy p-codes with *load_legacy_pcodes* and
+optionally the legacy p-code formats with *load_legacy_pcode_formats*. Both take a URL
+that defaults to a legacy resource in the global p-codes dataset on HDX. Without
+the formats, only basic admin 1 length conversion is done:
 
-    admintwo.load_pcode_formats()
-    admintwo.get_pcode("YEM", "YEM30001")  # returns ("YE3001", True)
+    admintwo.load_legacy_pcodes()
+    admintwo.load_legacy_pcode_formats()
+    admintwo.get_pcode("YEM", "YEM.020.001")  # returns ("YEM.020.001", True)
+    admintwo.get_pcode("YEM", "YEM020001")  # returns ("YEM.020.001", True)
+    admintwo.get_pcode("YEM", "YEM30001")  # legacy p-code, returns ("YEM.020.001", True)
 
-The length conversion can be further enhanced by supplying either parent
-AdminLevel objects in a list or lists of p-codes per parent admin level:
+The legacy length repair can be further enhanced by supplying parent
+AdminLevel objects in a list:
 
     admintwo.set_parent_admins_from_adminlevels([adminone])
-    admintwo.get_pcode("NER", "NE00409")  # returns ("NER004009", True)
-    admintwo.set_parent_admins([adminone.pcodes])
-    admintwo.get_pcode("NER", "NE00409")  # returns ("NER004009", True)
+    admintwo.get_pcode("NER", "NE00409")  # returns ("NER.004.009", True)
 
 ## Currencies
 
