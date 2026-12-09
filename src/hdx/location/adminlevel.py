@@ -1,8 +1,9 @@
 import logging
 import re
+import warnings
 from collections.abc import Iterable, Sequence
 from pathlib import Path
-from typing import Any
+from typing import Any, NamedTuple
 
 from hdx.utilities.dictandlist import dict_of_sets_add
 from hdx.utilities.matching import (
@@ -16,6 +17,16 @@ from hdx.utilities.text import normalise
 from hdx.location.country import Country
 
 logger = logging.getLogger(__name__)
+
+
+class _RepairIndex(NamedTuple):
+    """P-codes that legacy p-code length repair is made against."""
+
+    pcodes: set[str]
+    lengths: dict[str, int]  # p-code length by country
+    zeroes: dict[str, set[int]]  # positions of zeroes in p-codes by country
+    legacy: set[str]  # legacy p-codes (empty if none known)
+    parent_check: dict[str, set[str]]  # p-codes by country for parent checks
 
 
 class AdminLevel:
@@ -53,11 +64,16 @@ class AdminLevel:
     """
 
     pcode_regex = re.compile(r"^([a-zA-Z]{2,3})(\d+)$")
+    pcode_dotted_regex = re.compile(r"^([a-zA-Z]{3})((?:\.\d+)+)$")
+    new_pcode_regex = re.compile(r"^([a-zA-Z]{3})(\.?\d+(?:\.\d+)*)$")
     _admin_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/abc9bb55-c389-4221-9fa8-25b1d21df415/download/global_pcodes_adm_1_2.csv"
     admin_url = _admin_url_default
     admin_all_pcodes_url = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/71a63c2f-ba2f-4fef-8bf9-e4259dc41610/download/global_pcodes.csv"
-    _formats_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/67d09390-c5f8-40b7-9eef-704b189f3e5a/download/global_pcode_lengths.csv"
-    formats_url = _formats_url_default
+    _legacy_admin_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/989adbb0-40e5-4ef6-8288-c9b1d401a5d1/download/legacy_global_pcodes_adm_1_2.csv"
+    legacy_admin_url = _legacy_admin_url_default
+    legacy_admin_all_pcodes_url = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/6fccf067-63fe-44b9-bb99-ef3b57fa3218/download/legacy_global_pcodes.csv"
+    _legacy_formats_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/f3291c38-a12d-4268-bd8e-162e5cfa7f77/download/legacy_global_pcode_lengths.csv"
+    legacy_formats_url = _legacy_formats_url_default
 
     def __init__(
         self,
@@ -74,7 +90,6 @@ class AdminLevel:
         self._admin_name_replacements = admin_config.get("admin_name_replacements", {})
         self._admin_fuzzy_dont = admin_config.get("admin_fuzzy_dont", [])
         self._use_parent = False
-        self._zeroes = {}
         self._parent_admins = []
         self._matcher = RapidFuzzMatcher(RapidFuzzMatcher.place_name_scorer)
         self.init_matches_errors()
@@ -88,11 +103,18 @@ class AdminLevel:
         self.pcode_to_parent = {}
         self.parent_pcode_to_name = {}
         self.pcode_formats = {}
+        self.legacy_to_pcode = {}
+        self._legacy_ambiguous = set()
+        self._legacy_pcode_to_iso3 = {}
+        self._legacy_loaded = False
+        self._repair_index = None
 
     @classmethod
     def looks_like_pcode(cls, string: str) -> bool:
         """Check if a string looks like a p-code using regex matching of format.
-        Checks for 2 or 3 letter country iso code at start and then numbers.
+        Checks for 2 or 3 letter country iso code at start and then numbers
+        (legacy format eg. AF0101) or a 3 letter country iso code and dot
+        separated numbers (eg. AFG.001.001).
 
         Args:
             string: String to check
@@ -100,7 +122,9 @@ class AdminLevel:
         Returns:
             Whether string looks like a p-code
         """
-        return bool(cls.pcode_regex.match(string))
+        return bool(
+            cls.pcode_regex.match(string) or cls.pcode_dotted_regex.match(string)
+        )
 
     @classmethod
     def set_default_admin_url(cls, admin_url: str | None = None) -> None:
@@ -132,6 +156,7 @@ class AdminLevel:
         Returns:
             None
         """
+        self._repair_index = None
         if countryiso3s:
             countryiso3s = [countryiso3.upper() for countryiso3 in countryiso3s]
         iterator = iter(iterable)
@@ -157,6 +182,9 @@ class AdminLevel:
                 adm_name = ""
             self.pcode_to_name[pcode] = adm_name
             self.pcode_to_iso3[pcode] = countryiso3
+            if "." not in pcode:
+                self._legacy_pcode_to_iso3[pcode] = countryiso3
+            self._add_legacy_pcode(countryiso3, row.get("Legacy P-Code"), pcode)
             if not adm_name:
                 logger.error(f"Admin name is blank for pcode {pcode} of {countryiso3}!")
                 return
@@ -179,6 +207,54 @@ class AdminLevel:
         process_row(row)
         for row in iterator:
             process_row(row)
+
+    def _add_legacy_pcode(
+        self, countryiso3: str, legacy_pcode: str | None, pcode: str
+    ) -> None:
+        """Record the mapping from a legacy p-code to the current p-code
+        (see docs/decisions/0006). Blank or placeholder legacy codes are
+        ignored and legacy codes shared by more than one p-code in a country
+        are ambiguous so are never resolved.
+        """
+        if not legacy_pcode:
+            return
+        legacy_pcode = legacy_pcode.strip().upper()
+        if not self.pcode_regex.match(legacy_pcode) or legacy_pcode == pcode:
+            return
+        country_map = self.legacy_to_pcode.setdefault(countryiso3, {})
+        existing = country_map.get(legacy_pcode)
+        if existing is not None and existing != pcode:
+            self._legacy_ambiguous.add((countryiso3, legacy_pcode))
+            logger.warning(
+                f"Legacy p-code {legacy_pcode} of {countryiso3} is ambiguous: "
+                f"{existing}, {pcode}"
+            )
+            return
+        country_map[legacy_pcode] = pcode
+        self._legacy_pcode_to_iso3[legacy_pcode] = countryiso3
+
+    def get_pcode_from_legacy(self, countryiso3: str, legacy_pcode: str) -> str | None:
+        """Get the current p-code for a legacy p-code (eg. CD510102 ->
+        COD.011.001.002).
+
+        Args:
+            countryiso3: ISO3 country code
+            legacy_pcode: Legacy P code
+
+        Returns:
+            Current P code or None if unknown or ambiguous
+        """
+        legacy_pcode = legacy_pcode.upper()
+        if (countryiso3, legacy_pcode) in self._legacy_ambiguous:
+            return None
+        return self.legacy_to_pcode.get(countryiso3, {}).get(legacy_pcode)
+
+    def _resolve_pcode(self, countryiso3: str, pcode: str) -> str | None:
+        """Return pcode if it is a known p-code of the country, otherwise
+        its current p-code if it is a legacy p-code, otherwise None."""
+        if self.pcode_to_iso3.get(pcode) == countryiso3:
+            return pcode
+        return self.get_pcode_from_legacy(countryiso3, pcode)
 
     def setup_from_url(
         self,
@@ -205,9 +281,67 @@ class AdminLevel:
         _, iterator = self._retriever.get_tabular_rows(admin_url, dict_form=True)
         self.setup_from_iterable(iterator, countryiso3s)
 
-    def load_pcode_formats_from_iterable(self, iterable: Iterable) -> None:
+    def load_legacy_pcodes_from_iterable(
+        self,
+        iterable: Iterable[dict],
+        countryiso3s: Sequence[str] | None = None,
+    ) -> None:
         """
-        Load p-code formats from an Iterable such as an Iterator or Sequence
+        Load legacy (pre dotted format) p-codes of this admin level from an
+        Iterable such as an Iterator or Sequence. They are used to repair the
+        length of legacy p-codes (see docs/decisions/0006) and are translated
+        to current p-codes using the Legacy P-Code column of the current data
+        (so setup_from_url or setup_from_iterable must also be called).
+
+        Args:
+            iterable: Iterable such as an Iterator or Sequence
+            countryiso3s: Countries to read. Defaults to None (all).
+
+        Returns:
+            None
+        """
+        if countryiso3s:
+            countryiso3s = [countryiso3.upper() for countryiso3 in countryiso3s]
+        for row in iterable:
+            admin_level = row.get("Admin Level")
+            if admin_level and int(admin_level) != self.admin_level:
+                continue
+            countryiso3 = row["Location"].upper()
+            if countryiso3s and countryiso3 not in countryiso3s:
+                continue
+            pcode = row["P-Code"].upper()
+            self._legacy_pcode_to_iso3[pcode] = countryiso3
+        self._legacy_loaded = True
+        self._repair_index = None
+
+    def load_legacy_pcodes(
+        self,
+        legacy_url: Path | str | None = None,
+        countryiso3s: Sequence[str] | None = None,
+    ) -> None:
+        """
+        Load legacy p-codes from a URL. Defaults to the legacy global p-codes
+        dataset resources on HDX.
+
+        Args:
+            legacy_url: URL from which to load data. Defaults to legacy global p-codes.
+            countryiso3s: Countries to read. Defaults to None (all).
+
+        Returns:
+            None
+        """
+        if not self._retriever:
+            raise ValueError(
+                "AdminLevel must be constructed with a valid Retrieve object to use this method!"
+            )
+        if not legacy_url:
+            legacy_url = self.legacy_admin_url
+        _, iterator = self._retriever.get_tabular_rows(legacy_url, dict_form=True)
+        self.load_legacy_pcodes_from_iterable(iterator, countryiso3s)
+
+    def load_legacy_pcode_formats_from_iterable(self, iterable: Iterable) -> None:
+        """
+        Load legacy p-code formats from an Iterable such as an Iterator or Sequence
 
         Args:
             iterable: Iterable such as an Iterator or Sequence
@@ -223,18 +357,37 @@ class AdminLevel:
                     break
                 pcode_format.append(int(length))
             self.pcode_formats[row["Location"]] = pcode_format
+        self._repair_index = None
 
-        for pcode in self.pcodes:
-            countryiso3 = self.pcode_to_iso3[pcode]
-            for x in re.finditer("0", pcode):
-                dict_of_sets_add(self._zeroes, countryiso3, x.start())
+    def load_pcode_formats_from_iterable(self, iterable: Iterable) -> None:
+        """Deprecated: use load_legacy_pcode_formats_from_iterable."""
+        warnings.warn(
+            "load_pcode_formats_from_iterable is deprecated, use "
+            "load_legacy_pcode_formats_from_iterable",
+            DeprecationWarning,
+            stacklevel=2,
+        )
+        self.load_legacy_pcode_formats_from_iterable(iterable)
 
     def load_pcode_formats(self, formats_url: Path | str | None = None) -> None:
+        """Deprecated: use load_legacy_pcode_formats."""
+        warnings.warn(
+            "load_pcode_formats is deprecated, use load_legacy_pcode_formats",
+            DeprecationWarning,
+            stacklevel=2,
+        )
+        self.load_legacy_pcode_formats(formats_url)
+
+    def load_legacy_pcode_formats(
+        self, legacy_formats_url: Path | str | None = None
+    ) -> None:
         """
-        Load p-code formats from a URL. Defaults to global p-codes dataset on HDX.
+        Load legacy p-code formats from a URL. Defaults to the legacy global
+        p-code lengths resource on HDX. Current p-codes have a fixed format so
+        these are only used to repair the length of legacy p-codes.
 
         Args:
-            formats_url: URL from which to load data. Defaults to global p-codes dataset.
+            legacy_formats_url: URL from which to load data. Defaults to legacy p-code lengths.
 
         Returns:
             None
@@ -243,22 +396,12 @@ class AdminLevel:
             raise ValueError(
                 "AdminLevel must be constructed with a valid Retrieve object to use this method!"
             )
-        if not formats_url:
-            formats_url = self.formats_url
-        _, iterator = self._retriever.get_tabular_rows(formats_url, dict_form=True)
-        self.load_pcode_formats_from_iterable(iterator)
-
-    def set_parent_admins(self, parent_admins: list[list]) -> None:
-        """
-        Set parent admins
-
-        Args:
-            parent_admins: List of P-codes per parent admin
-
-        Returns:
-            None
-        """
-        self._parent_admins = parent_admins
+        if not legacy_formats_url:
+            legacy_formats_url = self.legacy_formats_url
+        _, iterator = self._retriever.get_tabular_rows(
+            legacy_formats_url, dict_form=True
+        )
+        self.load_legacy_pcode_formats_from_iterable(iterator)
 
     def set_parent_admins_from_adminlevels(
         self, adminlevels: list["AdminLevel"]
@@ -272,7 +415,18 @@ class AdminLevel:
         Returns:
             None
         """
-        self._parent_admins = [adminlevel.pcodes for adminlevel in adminlevels]
+        self._parent_admins = list(adminlevels)
+
+    def _get_parent_pcodes(self, index: int, countryiso3: str) -> set[str] | None:
+        """Get the p-codes of the country's parent at index that repair is
+        checked against, resolved at call time. These are the parent's legacy
+        p-codes if it has any for the country, otherwise its current p-codes.
+        Returns None if there is no such parent or it has no p-codes for the
+        country, in which case no parent check is made."""
+        if index >= len(self._parent_admins):
+            return None
+        parent_check = self._parent_admins[index]._get_repair_index().parent_check
+        return parent_check.get(countryiso3) or None
 
     def get_pcode_list(self) -> list[str]:
         """Get list of all pcodes
@@ -317,11 +471,95 @@ class AdminLevel:
         self._ignored = set()
         self._errors = set()
 
+    @property
+    def legacy_pcodes(self) -> list[str]:
+        """Known legacy p-codes: those loaded, those in the Legacy P-Code
+        column of the current data and any current p-codes that are themselves
+        legacy format."""
+        return list(self._legacy_pcode_to_iso3)
+
+    def _get_repair_index(self) -> _RepairIndex:
+        """Index of the legacy p-codes that length repair is made against.
+        Unless legacy p-codes or formats are loaded, the basic admin 1 length
+        conversion is made against the p-codes."""
+        if self._repair_index is None:
+            legacy = set(self._legacy_pcode_to_iso3)
+            pcode_to_iso3 = (
+                self._legacy_pcode_to_iso3
+                if self._legacy_loaded or self.pcode_formats
+                else None
+            ) or self.pcode_to_iso3
+            lengths = {}
+            zeroes = {}
+            for pcode, countryiso3 in pcode_to_iso3.items():
+                lengths[countryiso3] = len(pcode)
+                for x in re.finditer("0", pcode):
+                    dict_of_sets_add(zeroes, countryiso3, x.start())
+            parent_check = {}
+            for source in (self.pcode_to_iso3, self._legacy_pcode_to_iso3):
+                # legacy p-codes replace current ones for the countries they cover
+                by_country = {}
+                for pcode, countryiso3 in source.items():
+                    dict_of_sets_add(by_country, countryiso3, pcode)
+                parent_check.update(by_country)
+            self._repair_index = _RepairIndex(
+                set(pcode_to_iso3), lengths, zeroes, legacy, parent_check
+            )
+        return self._repair_index
+
+    def _repair_match(
+        self, countryiso3: str, repaired: str, method: str, logname: str | None
+    ) -> str | None:
+        """Translate a repaired legacy p-code to a current p-code and log it."""
+        if repaired not in self._get_repair_index().pcodes:
+            return None
+        pcode = self._resolve_pcode(countryiso3, repaired)
+        if not pcode:
+            return None
+        if logname:
+            self._matches.add(
+                (logname, countryiso3, pcode, self.pcode_to_name[pcode], method)
+            )
+        return pcode
+
+    def convert_new_pcode(self, countryiso3: str, pcode: str) -> str | None:
+        """Standardise a current format p-code (eg. COD.011.001.002) which
+        has a 3 letter country code and groups of 3 digits: set upper case,
+        insert dots and pad short groups (COD011001002, COD.11.1.2). Returns
+        None if the result is not a p-code of the country.
+
+        Args:
+            countryiso3: ISO3 country code
+            pcode: P code to standardise
+
+        Returns:
+            Matched P code or None if no match
+        """
+        match = self.new_pcode_regex.match(pcode)
+        if not match:
+            return None
+        iso3, digits = match.groups()
+        iso3 = iso3.upper()
+        if "." in digits:
+            groups = digits.lstrip(".").split(".")
+        elif len(digits) % 3 == 0:
+            groups = [digits[i : i + 3] for i in range(0, len(digits), 3)]
+        else:
+            return None
+        new_pcode = ".".join([iso3] + [group.zfill(3) for group in groups])
+        if self.pcode_to_iso3.get(new_pcode) == countryiso3:
+            return new_pcode
+        return None
+
     def convert_admin_pcode_length(
         self, countryiso3: str, pcode: str, **kwargs: Any
     ) -> str | None:
-        """Standardise pcode length by country and match to an internal pcode.
-        Requires that p-code formats be loaded (eg. using load_pcode_formats)
+        """Standardise pcode length by country and match to a current pcode.
+        An exact legacy p-code is translated first, then the legacy length is
+        repaired and the result translated (requires that legacy p-codes and
+        formats be loaded eg. using load_legacy_pcodes and load_legacy_pcode_formats),
+        and finally a current format p-code is standardised structurally (see
+        convert_new_pcode).
 
         Args:
             countryiso3: ISO3 country code
@@ -334,10 +572,33 @@ class AdminLevel:
             Matched P code or None if no match
         """
         logname = kwargs.get("logname")
+        pcode = pcode.upper()
+        # Legacy first: an input that looks like a legacy p-code (exact, then
+        # length repaired) is far more likely to be one than an undotted new
+        # p-code, eg. MMR015006 is legacy for MMR.015.004 but reads
+        # structurally as MMR.015.006
+        legacy_match = self.get_pcode_from_legacy(countryiso3, pcode)
+        if legacy_match:
+            return legacy_match
+        if "." not in pcode:
+            legacy_match = self._repair_legacy_pcode_length(countryiso3, pcode, logname)
+            if legacy_match:
+                return legacy_match
+        return self.convert_new_pcode(countryiso3, pcode)
+
+    def _repair_legacy_pcode_length(
+        self, countryiso3: str, pcode: str, logname: str | None
+    ) -> str | None:
+        """Repair the length of a legacy p-code and translate it to a current
+        p-code."""
         match = self.pcode_regex.match(pcode)
         if not match:
             return None
+        zeroes = self._get_repair_index().zeroes.get(countryiso3, set())
         pcode_format = self.pcode_formats.get(countryiso3)
+        if pcode_format and len(pcode_format) <= self.admin_level:
+            # legacy format has fewer admin levels than this AdminLevel
+            return None
         if not pcode_format:
             if self.get_admin_level(countryiso3) == 1:
                 return self.convert_admin1_pcode_length(countryiso3, pcode, logname)
@@ -352,18 +613,11 @@ class AdminLevel:
         else:
             pcode_parts = [countryiso, digits]
         new_pcode = "".join(pcode_parts)
-        if new_pcode in self.pcodes:
-            if logname:
-                self._matches.add(
-                    (
-                        logname,
-                        countryiso3,
-                        new_pcode,
-                        self.pcode_to_name[new_pcode],
-                        "pcode length conversion-country",
-                    )
-                )
-            return new_pcode
+        matched = self._repair_match(
+            countryiso3, new_pcode, "pcode length conversion-country", logname
+        )
+        if matched:
+            return matched
         total_length = sum(pcode_format[: self.admin_level + 1])
         admin_changes = []
         for admin_no in range(1, self.admin_level + 1):
@@ -377,7 +631,7 @@ class AdminLevel:
                 break
             pos = sum(pcode_format[:admin_no])
             if part_length < admin_length:
-                if pos in self._zeroes[countryiso3]:
+                if pos in zeroes:
                     pcode_parts[admin_no] = f"0{pcode_part}"
                     admin_changes.append(str(admin_no))
                     new_pcode = "".join(pcode_parts)
@@ -389,13 +643,14 @@ class AdminLevel:
                     new_pcode = "".join(pcode_parts)
                     break
             if len_new_pcode < total_length:
-                if admin_length > 2 and pos in self._zeroes[countryiso3]:
+                if admin_length > 2 and pos in zeroes:
                     pcode_part = f"0{pcode_part}"
-                    if self._parent_admins and admin_no < self.admin_level:
+                    parent_pcodes = self._get_parent_pcodes(admin_no - 1, countryiso3)
+                    if parent_pcodes and admin_no < self.admin_level:
                         parent_pcode = [pcode_parts[i] for i in range(admin_no)]
                         parent_pcode.append(pcode_part[:admin_length])
                         parent_pcode = "".join(parent_pcode)
-                        if parent_pcode not in self._parent_admins[admin_no - 1]:
+                        if parent_pcode not in parent_pcodes:
                             pcode_part = pcode_part[1:]
                         else:
                             admin_changes.append(str(admin_no))
@@ -407,11 +662,12 @@ class AdminLevel:
                 and pcode_part[0] == "0"
             ):
                 pcode_part = pcode_part[1:]
-                if self._parent_admins and admin_no < self.admin_level:
+                parent_pcodes = self._get_parent_pcodes(admin_no - 1, countryiso3)
+                if parent_pcodes and admin_no < self.admin_level:
                     parent_pcode = [pcode_parts[i] for i in range(admin_no)]
                     parent_pcode.append(pcode_part[:admin_length])
                     parent_pcode = "".join(parent_pcode)
-                    if parent_pcode not in self._parent_admins[admin_no - 1]:
+                    if parent_pcode not in parent_pcodes:
                         pcode_part = f"0{pcode_part}"
                     else:
                         admin_changes.append(str(admin_no))
@@ -420,26 +676,19 @@ class AdminLevel:
             pcode_parts[admin_no] = pcode_part[:admin_length]
             pcode_parts.append(pcode_part[admin_length:])
             new_pcode = "".join(pcode_parts)
-        if new_pcode in self.pcodes:
-            if logname:
-                admin_changes_str = ",".join(admin_changes)
-                self._matches.add(
-                    (
-                        logname,
-                        countryiso3,
-                        new_pcode,
-                        self.pcode_to_name[new_pcode],
-                        f"pcode length conversion-admins {admin_changes_str}",
-                    )
-                )
-            return new_pcode
-        return None
+        admin_changes_str = ",".join(admin_changes)
+        return self._repair_match(
+            countryiso3,
+            new_pcode,
+            f"pcode length conversion-admins {admin_changes_str}",
+            logname,
+        )
 
     def convert_admin1_pcode_length(
         self, countryiso3: str, pcode: str, logname: str | None = None
     ) -> str | None:
-        """Standardise pcode length by country and match to an internal pcode.
-        Only works for admin1 pcodes.
+        """Standardise legacy pcode length by country and match to a current
+        pcode. Only works for admin1 pcodes.
 
         Args:
             countryiso3: ISO3 country code
@@ -450,7 +699,7 @@ class AdminLevel:
             Matched P code or None if no match
         """
         pcode_length = len(pcode)
-        country_pcodelength = self.pcode_lengths.get(countryiso3)
+        country_pcodelength = self._get_repair_index().lengths.get(countryiso3)
         if not country_pcodelength:
             return None
         if pcode_length == country_pcodelength or pcode_length < 4 or pcode_length > 6:
@@ -469,19 +718,11 @@ class AdminLevel:
                 pcode = f"{Country.get_iso3_from_iso2(pcode[:2])}{pcode[-3:]}"
         else:
             pcode = None
-        if pcode in self.pcodes:
-            if logname:
-                self._matches.add(
-                    (
-                        logname,
-                        countryiso3,
-                        pcode,
-                        self.pcode_to_name[pcode],
-                        "pcode length conversion",
-                    )
-                )
-            return pcode
-        return None
+        if pcode is None:
+            return None
+        return self._repair_match(
+            countryiso3, pcode, "pcode length conversion", logname
+        )
 
     def get_admin_name_replacements(
         self, countryiso3: str, parent: str | None
@@ -748,10 +989,14 @@ class AdminLevel:
             # A parent-keyed mapping is trusted even if its p-code has a
             # different parent eg. a pre-split region name
             pcode = self._admin_name_mappings.get(f"{parent}|{name}")
-            if pcode and self.pcode_to_iso3[pcode] == countryiso3:
-                return pcode, True
+            if pcode:
+                pcode = self._resolve_pcode(countryiso3, pcode)
+                if pcode:
+                    return pcode, True
         pcode = self.get_name_mapped_pcode(countryiso3, name, parent)
-        if pcode and self.pcode_to_iso3[pcode] == countryiso3:
+        if pcode:
+            pcode = self._resolve_pcode(countryiso3, pcode)
+        if pcode:
             if parent:
                 if self.pcode_to_parent[pcode] == parent:
                     return pcode, True
@@ -759,10 +1004,10 @@ class AdminLevel:
                 return pcode, True
         if self.looks_like_pcode(name):
             pcode = name.upper()
-            if pcode in self.pcodes:  # name is a p-code
-                return name, True
-            # name looks like a p-code, but doesn't match p-codes
-            # so try adjusting p-code length
+            if self.pcode_to_iso3.get(pcode) == countryiso3:  # name is a p-code
+                return pcode, True
+            # name looks like a p-code, but doesn't match p-codes so try
+            # translating a legacy p-code or adjusting p-code length
             pcode = self.convert_admin_pcode_length(countryiso3, pcode, **kwargs)
             return pcode, True
         else:
