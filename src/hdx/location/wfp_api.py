@@ -452,18 +452,22 @@ class WFPAPI:
         end_date: date | None = None,
         **kwargs: Any,
     ) -> str:
-        first, *rest = self._get_prices_csv_range(
+        ranges = self._get_prices_csv_range(
             api_method,
             _to_date(start_date, _PRICES_START_DATE),
             _to_date(end_date, _default_end_date()),
             **kwargs,
         )
-        if not rest:
-            return first
-        # keep only the first range's header row
-        parts = [first.rstrip("\r\n")]
-        parts.extend(text.partition("\n")[2].rstrip("\r\n") for text in rest)
-        return "\r\n".join(part for part in parts if part) + "\r\n"
+        if len(ranges) == 1:
+            return ranges[0]
+        # Keep the header from the first non-empty range.
+        parts = []
+        for text in ranges:
+            if parts:
+                text = text.partition("\n")[2]
+            if part := text.rstrip("\r\n"):
+                parts.append(part)
+        return "\r\n".join(parts) + "\r\n" if parts else ""
 
     def get_market_prices_monthly(
         self, countryiso3: str | None = None, **kwargs: Any
