@@ -131,6 +131,27 @@ class TestWFPAPI:
             assert isinstance(exception, ApiException)
             assert exception.status == 500
 
+    @pytest.mark.parametrize(
+        "first, second, expected",
+        [
+            (b"", b"Price\r\n7", "Price\r\n7\r\n"),
+            (b"\r\n", b"Price\r\n7", "Price\r\n7\r\n"),
+            (b"Price\n5", b"Price\n7", "Price\n5\r\n7\r\n"),
+            (b"", b"", ""),
+        ],
+    )
+    def test_prices_split_headers(self, tmp_path, first, second, expected):
+        wfp_api = self.get_wfp_api(tmp_path)
+        start = date(2020, 1, 1)
+        end = date(2020, 1, 2)
+
+        def response(start_date, end_date, **kwargs):
+            if start_date != end_date:
+                return StubResponse(504, b"Gateway Timeout")
+            return StubResponse(200, first if start_date == start else second)
+
+        assert wfp_api._get_prices_csv(response, start, end) == expected
+
     def test_get_market_prices_monthly_split(self, prices_csv, monkeypatch):
         header, *rows = prices_csv.splitlines()
         row_dates = [
