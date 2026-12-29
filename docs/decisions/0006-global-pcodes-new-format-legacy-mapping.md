@@ -65,20 +65,28 @@ Absheron-Khizi Economic Region and is now Baku).
   legacy inputs. It runs on the legacy codes and formats (`load_legacy_pcodes`,
   `load_legacy_pcode_formats`, which now default to the `legacy_*` resources) and the repaired code is
   then translated. A legacy code not in the column returns no match.
-- Undotted inputs are tried as legacy codes before being read structurally as new codes. Order:
-  exact new code, exact legacy code, legacy length repair (translated), structural new code.
-  Dotted inputs are only ever new codes. Undotted strings can be both: 43 admin 1/2 legacy codes
-  differ from their structural reading (eg. `MMR015006` is legacy for `MMR.015.004`, but reads as
-  `MMR.015.006`). Simulating 80,077 admin 2 inputs from the fixtures (new codes without dots, and
-  legacy codes with prefix swapped or a zero added or dropped) gave:
+- Dotted inputs are only ever new codes. Undotted inputs can be a legacy code or a new code without
+  dots. Order: exact new code, exact legacy code, then legacy length repair (translated) and the
+  structural new code together. If those two give different p-codes, the one under the given parent
+  is returned. If there is no parent or it does not decide, there is no match and a warning gives
+  both readings, so that callers such as `complete_admins` can use the name instead.
+- 43 admin 1/2 legacy codes are also the undotted form of a different new code (eg. `MMR015006` is
+  legacy for `MMR.015.004`, but reads as `MMR.015.006`). These are read as legacy, as only the source
+  can say which is meant.
 
-  | Input | Structural first, wrong | Legacy first, wrong |
-  | --- | --- | --- |
-  | New code without dots | 43 | 3,164 |
-  | Legacy code, prefix swapped | 1,450 | 1 |
+  Simulating admin 2 inputs from the fixtures without a parent (26,256 new codes without dots and
+  21,334 legacy codes with prefix swapped) gave:
 
-  Legacy first was chosen because old data is the likelier source of undotted inputs, and new
-  codes are published with dots. A caller with undotted new codes should add the dots.
+  | Input | Result | Structural first | Legacy first | No match if they differ |
+  | --- | --- | --- | --- | --- |
+  | New code without dots | Wrong | 43 | 3,164 | 43 |
+  | | No match | 0 | 0 | 3,121 |
+  | Legacy code, prefix swapped | Wrong | 1,450 | 1 | 1 |
+  | | No match | 1,153 | 1,153 | 2,602 |
+
+  Legacy first was the original choice (9 December). It was replaced on 30 December because a missing
+  match is logged and can be resolved by name, whereas a wrong one is silent. Of the 3,164 wrong
+  matches, 2,598 had a different parent from the right p-code, so a correct parent resolves them.
 
 ## Consequences
 
@@ -93,4 +101,6 @@ Absheron-Khizi Economic Region and is now Baku).
 - If `Legacy P-Code` is dropped from the file, only new codes resolve.
 - Parent codes passed to `get_pcode` and used in `admin_name_mappings` keys (`AF01|Name`) must be
   new codes; legacy parents are not translated.
+- Legacy codes with a swapped prefix that are also a new code without dots (1,449 at admin 2) need a
+  parent or name to match.
 - Admin levels absent from the new file (eg. PRY admin 4) have no new codes to translate to.

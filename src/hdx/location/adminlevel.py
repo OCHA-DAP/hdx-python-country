@@ -105,6 +105,7 @@ class AdminLevel:
         self.pcode_formats = {}
         self.legacy_to_pcode = {}
         self._legacy_ambiguous = set()
+        self._ambiguous_inputs = set()
         self._legacy_pcode_to_iso3 = {}
         self._legacy_loaded = False
         self._repair_index = None
@@ -555,11 +556,12 @@ class AdminLevel:
         self, countryiso3: str, pcode: str, **kwargs: Any
     ) -> str | None:
         """Standardise pcode length by country and match to a current pcode.
-        An exact legacy p-code is translated first, then the legacy length is
-        repaired and the result translated (requires that legacy p-codes and
-        formats be loaded eg. using load_legacy_pcodes and load_legacy_pcode_formats),
-        and finally a current format p-code is standardised structurally (see
-        convert_new_pcode).
+        An exact legacy p-code is translated first. Otherwise, the legacy length
+        is repaired and the result translated (requires that legacy p-codes and
+        formats be loaded eg. using load_legacy_pcodes and load_legacy_pcode_formats)
+        and a current format p-code is standardised structurally (see
+        convert_new_pcode). If these give different p-codes, the one under the
+        given parent is returned, or None if that does not decide it.
 
         Args:
             countryiso3: ISO3 country code
@@ -573,18 +575,51 @@ class AdminLevel:
         """
         logname = kwargs.get("logname")
         pcode = pcode.upper()
-        # Legacy first: an input that looks like a legacy p-code (exact, then
-        # length repaired) is far more likely to be one than an undotted new
-        # p-code, eg. MMR015006 is legacy for MMR.015.004 but reads
-        # structurally as MMR.015.006
+        # An exact legacy p-code wins over the structural reading of the same
+        # string eg. MMR015006 is legacy for MMR.015.004 but reads as MMR.015.006
         legacy_match = self.get_pcode_from_legacy(countryiso3, pcode)
         if legacy_match:
             return legacy_match
-        if "." not in pcode:
-            legacy_match = self._repair_legacy_pcode_length(countryiso3, pcode, logname)
-            if legacy_match:
-                return legacy_match
-        return self.convert_new_pcode(countryiso3, pcode)
+        new_match = self.convert_new_pcode(countryiso3, pcode)
+        if "." in pcode:
+            return new_match
+        if new_match:
+            repaired_match = self._repair_legacy_pcode_length(countryiso3, pcode, None)
+            if repaired_match and repaired_match != new_match:
+                return self._choose_by_parent(
+                    countryiso3, pcode, repaired_match, new_match, kwargs.get("parent")
+                )
+        return (
+            self._repair_legacy_pcode_length(countryiso3, pcode, logname) or new_match
+        )
+
+    def _choose_by_parent(
+        self,
+        countryiso3: str,
+        pcode: str,
+        repaired_match: str,
+        new_match: str,
+        parent: str | None,
+    ) -> str | None:
+        """Choose between two readings of an undotted p-code: a legacy p-code
+        with its length repaired and a current p-code without dots. Returns the
+        one under parent, or None (logged once per p-code) if parent is not given
+        or does not decide it."""
+        if parent:
+            matches = [
+                match
+                for match in (repaired_match, new_match)
+                if self.pcode_to_parent.get(match) == parent
+            ]
+            if len(matches) == 1:
+                return matches[0]
+        key = (countryiso3, pcode)
+        if key not in self._ambiguous_inputs:
+            self._ambiguous_inputs.add(key)
+            logger.warning(
+                f"{countryiso3}: Ambiguous p-code {pcode} could be {repaired_match} (legacy) or {new_match} (new), not matched!"
+            )
+        return None
 
     def _repair_legacy_pcode_length(
         self, countryiso3: str, pcode: str, logname: str | None

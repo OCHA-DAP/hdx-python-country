@@ -53,7 +53,9 @@ format so are standardised structurally (eg. "COD011001002" or "COD.11.1.2" ->
 names are translated using the Legacy P-Code column, which does not cover every
 legacy p-code, and untranslatable ones do not match. Legacy p-code length
 repair now needs the legacy p-codes and formats (see *load_legacy_pcodes* and
-*load_legacy_pcode_formats*). Parent p-codes and *admin_name_mappings* keys such as
+*load_legacy_pcode_formats*). An undotted p-code that could be a repaired legacy
+p-code or a new p-code without dots (eg. "COL005001") is only matched if the parent
+supplied decides which it is, otherwise it is logged and not matched. Parent p-codes and *admin_name_mappings* keys such as
 "AF01|MAPPING" must use the new p-codes.
 
 From 4.2.6, Python 3.11 or later and HDX Python Utilities 4.2.5 or later are required.

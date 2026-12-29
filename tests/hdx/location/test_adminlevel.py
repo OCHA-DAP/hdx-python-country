@@ -871,7 +871,7 @@ class TestAdminLevel:
             )
 
     def test_adminlevel_new_pcodes(
-        self, config, url, legacy_url, formats_url, fixtures_dir
+        self, caplog, config, url, legacy_url, formats_url, fixtures_dir
     ):
         with (
             temp_dir(
@@ -903,8 +903,8 @@ class TestAdminLevel:
             newonly = AdminLevel(config, retriever=retriever)
             newonly.setup_from_url(admin_url=url)
             assert newonly.get_pcode("YEM", "YEM020") == ("YEM.020", True)
-            # with legacy p-codes loaded they are tried as legacy first (YE20)
-            assert adminone.get_pcode("YEM", "YEM020") == ("YEM.010", True)
+            # with legacy p-codes loaded this could also be YE20 (YEM.010)
+            assert adminone.get_pcode("YEM", "YEM020") == (None, True)
             assert adminone.get_pcode("YEM", "YEM.020") == ("YEM.020", True)
             assert adminone.get_pcode("YEM", "YEM.999") == (None, True)
             # length repair needs only formats, using the Legacy P-Code column
@@ -960,6 +960,30 @@ class TestAdminLevel:
                 "MMR.015.004"
             )
             assert admintwo.get_pcode("MMR", "MMR.015.006") == ("MMR.015.006", True)
+            # COL005001 is COL.005.001 without dots or legacy CO05001 with a
+            # different country code, so only the parent can decide
+            caplog.clear()
+            for _ in range(2):
+                assert admintwo.get_pcode("COL", "COL005001") == (None, True)
+            assert [record.getMessage() for record in caplog.records] == [
+                "COL: Ambiguous p-code COL005001 could be COL.001.001 (legacy) or COL.005.001 (new), not matched!"
+            ]
+            for parent, expected in (
+                ("COL.005", "COL.005.001"),
+                ("COL.001", "COL.001.001"),
+                ("COL.002", None),
+            ):
+                assert admintwo.get_pcode("COL", "COL005001", parent=parent) == (
+                    expected,
+                    True,
+                )
+            assert admintwo.get_pcode("COL", "CO05001") == ("COL.001.001", True)
+            assert admintwo.get_pcode("COL", "COL.005.001") == ("COL.005.001", True)
+            # both readings (AFG.021.010 and AFG.021.011) have the same parent
+            assert admintwo.get_pcode("AFG", "AFG021011", parent="AFG.021") == (
+                None,
+                True,
+            )
             # a legacy code missing from the Legacy P-Code column cannot be translated
             assert "EG0119" in admintwo.legacy_pcodes
             assert admintwo.get_pcode("EGY", "EG0119") == (None, True)
