@@ -512,7 +512,7 @@ class TestAdminLevel:
             adminone.setup_from_url()
             adminone.load_legacy_pcodes(legacy_url)
             assert adminone.get_admin_level("YEM") == 1
-            assert len(adminone.get_pcode_list()) == 3724
+            assert len(adminone.get_pcode_list()) == 3971
             assert adminone.get_pcode_length("YEM") == 7
             assert adminone.get_pcode("YEM", "YE30", logname="test") == (
                 "YEM.020",
@@ -811,11 +811,11 @@ class TestAdminLevel:
             )
 
             assert admintwo.get_pcode("DZA", "DZ009009", logname="test") == (
-                None,
+                "DZA.028.008",
                 True,
             )
             assert admintwo.get_pcode("DZA", "DZ0090009", logname="test") == (
-                None,
+                "DZA.028.008",
                 True,
             )
 
@@ -961,7 +961,9 @@ class TestAdminLevel:
             )
             assert admintwo.get_pcode("MMR", "MMR.015.006") == ("MMR.015.006", True)
             # a legacy code missing from the Legacy P-Code column cannot be translated
-            assert admintwo.get_pcode("DZA", "DZ009009") == (None, True)
+            assert "EG0119" in admintwo.legacy_pcodes
+            assert admintwo.get_pcode("EGY", "EG0119") == (None, True)
+            assert admintwo.get_pcode("DZA", "DZ009009") == ("DZA.028.008", True)
             assert admintwo.get_pcode("YEM", "YE3001") == ("YEM.020.001", True)
 
             # legacy codes that are blank, placeholders or ambiguous are not mapped
