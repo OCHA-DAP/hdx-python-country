@@ -561,7 +561,8 @@ class AdminLevel:
         formats be loaded eg. using load_legacy_pcodes and load_legacy_pcode_formats)
         and a current format p-code is standardised structurally (see
         convert_new_pcode). If these give different p-codes, the one under the
-        given parent is returned, or None if that does not decide it.
+        given parent is returned, or None if that does not decide it (see
+        get_ambiguous_pcodes).
 
         Args:
             countryiso3: ISO3 country code
@@ -580,46 +581,58 @@ class AdminLevel:
         legacy_match = self.get_pcode_from_legacy(countryiso3, pcode)
         if legacy_match:
             return legacy_match
-        new_match = self.convert_new_pcode(countryiso3, pcode)
-        if "." in pcode:
-            return new_match
-        if new_match:
-            repaired_match = self._repair_legacy_pcode_length(countryiso3, pcode, None)
-            if repaired_match and repaired_match != new_match:
-                return self._choose_by_parent(
-                    countryiso3, pcode, repaired_match, new_match, kwargs.get("parent")
-                )
-        return (
-            self._repair_legacy_pcode_length(countryiso3, pcode, logname) or new_match
-        )
-
-    def _choose_by_parent(
-        self,
-        countryiso3: str,
-        pcode: str,
-        repaired_match: str,
-        new_match: str,
-        parent: str | None,
-    ) -> str | None:
-        """Choose between two readings of an undotted p-code: a legacy p-code
-        with its length repaired and a current p-code without dots. Returns the
-        one under parent, or None (logged once per p-code) if parent is not given
-        or does not decide it."""
-        if parent:
+        ambiguous_pcodes = self.get_ambiguous_pcodes(countryiso3, pcode)
+        if ambiguous_pcodes:
+            parent = kwargs.get("parent")
             matches = [
                 match
-                for match in (repaired_match, new_match)
-                if self.pcode_to_parent.get(match) == parent
+                for match in ambiguous_pcodes
+                if parent and self.pcode_to_parent.get(match) == parent
             ]
-            if len(matches) == 1:
-                return matches[0]
-        key = (countryiso3, pcode)
-        if key not in self._ambiguous_inputs:
-            self._ambiguous_inputs.add(key)
-            logger.warning(
-                f"{countryiso3}: Ambiguous p-code {pcode} could be {repaired_match} (legacy) or {new_match} (new), not matched!"
-            )
-        return None
+            return matches[0] if len(matches) == 1 else None
+        if "." not in pcode:
+            legacy_match = self._repair_legacy_pcode_length(countryiso3, pcode, logname)
+            if legacy_match:
+                return legacy_match
+        return self.convert_new_pcode(countryiso3, pcode)
+
+    def get_ambiguous_pcodes(
+        self, countryiso3: str, pcode: str
+    ) -> tuple[str, str] | None:
+        """Get the two p-codes that an undotted p-code could mean if it can be
+        read both as a legacy p-code with its length repaired and as a current
+        p-code without dots eg. COL005001 is COL.001.001 (legacy CO05001) or
+        COL.005.001. An exact legacy p-code is not ambiguous.
+
+        Args:
+            countryiso3: ISO3 country code
+            pcode: P code to check
+
+        Returns:
+            (P code from legacy reading, P code from new reading) or None if not ambiguous
+        """
+        pcode = pcode.upper()
+        if "." in pcode or self.get_pcode_from_legacy(countryiso3, pcode):
+            return None
+        new_match = self.convert_new_pcode(countryiso3, pcode)
+        if not new_match:
+            return None
+        legacy_match = self._repair_legacy_pcode_length(countryiso3, pcode, None)
+        if not legacy_match or legacy_match == new_match:
+            return None
+        return legacy_match, new_match
+
+    def _log_ambiguous(self, countryiso3: str, pcode: str) -> None:
+        """Log an unmatched p-code once if it is ambiguous"""
+        if (countryiso3, pcode) in self._ambiguous_inputs:
+            return
+        ambiguous_pcodes = self.get_ambiguous_pcodes(countryiso3, pcode)
+        if not ambiguous_pcodes:
+            return
+        self._ambiguous_inputs.add((countryiso3, pcode))
+        logger.warning(
+            f"{countryiso3}: Ambiguous p-code {pcode} could be {ambiguous_pcodes[0]} (legacy) or {ambiguous_pcodes[1]} (new), not matched!"
+        )
 
     def _repair_legacy_pcode_length(
         self, countryiso3: str, pcode: str, logname: str | None
@@ -1043,8 +1056,10 @@ class AdminLevel:
                 return pcode, True
             # name looks like a p-code, but doesn't match p-codes so try
             # translating a legacy p-code or adjusting p-code length
-            pcode = self.convert_admin_pcode_length(countryiso3, pcode, **kwargs)
-            return pcode, True
+            matched = self.convert_admin_pcode_length(countryiso3, pcode, **kwargs)
+            if not matched:
+                self._log_ambiguous(countryiso3, pcode)
+            return matched, True
         else:
             normalised_name = normalise(name)
             if parent:
@@ -1114,15 +1129,26 @@ class AdminLevel:
         return output
 
     def output_admin_name_mappings(self) -> list[str]:
-        """Output log of name mappings
+        """Output log of name mappings. Legacy p-codes are shown with the current
+        p-code used, and unknown ones, which are ignored in matching, as warnings.
 
         Returns:
             List of mappings
         """
         output = []
         for name, pcode in self._admin_name_mappings.items():
-            line = f"{name}: {self.pcode_to_name[pcode]} ({pcode})"
-            logger.info(line)
+            current_pcode = pcode
+            if pcode not in self.pcode_to_name:
+                countryiso3 = self._legacy_pcode_to_iso3.get(pcode.upper(), "")
+                current_pcode = self.get_pcode_from_legacy(countryiso3, pcode)
+            if not current_pcode:
+                line = f"{name}: {pcode} is not a known p-code so is ignored!"
+                logger.warning(line)
+            else:
+                line = f"{name}: {self.pcode_to_name[current_pcode]} ({current_pcode})"
+                if current_pcode != pcode:
+                    line = f"{line} from legacy {pcode}"
+                logger.info(line)
             output.append(line)
         return output
 

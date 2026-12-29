@@ -934,6 +934,10 @@ class TestAdminLevel:
                 retriever=retriever,
             )
             mapped.setup_from_url(admin_url=url)
+            assert mapped.output_admin_name_mappings() == [
+                "YEM|Dali: Ad Dali' (YEM.020) from legacy YE30",
+                "YEM|Nowhere: YE99 is not a known p-code so is ignored!",
+            ]
             assert mapped.get_pcode("YEM", "Dali") == ("YEM.020", True)
             assert mapped.get_pcode("YEM", "Nowhere", fuzzy_match=False) == (
                 None,
@@ -963,6 +967,15 @@ class TestAdminLevel:
             # COL005001 is COL.005.001 without dots or legacy CO05001 with a
             # different country code, so only the parent can decide
             caplog.clear()
+            assert admintwo.get_ambiguous_pcodes("COL", "COL005001") == (
+                "COL.001.001",
+                "COL.005.001",
+            )
+            for pcode in ("CO05001", "COL.005.001", "COL001001", "COL999999"):
+                assert admintwo.get_ambiguous_pcodes("COL", pcode) is None
+            # only a final lookup logs
+            assert admintwo.convert_admin_pcode_length("COL", "COL005001") is None
+            assert caplog.records == []
             for _ in range(2):
                 assert admintwo.get_pcode("COL", "COL005001") == (None, True)
             assert [record.getMessage() for record in caplog.records] == [

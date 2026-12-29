@@ -68,8 +68,9 @@ Absheron-Khizi Economic Region and is now Baku).
 - Dotted inputs are only ever new codes. Undotted inputs can be a legacy code or a new code without
   dots. Order: exact new code, exact legacy code, then legacy length repair (translated) and the
   structural new code together. If those two give different p-codes, the one under the given parent
-  is returned. If there is no parent or it does not decide, there is no match and a warning gives
-  both readings, so that callers such as `complete_admins` can use the name instead.
+  is returned. If there is no parent or it does not decide, there is no match. `get_pcode` then logs
+  a warning with both readings. `convert_admin_pcode_length` does not log, so that callers such as
+  `complete_admins` can use the name instead and report the outcome (see `get_ambiguous_pcodes`).
 - 43 admin 1/2 legacy codes are also the undotted form of a different new code (eg. `MMR015006` is
   legacy for `MMR.015.004`, but reads as `MMR.015.006`). These are read as legacy, as only the source
   can say which is meant.
