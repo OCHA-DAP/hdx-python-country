@@ -4,8 +4,7 @@
 
 Accepted — 2026-12-09
 
-Coverage figures updated 2026-12-30 for the 18 December 2026 dataset. Figures marked (9 Dec) were
-not recalculated.
+Figures recalculated 2026-12-30 with the 18 December 2026 dataset.
 
 ## Context
 
@@ -28,23 +27,23 @@ All 394,130 rows of `global_pcodes.csv` (admin 1-4) follow this, with the prefix
 The old files are kept in the dataset as `legacy_global_pcodes.csv`,
 `legacy_global_pcodes_adm_1_2.csv` and `legacy_global_pcode_lengths.csv` (114 countries).
 
-Old codes cannot be derived from new ones (9 Dec). Where `Legacy P-Code` equals an old code, rebuilding
-the new code structurally from the old one (old lengths, 3-digit groups) matches for 70% of admin
-1, 62% of admin 2, 20% of admin 3 and 1.5% of admin 4 codes; 61 of 90 countries differ somewhere.
+Old codes cannot be derived from new ones. Where `Legacy P-Code` equals an old code, rebuilding
+the new code structurally from the old one (old lengths, 3-digit groups) matches for 62% of admin
+1, 55% of admin 2, 21% of admin 3 and 1.5% of admin 4 codes; 78 of 110 countries differ somewhere.
 
 `Legacy P-Code` is not a clean key:
 
 - Some countries hold source ids (DZA admin 1 `-10489092`, AGO admin 1 `BGO`, EGY `1`).
 - Of 438,976 old rows, 185,426 are at country levels absent from the new file (eg. PRY admin 4).
-  Of the remaining 253,550, the column covers 245,835 (97.0%, up from 94.3% on 9 Dec). Of the 7,715
+  Of the remaining 253,550, the column covers 245,834 (97.0%, up from 94.3% on 9 Dec). Of the 7,716
   missing, 6,108 are EGY and 739 PAK.
-- For admin 1 and 2 it covers 22,286 of 23,456 old codes (95.0%, up from 82.1% on 9 Dec). The
+- For admin 1 and 2 it covers 22,244 of 23,414 old codes (95.0%, up from 82.1% on 9 Dec). The
   largest gaps are EGY 392, AGO 179, PAK 162, NAM 107, BEN 78, PAN 76, SWZ 55, DZA 48.
-- 51 values are duplicated within a country and admin level and some are placeholders (`1`, `1_11`).
+- 269 admin 1/2 values are duplicated (70 within a country) and some are placeholders (`1`, `1_11`).
 
-A join of old to new rows on country, level, name and mapped parent would have added 6,311 rows
-(9 Dec, 96.8% total), with about 0.4% wrong at admin 2 when tested against rows the column already
-maps. The 18 December update now covers more than that join would have.
+A join of old to new rows on country, level, name and mapped parent would add 792 rows (97.3%
+total). Tested against rows the column already maps, it is wrong for 3 of 51,608 at admin 3 and none
+at admin 1, 2 and 4.
 
 New codes are not stable between dataset versions. On 18 December AZE, ISL, ROU, RUS and SYC were
 restructured: the old admin 1 level was dropped and its codes were reused (`AZE.001` was
@@ -70,13 +69,13 @@ Absheron-Khizi Economic Region and is now Baku).
   exact new code, exact legacy code, legacy length repair (translated), structural new code.
   Dotted inputs are only ever new codes. Undotted strings can be both: 43 admin 1/2 legacy codes
   differ from their structural reading (eg. `MMR015006` is legacy for `MMR.015.004`, but reads as
-  `MMR.015.006`). Simulating 73,398 admin 2 inputs from the fixtures (new codes without dots, and
-  legacy codes with prefix swapped or a zero added or dropped) gave (9 Dec):
+  `MMR.015.006`). Simulating 80,077 admin 2 inputs from the fixtures (new codes without dots, and
+  legacy codes with prefix swapped or a zero added or dropped) gave:
 
   | Input | Structural first, wrong | Legacy first, wrong |
   | --- | --- | --- |
-  | New code without dots | 43 | 1,700 |
-  | Legacy code, prefix swapped | 274 | 1 |
+  | New code without dots | 43 | 3,164 |
+  | Legacy code, prefix swapped | 1,450 | 1 |
 
   Legacy first was chosen because old data is the likelier source of undotted inputs, and new
   codes are published with dots. A caller with undotted new codes should add the dots.
