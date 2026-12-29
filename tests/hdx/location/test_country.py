@@ -1035,6 +1035,12 @@ class TestCountry:
         assert Country.get_iso3_country_code("UZBEKISTAN") == "UZB"
         Country._countriesdata = None
 
+    def test_include_unofficial_default(self):
+        Country.set_include_unofficial_default(True)
+        assert Country._include_unofficial is True
+        Country.set_include_unofficial_default(None)
+        assert Country._include_unofficial is False
+
     def test_ocha_feed_file_working(self):
         with Download(user_agent="test") as downloader:
             _, countries = downloader.get_tabular_rows(

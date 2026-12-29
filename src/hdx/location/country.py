@@ -297,7 +297,7 @@ class Country:
             None
         """
         if include_unofficial is None:
-            include_unofficial = cls._include_unofficial
+            include_unofficial = cls._include_unofficial_default
         cls._include_unofficial = include_unofficial
 
     @classmethod
