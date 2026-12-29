@@ -534,3 +534,14 @@ class TestCurrency:
 
         Currency._no_historic = True
         assert Currency._get_adjclose(indicators, "COP", timestamp) is None
+
+    def test_setup_sets_no_historic_flag(
+        self, reset_currency, retrievers, secondary_rates_url
+    ):
+        Currency.setup(
+            retriever=retrievers[0],
+            primary_rates_url="fail",
+            secondary_rates_url=secondary_rates_url,
+            no_historic=True,
+        )
+        assert Currency._no_historic is True

@@ -125,9 +125,9 @@ class Currency:
             logger.exception("Error getting secondary current rates!")
         cls._fixed_now = fixed_now
         cls._log_level = log_level
+        cls._no_historic = no_historic
         if no_historic:
             return
-        cls._no_historic = no_historic
         if secondary_historic_url:
             try:
                 _, iterator = retriever.get_tabular_rows(
