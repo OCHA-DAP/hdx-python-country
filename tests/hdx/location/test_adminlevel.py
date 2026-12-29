@@ -1000,6 +1000,25 @@ class TestAdminLevel:
             # a legacy code missing from the Legacy P-Code column cannot be translated
             assert "EG0119" in admintwo.legacy_pcodes
             assert admintwo.get_pcode("EGY", "EG0119") == (None, True)
+            # nor is it read as a new p-code: MA002003 is Mediouna, MAR.002.003 is not
+            caplog.clear()
+            assert admintwo.get_pcode("MAR", "MAR002003") == (None, True)
+            assert [record.getMessage() for record in caplog.records] == [
+                "MAR: Ambiguous p-code MAR002003 could be MA002003 (legacy without a unique current p-code) or MAR.002.003 (new), not matched!"
+            ]
+            assert admintwo.get_pcode("MAR", "MAR.002.003") == ("MAR.002.003", True)
+            # unless it is under the parent supplied
+            assert admintwo.get_pcode("MAR", "MAR002003", parent="MAR.002") == (
+                "MAR.002.003",
+                True,
+            )
+            for parent in ("MAR.004", "MAR"):
+                assert admintwo.get_pcode("MAR", "MAR002003", parent=parent) == (
+                    None,
+                    True,
+                )
+            # the country is repaired even if there is no legacy admin 2 length
+            assert admintwo.get_pcode("KGZ", "KGZ02205000000") == ("KGZ.001.001", True)
             assert admintwo.get_pcode("DZA", "DZ009009") == ("DZA.028.008", True)
             assert admintwo.get_pcode("YEM", "YE3001") == ("YEM.020.001", True)
 
@@ -1040,6 +1059,85 @@ class TestAdminLevel:
             assert adminone.get_pcode_from_legacy("XYZ", "1_11") is None
             assert adminone.get_pcode("XYZ", "XY1", fuzzy_match=False) == (None, True)
 
+    @staticmethod
+    def pcode_row(countryiso3, level, pcode, legacy_pcode, parent=""):
+        return {
+            "Location": countryiso3,
+            "Admin Level": level,
+            "P-Code": pcode,
+            "Legacy P-Code": legacy_pcode,
+            "Name": pcode,
+            "Parent P-Code": parent,
+        }
+
+    @staticmethod
+    def format_row(countryiso3, *lengths):
+        lengths = [*lengths, "", "", ""]
+        return {
+            "Location": countryiso3,
+            "Country Length": lengths[0],
+            "Admin 1 Length": lengths[1],
+            "Admin 2 Length": lengths[2],
+            "Admin 3 Length": lengths[3],
+        }
+
+    def test_untranslatable_legacy_pcode_not_read_as_new(self):
+        adminone = AdminLevel()
+        adminone.setup_from_iterable(
+            [
+                self.pcode_row("DZA", "1", "DZA.001", "", "DZA"),
+                self.pcode_row("DZA", "1", "DZA.002", "DZ002"),
+            ]
+        )
+        # DZ001 is not known to be a legacy p-code
+        assert adminone.get_pcode("DZA", "DZA001") == ("DZA.001", True)
+        adminone.load_legacy_pcodes_from_iterable(
+            [
+                {"Location": "DZA", "Admin Level": "1", "P-Code": pcode}
+                for pcode in ("DZ001", "DZ002")
+            ]
+        )
+        adminone.load_legacy_pcode_formats_from_iterable(
+            [self.format_row("DZA", "2", "3")]
+        )
+        assert adminone.get_pcode("DZA", "DZA001") == (None, True)
+        # the country as parent does not decide
+        assert adminone.get_pcode("DZA", "DZA001", parent="DZA") == (None, True)
+        assert adminone.get_ambiguous_pcodes("DZA", "DZA001") is None
+        assert adminone.get_pcode("DZA", "DZA.001") == ("DZA.001", True)
+        assert adminone.get_pcode("DZA", "DZA002") == ("DZA.002", True)
+
+    def test_shared_legacy_pcode_not_read_as_new(self):
+        adminone = AdminLevel()
+        adminone.setup_from_iterable(
+            [
+                self.pcode_row("MMR", "1", "MMR.001", "MMR003"),
+                self.pcode_row("MMR", "1", "MMR.002", "MMR003"),
+                self.pcode_row("MMR", "1", "MMR.003", ""),
+            ]
+        )
+        assert adminone.get_pcode("MMR", "MMR003") == (None, True)
+        assert adminone.get_pcode("MMR", "MMR.003") == ("MMR.003", True)
+
+    def test_numeric_legacy_pcode_ignored(self):
+        adminone = AdminLevel()
+        adminone.setup_from_iterable([self.pcode_row("ABW", "1", "ABW.001", 1)])
+        assert adminone.get_pcode_list() == ["ABW.001"]
+        assert adminone.legacy_pcodes == []
+
+    def test_legacy_repair_with_parent_without_legacy_pcodes(self):
+        adminone = AdminLevel()
+        adminone.setup_from_iterable([self.pcode_row("DZA", "1", "DZA.044", "")])
+        admintwo = AdminLevel(admin_level=2)
+        admintwo.setup_from_iterable(
+            [self.pcode_row("DZA", "2", "DZA.044.001", "DZ010001", "DZA.044")]
+        )
+        admintwo.load_legacy_pcode_formats_from_iterable(
+            [self.format_row("DZA", "2", "3", "3")]
+        )
+        admintwo.set_parent_admins_from_adminlevels([adminone])
+        assert admintwo.get_pcode("DZA", "DZ10001") == ("DZA.044.001", True)
+
     def test_new_pcode_regex_no_backtracking(self, config):
         adminone = AdminLevel(config)
         assert adminone.convert_new_pcode("AFG", "AFG" + "1" * 60 + "x") is None
@@ -1079,8 +1177,8 @@ class TestAdminLevel:
         child.set_parent_admins_from_adminlevels([parent])
         # legacy p-codes for the country take precedence
         assert child._get_parent_pcodes(0, "AFG") == {"AF01"}
-        # no legacy p-codes for NER, so current p-codes are used (check not skipped)
-        assert child._get_parent_pcodes(0, "NER") == {"NER.1", "NER.2"}
+        # no legacy p-codes for NER: no check as current p-codes cannot match
+        assert child._get_parent_pcodes(0, "NER") is None
         # no p-codes at all for the country, or no such parent: no check
         assert child._get_parent_pcodes(0, "COL") is None
         assert child._get_parent_pcodes(1, "AFG") is None

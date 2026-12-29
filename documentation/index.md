@@ -44,6 +44,7 @@ The library has detailed API documentation which can be found in the menu at the
 ## Breaking Changes
 *load_pcode_formats* is deprecated, use *load_legacy_pcode_formats*.
 *set_parent_admins* has been removed, use *set_parent_admins_from_adminlevels*.
+*AdminLevel.formats_url* has been removed, use *AdminLevel.legacy_formats_url*.
 
 The global p-codes dataset on HDX now uses dotted p-codes (eg. "COD.011.001.002")
 with a "Legacy P-Code" column (eg. "CD510102"), so AdminLevel returns the new
@@ -55,7 +56,10 @@ legacy p-code, and untranslatable ones do not match. Legacy p-code length
 repair now needs the legacy p-codes and formats (see *load_legacy_pcodes* and
 *load_legacy_pcode_formats*). An undotted p-code that could be a repaired legacy
 p-code or a new p-code without dots (eg. "COL005001") is only matched if the parent
-supplied decides which it is, otherwise it is logged and not matched. Parent p-codes and *admin_name_mappings* keys such as
+supplied decides which it is, otherwise it is logged and not matched. If the legacy
+p-code is known but has no translation (eg. "DZA001" is legacy "DZ001"), it is only
+matched as a new p-code if that is under the parent supplied (below admin 1), otherwise
+it is logged and not matched. Parent p-codes and *admin_name_mappings* keys such as
 "AF01|MAPPING" must use the new p-codes.
 
 From 4.2.6, Python 3.11 or later and HDX Python Utilities 4.2.5 or later are required.

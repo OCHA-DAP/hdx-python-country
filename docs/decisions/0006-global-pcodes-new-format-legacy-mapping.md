@@ -71,6 +71,23 @@ Absheron-Khizi Economic Region and is now Baku).
   is returned. If there is no parent or it does not decide, there is no match. `get_pcode` then logs
   a warning with both readings. `convert_admin_pcode_length` does not log, so that callers such as
   `complete_admins` can use the name instead and report the outcome (see `get_ambiguous_pcodes`).
+- If the legacy reading (exact or repaired) is a known legacy code that the column does not
+  translate, or that more than one new code shares, the new reading is returned only if it is under
+  the given parent, otherwise there is no match. At admin 1 there is never a match, as the parent is
+  just the country. Eg. `DZA001` is legacy `DZ001` (Adrar, `DZA.005`), but was read as `DZA.001`
+  (Ouled Djellal). This was added on 30 December, after the simulation below.
+  With legacy codes and formats loaded and no parent, running every fixture code gave:
+
+  | Input | Result | Admin 1 before | Admin 1 after | Admin 2 before | Admin 2 after |
+  | --- | --- | --- | --- | --- | --- |
+  | Untranslatable legacy code, prefix swapped | Wrong | 56 | 0 | 3 | 0 |
+  | New code without dots | No match | 324 | 441 | 3,121 | 3,657 |
+
+  Supplying the correct parent recovers all 536 admin 2 codes lost, and lets back 1 of the 3
+  wrong matches (in MAR).
+
+  Most of the new codes lost need a zero removed as well as the prefix swapped to be read as legacy
+  (eg. `EGY001001` as `EG0101`). They are treated like the translatable ones above.
 - 43 admin 1/2 legacy codes are also the undotted form of a different new code (eg. `MMR015006` is
   legacy for `MMR.015.004`, but reads as `MMR.015.006`). These are read as legacy, as only the source
   can say which is meant.
@@ -96,7 +113,8 @@ Absheron-Khizi Economic Region and is now Baku).
   mappable old codes). The rest, mostly EGY, PAK, AGO and SLE, return no match until the column is
   completed upstream.
 - Legacy repair needs the legacy files loaded; without them only exact legacy codes in the column
-  resolve. Parent lists for it must hold legacy codes (`AdminLevel.legacy_pcodes`).
+  resolve. The parent check uses the parent's legacy codes and is skipped for countries where it
+  has none.
 - New codes stored from an earlier dataset version can point to a different place after an update, so
   stored codes need the dataset version alongside them.
 - If `Legacy P-Code` is dropped from the file, only new codes resolve.
