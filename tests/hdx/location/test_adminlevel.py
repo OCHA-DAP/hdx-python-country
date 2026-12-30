@@ -1079,6 +1079,11 @@ class TestAdminLevel:
         # the country as parent does not decide
         assert adminone.get_pcode("DZA", "DZA001", parent="DZA") == (None, True)
         assert adminone.get_ambiguous_pcodes("DZA", "DZA001") is None
+        for pcode in ("DZA001", "DZ001", "dz001"):
+            assert adminone.get_untranslatable_legacy_pcode("DZA", pcode) == "DZ001"
+        # translatable, current, unknown and not a p-code
+        for pcode in ("DZA002", "DZ002", "DZA.001", "DZ099", "Adrar", ""):
+            assert adminone.get_untranslatable_legacy_pcode("DZA", pcode) is None
         assert adminone.get_pcode("DZA", "DZA.001") == ("DZA.001", True)
         assert adminone.get_pcode("DZA", "DZA002") == ("DZA.002", True)
 
@@ -1092,6 +1097,7 @@ class TestAdminLevel:
             ]
         )
         assert adminone.get_pcode("MMR", "MMR003") == (None, True)
+        assert adminone.get_untranslatable_legacy_pcode("MMR", "MMR003") == "MMR003"
         assert adminone.get_pcode("MMR", "MMR.003") == ("MMR.003", True)
 
     def test_numeric_legacy_pcode_ignored(self):

@@ -75,7 +75,8 @@ Absheron-Khizi Economic Region and is now Baku).
   translate, or that more than one new code shares, the new reading is returned only if it is under
   the given parent, otherwise there is no match. At admin 1 there is never a match, as the parent is
   just the country. Eg. `DZA001` is legacy `DZ001` (Adrar, `DZA.005`), but was read as `DZA.001`
-  (Ouled Djellal). This was added on 30 December, after the simulation below.
+  (Ouled Djellal). `get_untranslatable_legacy_pcode` returns the legacy code (`DZ001`) so that
+  callers can report it. This was added on 30 December, after the simulation below.
   With legacy codes and formats loaded and no parent, running every fixture code gave:
 
   | Input | Result | Admin 1 before | Admin 1 after | Admin 2 before | Admin 2 after |

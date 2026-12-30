@@ -632,6 +632,25 @@ class AdminLevel:
             return None
         return legacy.pcode, new_match
 
+    def get_untranslatable_legacy_pcode(
+        self, countryiso3: str, pcode: str
+    ) -> str | None:
+        """Get the known legacy p-code that a p-code reads as (repairing its
+        length if needed) if that legacy p-code has no unique current p-code eg.
+        DZA001 is legacy DZ001 which has no translation.
+
+        Args:
+            countryiso3: ISO3 country code
+            pcode: P code to check
+
+        Returns:
+            Legacy P code or None if not a legacy p-code or it can be translated
+        """
+        legacy = self._read_as_legacy(countryiso3, pcode.upper())
+        if legacy and not legacy.pcode:
+            return legacy.legacy_pcode
+        return None
+
     def _log_ambiguous(self, countryiso3: str, pcode: str) -> None:
         """Log an unmatched p-code once if it is ambiguous or if it was not read
         as a new p-code because it is a legacy p-code without a translation"""
