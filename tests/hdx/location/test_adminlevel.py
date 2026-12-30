@@ -1106,6 +1106,27 @@ class TestAdminLevel:
         assert adminone.get_pcode_list() == ["ABW.001"]
         assert adminone.legacy_pcodes == []
 
+    def test_legacy_pcode_with_letters(self):
+        admintwo = AdminLevel(admin_level=2)
+        admintwo.setup_from_iterable(
+            [
+                self.pcode_row("IRQ", "2", "IRQ.008.002", "IQG08Q02", "IRQ.008"),
+                self.pcode_row("MMR", "2", "MMR.015.008", "MMR015S002", "MMR.015"),
+            ]
+        )
+        for countryiso3, legacy_pcode, pcode in (
+            ("IRQ", "IQG08Q02", "IRQ.008.002"),
+            ("MMR", "MMR015S002", "MMR.015.008"),
+        ):
+            assert AdminLevel.looks_like_pcode(legacy_pcode)
+            assert admintwo.get_pcode_from_legacy(countryiso3, legacy_pcode) == pcode
+            assert admintwo.convert_admin_pcode_length(countryiso3, legacy_pcode) == (
+                pcode
+            )
+            assert admintwo.get_pcode(countryiso3, legacy_pcode) == (pcode, True)
+        for string in ("Baghdad", "1_11", "1", "IQG", "IQG08 Q02"):
+            assert not AdminLevel.looks_like_pcode(string)
+
     def test_legacy_repair_with_parent_without_legacy_pcodes(self):
         adminone = AdminLevel()
         adminone.setup_from_iterable([self.pcode_row("DZA", "1", "DZA.044", "")])

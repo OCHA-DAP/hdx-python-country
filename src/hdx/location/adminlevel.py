@@ -71,6 +71,8 @@ class AdminLevel:
     """
 
     pcode_regex = re.compile(r"^([a-zA-Z]{2,3})(\d+)$")
+    # some countries have letters after the first digit eg. IQG08Q02, MMR015S002
+    legacy_pcode_regex = re.compile(r"^[a-zA-Z]{2,3}\d[a-zA-Z0-9]*$")
     pcode_dotted_regex = re.compile(r"^([a-zA-Z]{3})((?:\.\d+)+)$")
     new_pcode_regex = re.compile(r"^([a-zA-Z]{3})(\.?\d+(?:\.\d+)*)$")
     _admin_url_default = "https://data.humdata.org/dataset/cb963915-d7d1-4ffa-90dc-31277e24406f/resource/abc9bb55-c389-4221-9fa8-25b1d21df415/download/global_pcodes_adm_1_2.csv"
@@ -118,9 +120,9 @@ class AdminLevel:
     @classmethod
     def looks_like_pcode(cls, string: str) -> bool:
         """Check if a string looks like a p-code using regex matching of format.
-        Checks for 2 or 3 letter country iso code at start and then numbers
-        (legacy format eg. AF0101) or a 3 letter country iso code and dot
-        separated numbers (eg. AFG.001.001).
+        Checks for 2 or 3 letters at start and then a number followed by any
+        numbers or letters (legacy format eg. AF0101, IQG08Q02) or a 3 letter
+        country iso code and dot separated numbers (eg. AFG.001.001).
 
         Args:
             string: String to check
@@ -129,7 +131,7 @@ class AdminLevel:
             Whether string looks like a p-code
         """
         return bool(
-            cls.pcode_regex.match(string) or cls.pcode_dotted_regex.match(string)
+            cls.legacy_pcode_regex.match(string) or cls.pcode_dotted_regex.match(string)
         )
 
     @classmethod
@@ -226,7 +228,7 @@ class AdminLevel:
             return
         # can be a number if the source infers types eg. Excel
         legacy_pcode = str(legacy_pcode).strip().upper()
-        if not self.pcode_regex.match(legacy_pcode) or legacy_pcode == pcode:
+        if not self.legacy_pcode_regex.match(legacy_pcode) or legacy_pcode == pcode:
             return
         country_map = self.legacy_to_pcode.setdefault(countryiso3, {})
         key = (countryiso3, legacy_pcode)

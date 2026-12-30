@@ -57,7 +57,8 @@ Absheron-Khizi Economic Region and is now Baku).
   parent-based repair, because the format is fixed and unambiguous.
 - Legacy codes are translated using the `Legacy P-Code` column only. No second mapping layer is
   added: it is Max's mapping, a name join would be a guess, and it needs its own maintenance.
-  Values not matching the old format (`^[A-Za-z]{2,3}\d+$`) are skipped, and a legacy code shared
+  Values not matching the old format (`^[A-Za-z]{2,3}\d[A-Za-z0-9]*$`, which allows IRQ `IQG08Q02` and
+  MMR `MMR015S002`) are skipped, and a legacy code shared
   by more than one p-code in a country is ambiguous, logged, and never resolved.
 - `get_pcode` resolves legacy codes in `admin_name_mappings` values and in input names. Unknown
   mapped codes are ignored instead of raising `KeyError`.
