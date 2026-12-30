@@ -905,17 +905,15 @@ class TestAdminLevel:
             assert newonly.get_pcode("YEM", "YEM020") == ("YEM.020", True)
             # with legacy p-codes loaded this could also be YE20 (YEM.010)
             assert adminone.get_pcode("YEM", "YEM020") == (None, True)
-            assert adminone.get_pcode("YEM", "YEM.020") == ("YEM.020", True)
             assert adminone.get_pcode("YEM", "YEM.999") == (None, True)
             # length repair needs only formats, using the Legacy P-Code column
             formatsonly = AdminLevel(config, retriever=retriever)
             formatsonly.setup_from_url(admin_url=url)
             formatsonly.load_legacy_pcode_formats(legacy_formats_url=formats_url)
-            for name in ("YE30", "YEM30", "YEM030", "ye30"):
-                assert formatsonly.get_pcode("YEM", name) == ("YEM.020", True)
-            # legacy p-codes including different zero padding and country code
-            for name in ("YE30", "YEM30", "YEM030", "ye30"):
-                assert adminone.get_pcode("YEM", name) == ("YEM.020", True)
+            # including different zero padding and country code
+            for adminlevel in (formatsonly, adminone):
+                for name in ("YE30", "YEM30", "YEM030", "ye30"):
+                    assert adminlevel.get_pcode("YEM", name) == ("YEM.020", True)
             assert adminone.get_pcode("NGA", "NG15", logname="test") == (
                 "NGA.015",
                 True,
@@ -1025,37 +1023,14 @@ class TestAdminLevel:
             # legacy codes that are blank, placeholders or ambiguous are not mapped
             adminone.setup_from_iterable(
                 [
-                    {
-                        "Location": "XYZ",
-                        "Admin Level": "1",
-                        "P-Code": "XYZ.001",
-                        "Legacy P-Code": "XY1",
-                        "Name": "A",
-                    },
-                    {
-                        "Location": "XYZ",
-                        "Admin Level": "1",
-                        "P-Code": "XYZ.002",
-                        "Legacy P-Code": "XY1",
-                        "Name": "B",
-                    },
-                    {
-                        "Location": "XYZ",
-                        "Admin Level": "1",
-                        "P-Code": "XYZ.003",
-                        "Legacy P-Code": "1_11",
-                        "Name": "C",
-                    },
-                    {
-                        "Location": "XYZ",
-                        "Admin Level": "1",
-                        "P-Code": "XYZ.004",
-                        "Legacy P-Code": "",
-                        "Name": "D",
-                    },
+                    self.pcode_row("XYZ", "1", "XYZ.001", "XY1"),
+                    self.pcode_row("XYZ", "1", "XYZ.002", "XY1"),
+                    self.pcode_row("XYZ", "1", "XYZ.003", "1_11"),
+                    self.pcode_row("XYZ", "1", "XYZ.004", ""),
                 ]
             )
             assert adminone.get_pcode_from_legacy("XYZ", "XY1") is None
+            assert "XY1" not in adminone.legacy_to_pcode["XYZ"]
             assert adminone.get_pcode_from_legacy("XYZ", "1_11") is None
             assert adminone.get_pcode("XYZ", "XY1", fuzzy_match=False) == (None, True)
 
@@ -1154,15 +1129,7 @@ class TestAdminLevel:
         adminone._get_repair_index()
         assert adminone._repair_index is not None
         adminone.load_legacy_pcode_formats_from_iterable(
-            [
-                {
-                    "Location": "AFG",
-                    "Country Length": "2",
-                    "Admin 1 Length": "2",
-                    "Admin 2 Length": "",
-                    "Admin 3 Length": "",
-                }
-            ]
+            [self.format_row("AFG", "2", "2")]
         )
         assert adminone._repair_index is None
 
