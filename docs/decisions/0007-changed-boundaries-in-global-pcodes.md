@@ -52,31 +52,44 @@ Not included:
   the older map can't show that the others are the same. The previous official boundaries are needed.
 - **WFP food prices.** A market is a point, so its p-code is right if the market is inside the current
   unit, however much the unit has changed. Only bad name matches were fixed there.
-- **Georgia, Kyrgyzstan, Namibia, Djibouti, Bolivia, Benin, DR Congo, French Guiana and Burkina
-  Faso.** They have boundary changes that could not be measured, because the older map is too rough
-  or missing, or a download failed.
+- **DR Congo and French Guiana.** These were checked after the list was made. Both have units that qualify
+  and are being considered (see below).
 
 ## Checking the list
 
-`0007/compare_boundaries.py` calculates both percentages for all units in the 11 countries in the same
+`0007/compare_boundaries.py` calculates both percentages for all units in 19 countries in the same
 way, and writes `0007/changed_boundaries.csv`. It pairs each current unit with the overlapping old unit
 that has the most similar name, or that covers most of it if no name is similar.
 
 It agrees with 240 of the 241 units. The other is Quelimane (`MOZ.004.001`), which it paired with a
 different old unit (Maquival).
 
-It also marks 479 units as changed that are not in the list. Most are not errors:
+It also marks 638 units as changed that are not in the list. Most are not errors:
 
-- 435 are in Ethiopia, or have a new name so are paired by area. The older map of Ethiopia (2016) has 74
+- 531 are in Ethiopia, or have a new name so are paired by area. The older map of Ethiopia (2016) has 74
   zones and predates the boundaries that sources use, eg. sources already have West Gondar. Data for a
   unit with a new name is already for the current unit.
-- 44 are outside Ethiopia and have the same name as the old unit, so should be reviewed. The older map
-  is rough for many of them, such as the districts of Nouakchott. The clearest are:
-  - Viet Nam: 8 provinces that kept their name when others were merged into them, eg. Đà Nẵng. No
-    p-codes are output for these at present.
-  - Angola: Malanje and Cacolo, and 15 other municipalities that changed by 26% to 41%.
-  - Bangui (`CAF.020`), Ta Khmau (`KHM.008.011`), Gao (`MLI.007`), Bella Vista (`PRY.008.002`) and
-    Nanawa (`PRY.016.004`).
+- 107 are outside Ethiopia and have the same name as the old unit, or a similar one:
+
+| Country | Units | Finding |
+| --- | --- | --- |
+| DR Congo | 24 | Real changes. The older map has the same 189 admin 2 units as the legacy p-codes, and the current one has 165. 23 kept their name but were redrawn, and are mostly cities that are now larger, eg. Kikwit, Goma and Kisangani. The other is a wrong pairing of Kasaï-Central |
+| Angola | 17 | Malanje and Cacolo are clear. The others changed by 26% to 41% |
+| Namibia | 13 | Unclear. Several show 100%, which suggests wrong names on the older map |
+| Mauritania | 11 | Mostly small districts of Nouakchott, where the older map is rough |
+| Georgia | 10 | Unclear. Most both lost and gained area, which suggests a rough map |
+| Viet Nam | 8 | Real changes, as other provinces were merged into them, eg. Đà Nẵng. No p-codes are output for these at present |
+| Djibouti | 6 | Unclear. The older map is too rough |
+| Bolivia | 5 | Four are called Cercado, so were probably paired wrongly. Most other units are identical |
+| Kyrgyzstan | 4 | Unclear. They are 25% to 48% |
+| Others | 9 | Bangui, Koui, Ta Khmau, Gao, Bella Vista, Nanawa, Puerto Casado, Cotonou and Lago |
+
+Burkina Faso split three regions, but rows get the region from their province, so they are in the right
+new region.
+
+geoBoundaries has no map for French Guiana. Its third arrondissement, Saint-Georges, was split from
+Cayenne after 2016, and has 61% of the former Cayenne's area. COD population has 2016 data, so
+`GUF.001` qualifies.
 
 `Lago` (`MOZ.001.003`) is left out on purpose, as it only gained the area of Lake Niassa.
 

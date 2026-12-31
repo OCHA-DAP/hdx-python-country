@@ -4,7 +4,7 @@ See ../0007-changed-boundaries-in-global-pcodes.md. Run in this directory with:
 
     uv run --no-project --with shapely --with pyproj compare_boundaries.py DATA_DIR
 
-Boundaries are downloaded to DATA_DIR if they aren't already there (about 1 GB).
+Boundaries are downloaded to DATA_DIR if they aren't already there (over 1 GB).
 Results are written to changed_boundaries.csv. The in_changed_pcodes column says if
 a unit is in changed_pcodes.txt, the units whose p-codes the pipelines leave blank.
 """
@@ -37,13 +37,21 @@ HEADERS = {"User-Agent": "hdx-compare-boundaries"}
 COUNTRIES = {
     "AGO": (1, 2),
     "BDI": (1, 2),
+    "BEN": (1, 2),
+    "BFA": (1, 2),
+    "BOL": (1, 2),
     "CAF": (1, 2),
+    "COD": (1, 2),
+    "DJI": (1, 2),
     "ETH": (1, 2),
+    "GEO": (1, 2),
+    "KGZ": (1, 2),
     "KHM": (1, 2),
     "MDG": (1, 2),
     "MLI": (1, 2),
     "MOZ": (1, 2),
     "MRT": (1, 2),
+    "NAM": (1, 2),
     "PRY": (1, 2),
     "VNM": (1,),
 }
