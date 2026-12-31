@@ -1,0 +1,2519 @@
+pcode,name,old_name,paired_by,old_area_now_elsewhere,current_area_from_elsewhere,changed,in_changed_pcodes
+AGO.001,Bengo,Bengo,name,0.038,0.022,N,N
+AGO.001.001,Ambriz,Ambriz,name,0.013,0.004,N,N
+AGO.001.002,Barra do Dande,Dande,area,0.897,0.011,Y,N
+AGO.001.003,Bula-Atumba,Bula-Atumba,name,0.019,0.018,N,N
+AGO.001.004,Dande,Dande,name,0.541,0.006,Y,Y
+AGO.001.005,Muxaluando,Nambuangongo,area,0.716,0.008,Y,N
+AGO.001.006,Nambuangongo,Nambuangongo,name,0.498,0.011,Y,Y
+AGO.001.007,Pango Aluquém,Pango-Aluquem,name,0.566,0.017,Y,Y
+AGO.001.008,Panguila,Dande,area,0.93,0.371,Y,N
+AGO.001.009,Piri,Dembos-Quibaxe,area,0.606,0.017,Y,N
+AGO.001.010,Quibaxe,Dembos-Quibaxe,area,0.411,0.011,Y,N
+AGO.001.011,Quicunzo,Nambuangongo,area,0.796,0.004,Y,N
+AGO.001.012,Úcua,Dande,area,0.634,0.009,Y,N
+AGO.002,Bié,Bié,name,0.031,0.012,N,N
+AGO.002.001,Andulo,Andulo,name,0.468,0.01,Y,Y
+AGO.002.002,Belo Horizonte,Cunhinga,area,0.496,0.011,Y,N
+AGO.002.003,Calucinga,Andulo,area,0.54,0.009,Y,N
+AGO.002.004,Camacupa,Camacupa,name,0.689,0.01,Y,Y
+AGO.002.005,Cambândua,Cuito,area,0.732,0.003,Y,N
+AGO.002.006,Catabola,Catabola,name,0.381,0.016,Y,N
+AGO.002.007,Chicala,Cuito,area,0.725,0.025,Y,N
+AGO.002.008,Chinguar,Chinguar,name,0.021,0.019,N,N
+AGO.002.009,Chipeta,Catabola,area,0.631,0.022,Y,N
+AGO.002.010,Chitembo,Chitembo,name,0.58,0.008,Y,Y
+AGO.002.011,Cuemba,Cuemba,name,0.4,0.013,Y,Y
+AGO.002.012,Cuito,Cuito,name,0.573,0.011,Y,Y
+AGO.002.013,Cunhinga,Cunhinga,name,0.519,0.101,Y,Y
+AGO.002.014,Luando,Cuemba,area,0.608,0.007,Y,N
+AGO.002.015,Lúbia,N'harea,area,0.55,0.015,Y,N
+AGO.002.016,Mumbué,Chitembo,area,0.426,0.005,Y,N
+AGO.002.017,Nharêa,N'harea,name,0.458,0.009,Y,Y
+AGO.002.018,Ringoma,Camacupa,area,0.878,0.012,Y,N
+AGO.002.019,Umpulo,Camacupa,area,0.446,0.013,Y,N
+AGO.003,Benguela,Benguela,name,0.022,0.014,N,N
+AGO.003.001,Babaera,Ganda,area,0.709,0.01,Y,N
+AGO.003.002,Baia Farta,Baia Farta,name,0.653,0.006,Y,Y
+AGO.003.003,Balombo,Balombo,name,0.324,0.02,Y,N
+AGO.003.004,Benguela,Benguela,name,0.313,0.007,Y,N
+AGO.003.005,Biópio,Lobito,area,0.847,0.005,Y,N
+AGO.003.006,Bocoio,Bocoio,name,0.214,0.015,N,N
+AGO.003.007,Bolonguera,Chongoroi,area,0.458,0.022,Y,N
+AGO.003.008,Caimbambo,Caimbambo,name,0.543,0.003,Y,Y
+AGO.003.009,Canhamela,Caimbambo,area,0.835,0.089,Y,N
+AGO.003.010,Capupa,Cubal,area,0.722,0.184,Y,N
+AGO.003.011,Catengue,Caimbambo,area,0.63,0.259,Y,N
+AGO.003.012,Catumbela,Lobito,area,0.881,0.018,Y,N
+AGO.003.013,Chicuma,Ganda,area,0.794,0.022,Y,N
+AGO.003.014,Chila,Bocoio,area,0.798,0.027,Y,N
+AGO.003.015,Chindumbo,Balombo,area,0.697,0.02,Y,N
+AGO.003.016,Chongorói,Chongoroi,name,0.618,0.008,Y,Y
+AGO.003.017,Cubal,Cubal,name,0.485,0.011,Y,Y
+AGO.003.018,Dombe Grande,Baia Farta,area,0.332,0.008,Y,N
+AGO.003.019,Egito Praia,Lobito,area,0.374,0.012,Y,N
+AGO.003.020,Ganda,Ganda,name,0.558,0.056,Y,Y
+AGO.003.021,Iambala,Cubal,area,0.833,0.213,Y,N
+AGO.003.022,Lobito,Lobito,name,0.847,0.002,Y,Y
+AGO.003.023,Navegantes,Benguela,area,0.866,0.033,Y,N
+AGO.004,Cabinda,Cabinda,name,0.0,0.0,N,N
+AGO.004.001,Belize,Belize,name,0.462,0.17,Y,Y
+AGO.004.002,Buco Zau,Buco Zau,name,0.485,0.002,Y,Y
+AGO.004.003,Cabinda,Cabinda,name,0.814,0.0,Y,Y
+AGO.004.004,Cacongo,Cacongo (Landana),area,0.276,0.015,Y,N
+AGO.004.005,Liambo,Cabinda,area,0.846,0.0,Y,N
+AGO.004.006,Massabi,Cacongo (Landana),area,0.741,0.007,Y,N
+AGO.004.007,Miconje,Belize,area,0.373,0.0,Y,N
+AGO.004.008,Necuto,Buco Zau,area,0.542,0.045,Y,N
+AGO.004.009,Ngoio,Cabinda,area,0.776,0.0,Y,N
+AGO.004.010,Tando Zinze,Cabinda,area,0.519,0.004,Y,N
+AGO.005,Cuando,Cuando Cubango,area,0.456,0.004,Y,N
+AGO.005.001,Cuito Cuanavale,Cuito Cuanavale,name,0.571,0.003,Y,Y
+AGO.005.002,Dima,Mavinga,area,0.714,0.005,Y,N
+AGO.005.003,Dirico,Dirico,name,0.297,0.003,Y,N
+AGO.005.004,Luengue,Mavinga,area,0.573,0.163,Y,N
+AGO.005.005,Luíana,Rivungo,area,0.545,0.002,Y,N
+AGO.005.006,Mavinga,Mavinga,name,0.716,0.07,Y,Y
+AGO.005.007,Mucusso,Dirico,area,0.705,0.035,Y,N
+AGO.005.008,Rivungo,Rivungo,name,0.741,0.003,Y,Y
+AGO.005.009,Xipundo,Rivungo,area,0.826,0.0,Y,N
+AGO.006,Cubango,Cuando Cubango,area,0.547,0.012,Y,N
+AGO.006.001,Caiundo,Menongue,area,0.405,0.007,Y,N
+AGO.006.002,Calai,Calai,name,0.526,0.008,Y,Y
+AGO.006.003,Chinguanja,Cuchi,area,0.659,0.01,Y,N
+AGO.006.004,Cuangar,Cuangar,name,0.569,0.0,Y,Y
+AGO.006.005,Cuchi,Cuchi,name,0.643,0.003,Y,Y
+AGO.006.006,Cutato,Cuchi,area,0.706,0.012,Y,N
+AGO.006.007,Longa,Cuito Cuanavale,area,0.445,0.006,Y,N
+AGO.006.008,Mavengue,Calai,area,0.479,0.008,Y,N
+AGO.006.009,Menongue,Menongue,name,0.601,0.044,Y,Y
+AGO.006.010,Nancova,Nancova,name,0.152,0.006,N,N
+AGO.006.011,Savate,Cuangar,area,0.434,0.004,Y,N
+AGO.007,Cunene,Cunene,name,0.01,0.009,N,N
+AGO.007.001,Cafima,Cuanhama,area,0.504,0.004,Y,N
+AGO.007.002,Cahama,Cahama,name,0.011,0.026,N,N
+AGO.007.003,Chissuata,Cuvelai,area,0.72,0.003,Y,N
+AGO.007.004,Chitado,Curoca,area,0.473,0.008,Y,N
+AGO.007.005,Chiéde,Namacunde,area,0.117,0.003,N,N
+AGO.007.006,Cuanhama,Cuanhama,name,0.782,0.011,Y,Y
+AGO.007.007,Curoca,Curoca,name,0.538,0.016,Y,Y
+AGO.007.008,Cuvelai,Cuvelai,name,0.442,0.019,Y,Y
+AGO.007.009,Humbe,Ombadja,area,0.535,0.006,Y,N
+AGO.007.010,Mupa,Cuvelai,area,0.848,0.014,Y,N
+AGO.007.011,Namacunde,Namacunde,name,0.889,0.003,Y,Y
+AGO.007.012,Naulila,Ombadja,area,0.854,0.007,Y,N
+AGO.007.013,Nehone,Cuanhama,area,0.732,0.005,Y,N
+AGO.007.014,Ombadja,Ombadja,name,0.631,0.058,Y,Y
+AGO.008,Cuanza-Norte,Cuanza Norte,name,0.038,0.048,N,N
+AGO.008.001,Aldeia Nova,Banga,area,0.65,0.032,Y,N
+AGO.008.002,Ambaca,Ambaca,name,0.607,0.015,Y,Y
+AGO.008.003,Banga,Banga,name,0.735,0.036,Y,Y
+AGO.008.004,Bolongongo,Bolongongo,name,0.736,0.031,Y,Y
+AGO.008.005,Caculo Cabaça,Banga,area,0.642,0.017,Y,N
+AGO.008.006,Cambambe,Cambambe,name,0.347,0.033,Y,N
+AGO.008.007,Cazengo,Cazengo,name,0.047,0.021,N,N
+AGO.008.008,Cêrca,Golungo Alto,area,0.566,0.01,Y,N
+AGO.008.009,Golungo Alto,Golungo Alto,name,0.459,0.015,Y,Y
+AGO.008.010,Lucala,Lucala,name,0.014,0.184,N,N
+AGO.008.011,Luínga,Ambaca,area,0.637,0.012,Y,N
+AGO.008.012,Massangano,Cambambe,area,0.667,0.475,Y,N
+AGO.008.013,Ngonguembo,Ngonguembo,name,0.02,0.023,N,N
+AGO.008.014,Quiculungo,Quiculongo,name,0.053,0.142,N,N
+AGO.008.015,Samba Cajú,Samba Caju,name,0.03,0.035,N,N
+AGO.008.016,Tango,Ambaca,area,0.773,0.005,Y,N
+AGO.008.017,Terreiro,Bolongongo,area,0.283,0.029,Y,N
+AGO.009,Cuanza-Sul,Cuanza Sul,name,0.014,0.019,N,N
+AGO.009.001,Amboiva,Seles (Uku Seles),area,0.609,0.03,Y,N
+AGO.009.002,Boa Entrada (Cadá),Amboim (Gabela),area,0.694,0.243,Y,N
+AGO.009.003,Calulo,Libolo (Calulo),area,0.658,0.015,Y,N
+AGO.009.004,Cassongue,Cassongue,name,0.184,0.028,N,N
+AGO.009.005,Conda,Conda,name,0.025,0.051,N,N
+AGO.009.006,Condé,Ebo,area,0.61,0.032,Y,N
+AGO.009.007,Ebo,Ebo,name,0.415,0.065,Y,Y
+AGO.009.008,Gabela,Amboim (Gabela),area,0.394,0.027,Y,N
+AGO.009.009,Gangula(Kuvu),Sumbe (Ngangula),area,0.837,0.054,Y,N
+AGO.009.010,Gungo,Sumbe (Ngangula),area,0.575,0.014,Y,N
+AGO.009.011,Lonhe,Quibala,area,0.457,0.014,Y,N
+AGO.009.012,Munenga,Libolo (Calulo),area,0.767,0.03,Y,N
+AGO.009.013,Mussende,Mussende,name,0.352,0.017,Y,N
+AGO.009.014,Pambangala,Cassongue,area,0.827,0.019,Y,N
+AGO.009.015,Porto Amboim,Porto Amboim,name,0.082,0.014,N,N
+AGO.009.016,Quenha,Mussende,area,0.663,0.022,Y,N
+AGO.009.017,Quibala,Quibala,name,0.565,0.012,Y,Y
+AGO.009.018,Quilenda,Quilenda,name,0.429,0.022,Y,Y
+AGO.009.019,Quirimbo,Quilenda,area,0.595,0.151,Y,N
+AGO.009.020,Quissongo,Libolo (Calulo),area,0.589,0.012,Y,N
+AGO.009.021,Sanga,Cela (Waku Kungo),area,0.619,0.03,Y,N
+AGO.009.022,Seles,Seles (Uku Seles),area,0.416,0.039,Y,N
+AGO.009.023,Sumbe,Sumbe (Ngangula),area,0.6,0.005,Y,N
+AGO.009.024,Waku Kungo,Cela (Waku Kungo),name,0.411,0.008,Y,N
+AGO.010,Huambo,Huambo,name,0.015,0.02,N,N
+AGO.010.001,Alto Hama,Londuimbale,area,0.777,0.012,Y,N
+AGO.010.002,Bailundo,Bailundo,name,0.399,0.023,Y,N
+AGO.010.003,Bimbe,Bailundo,area,0.616,0.019,Y,N
+AGO.010.004,Cachiungo,Catchiungo,name,0.039,0.027,N,N
+AGO.010.005,Caála,Caala,name,0.704,0.017,Y,Y
+AGO.010.006,Chicala Choloanga,Tchikala-Tcholohanga,name,0.655,0.022,Y,Y
+AGO.010.007,Chilata,Longonjo,area,0.446,0.025,Y,N
+AGO.010.008,Chinjenje,Tchinjenje,name,0.036,0.039,N,N
+AGO.010.009,Cuíma,Caala,area,0.314,0.02,Y,N
+AGO.010.010,Ecunha,Ecunha (Ekunha),area,0.043,0.025,N,N
+AGO.010.011,Galanga,Londuimbale,area,0.674,0.025,Y,N
+AGO.010.012,Huambo,Huambo,name,0.019,0.039,N,N
+AGO.010.013,Londuimbali,Londuimbale,name,0.567,0.01,Y,Y
+AGO.010.014,Longonjo,Longonjo,name,0.576,0.026,Y,Y
+AGO.010.015,Mungo,Mungo,name,0.025,0.023,N,N
+AGO.010.016,Sambo,Tchikala-Tcholohanga,area,0.367,0.011,Y,N
+AGO.010.017,Ucuma,Ukuma,name,0.028,0.022,N,N
+AGO.011,Huila,Huíla,name,0.012,0.015,N,N
+AGO.011.001,Caconda,Caconda,name,0.023,0.023,N,N
+AGO.011.002,Cacula,Lubango,area,0.824,0.523,Y,N
+AGO.011.003,Caluquembe,Caluquembe,name,0.316,0.058,Y,N
+AGO.011.004,Capelongo,Matala,area,0.196,0.036,N,N
+AGO.011.005,Capunda Cavilongo,Chibia,area,0.564,0.047,Y,N
+AGO.011.006,Chibia,Chibia,name,0.53,0.021,Y,Y
+AGO.011.007,Chicomba,Chicomba,name,0.099,0.02,N,N
+AGO.011.008,Chicungo,Quipungo,area,0.403,0.055,Y,N
+AGO.011.009,Chipindo,Chipindo,name,0.056,0.041,N,N
+AGO.011.010,Chituto,Caluquembe,area,0.769,0.06,Y,N
+AGO.011.011,Cuvango,Cuvango,name,0.539,0.039,Y,Y
+AGO.011.012,Dongo,Jamba,area,0.613,0.046,Y,N
+AGO.011.013,Galangue,Cuvango,area,0.492,0.022,Y,N
+AGO.011.014,Gambos,Gambos(Chiange),area,0.022,0.071,N,N
+AGO.011.015,Hoque,Lubango,area,0.586,0.118,Y,N
+AGO.011.016,Humpata,Humpata,name,0.236,0.102,N,N
+AGO.011.017,Jamba Mineira,Jamba,area,0.439,0.018,Y,N
+AGO.011.018,Lubango,Lubango,name,0.643,0.121,Y,Y
+AGO.011.019,Matala,Matala,name,0.858,0.177,Y,Y
+AGO.011.020,Palanca,Humpata,area,0.872,0.287,Y,N
+AGO.011.021,Quilengues,Quilengues,name,0.211,0.051,N,N
+AGO.011.022,Quipungo,Quipungo,name,0.704,0.082,Y,Y
+AGO.011.023,Viti Vivali,Quilengues,area,0.849,0.038,Y,N
+AGO.012,Icolo e Bengo,Luanda,area,0.137,0.008,N,N
+AGO.012.001,Bom Jesus,Icolo e Bengo,area,0.929,0.104,Y,N
+AGO.012.002,Cabiri,Icolo e Bengo,area,0.818,0.027,Y,N
+AGO.012.003,Cabo Ledo,Quissama,area,0.703,0.013,Y,N
+AGO.012.004,Calumbo,Belas,area,0.758,0.016,Y,N
+AGO.012.005,Catete,Icolo e Bengo,area,0.383,0.01,Y,N
+AGO.012.006,Quiçama,Quissama,name,0.284,0.039,Y,N
+AGO.012.007,Sequele,Cacuaco,area,0.59,0.029,Y,N
+AGO.013,Luanda,Luanda,name,0.917,0.0,Y,Y
+AGO.013.001,Belas,Belas,name,0.551,0.009,Y,Y
+AGO.013.002,Cacuaco,Cacuaco,name,0.867,0.063,Y,Y
+AGO.013.003,Camama,Belas,area,0.844,0.046,Y,N
+AGO.013.004,Cazenga,Luanda,area,0.711,0.014,Y,N
+AGO.013.005,Hoji ya Henda,Luanda,area,0.745,0.0,Y,N
+AGO.013.006,Ingombota,Luanda,area,0.798,0.0,Y,N
+AGO.013.007,Kilamba,Belas,area,0.654,0.0,Y,N
+AGO.013.008,Kilamba Kiaxi,Luanda,area,0.646,0.068,Y,N
+AGO.013.009,Maianga,Luanda,area,0.738,0.0,Y,N
+AGO.013.010,Mulenvos,Cacuaco,area,0.895,0.147,Y,N
+AGO.013.011,Mussulo,Belas,area,0.866,0.0,Y,N
+AGO.013.012,Rangel,Luanda,area,0.825,0.0,Y,N
+AGO.013.013,Samba,Luanda,area,0.778,0.147,Y,N
+AGO.013.014,Sambizanga,Luanda,area,0.831,0.0,Y,N
+AGO.013.015,Talatona,Belas,area,0.858,0.106,Y,N
+AGO.013.016,Viana,Belas,area,0.83,0.082,Y,N
+AGO.014,Lunda-Norte,Lunda Norte,name,0.025,0.023,N,N
+AGO.014.001,Cafunfo,Cuango,area,0.861,0.038,Y,N
+AGO.014.002,Camaxilo,Caungula,area,0.54,0.038,Y,N
+AGO.014.003,Cambulo,Cambulo,name,0.571,0.126,Y,Y
+AGO.014.004,Canzar,Cambulo,area,0.432,0.015,Y,N
+AGO.014.005,Capenda Camulemba,Capenda-Camulemba,name,0.358,0.029,Y,N
+AGO.014.006,Cassanje Calucala,Xa-Muteba,area,0.705,0.073,Y,N
+AGO.014.007,Caungula,Caungula,name,0.526,0.009,Y,Y
+AGO.014.008,Chitato,Chitato,name,0.955,0.0,Y,Y
+AGO.014.009,Cuango,Cuango,name,0.744,0.034,Y,Y
+AGO.014.010,Cuilo,Cuilo,name,0.049,0.116,N,N
+AGO.014.011,Dundo,Chitato,area,0.818,0.07,Y,N
+AGO.014.012,Luangue,Lubalo,area,0.789,0.011,Y,N
+AGO.014.013,Lubalo,Lubalo,name,0.484,0.062,Y,Y
+AGO.014.014,Lucapa,Lucapa,name,0.639,0.0,Y,Y
+AGO.014.015,Luremo,Cuango,area,0.433,0.059,Y,N
+AGO.014.016,Lóvua,Chitato,area,0.375,0.042,Y,N
+AGO.014.017,Mussungue,Chitato,area,0.859,0.113,Y,N
+AGO.014.018,Xá Cassau,Lucapa,area,0.449,0.185,Y,N
+AGO.014.019,Xá Muteba,Xa-Muteba,name,0.559,0.028,Y,Y
+AGO.015,Lunda-Sul,Lunda Sul,name,0.019,0.038,N,N
+AGO.015.001,Alto Chicapa,Cacolo,area,0.454,0.016,Y,N
+AGO.015.002,Cacolo,Cacolo,name,0.77,0.467,Y,N
+AGO.015.003,Cassai-Sul,Muconda,area,0.846,0.027,Y,N
+AGO.015.004,Cassengo,Saurimo,area,0.782,0.156,Y,N
+AGO.015.005,Cazage,Dala,area,0.668,0.059,Y,N
+AGO.015.006,Chiluage,Muconda,area,0.666,0.019,Y,N
+AGO.015.007,Dala,Dala,name,0.73,0.004,Y,Y
+AGO.015.008,Luma Cassai,Dala,area,0.73,0.034,Y,N
+AGO.015.009,Muangueji,Saurimo,area,0.884,0.275,Y,N
+AGO.015.010,Muconda,Muconda,name,0.793,0.018,Y,Y
+AGO.015.011,Muriege,Muconda,area,0.733,0.02,Y,N
+AGO.015.012,Saurimo,Saurimo,name,0.765,0.061,Y,Y
+AGO.015.013,Sombo,Saurimo,area,0.622,0.046,Y,N
+AGO.015.014,Xassengue,Cacolo,area,0.82,0.486,Y,N
+AGO.016,Moxico-Leste,Moxico,area,0.625,0.002,Y,N
+AGO.016.001,Caianda,Alto Zambeze,area,0.929,0.0,Y,N
+AGO.016.002,Cameia,Cameia (Lumeje),area,0.096,0.078,N,N
+AGO.016.003,Cazombo,Alto Zambeze,area,0.526,0.141,Y,N
+AGO.016.004,Lago Dilolo,Luacano,area,0.338,0.05,Y,N
+AGO.016.005,Luacano,Luacano,name,0.72,0.037,Y,Y
+AGO.016.006,Luau,Luau,name,0.054,0.089,N,N
+AGO.016.007,Lóvua do Zambeze,Alto Zambeze,area,0.929,0.0,Y,N
+AGO.016.008,Macondo,Alto Zambeze,area,0.716,0.0,Y,N
+AGO.016.009,Nana Candundo,Alto Zambeze,area,0.907,0.0,Y,N
+AGO.017,Malanje,Malanje,name,0.03,0.011,N,N
+AGO.017.001,Caculama,Mucari,area,0.48,0.081,Y,N
+AGO.017.002,Cacuso,Cacuso,name,0.794,0.035,Y,Y
+AGO.017.003,Cahombo,Cahombo,name,0.544,0.046,Y,Y
+AGO.017.004,Calandula,Calandula,name,0.744,0.075,Y,Y
+AGO.017.005,Cambo Suinginge,Cahombo,area,0.676,0.031,Y,N
+AGO.017.006,Cambundi Catembo,Cambundi-Catembo,name,0.344,0.105,Y,N
+AGO.017.007,Cangandala,Cangandala,name,0.084,0.07,N,N
+AGO.017.008,Capunda,Luquembo,area,0.252,0.065,Y,N
+AGO.017.009,Cateco Cangola,Calandula,area,0.7,0.017,Y,N
+AGO.017.010,Cuale,Calandula,area,0.613,0.039,Y,N
+AGO.017.011,Kiwaba Nzoji,Kiuaba-N'Zoji,name,0.111,0.035,N,N
+AGO.017.012,Kunda dya Baze,Cunda-dia-Baze,name,0.408,0.133,Y,N
+AGO.017.013,Luquembo,Luquembo,name,0.784,0.099,Y,Y
+AGO.017.014,Malanje,Malanje,name,0.684,0.632,Y,N
+AGO.017.015,Marimba,Marimba,name,0.26,0.034,Y,N
+AGO.017.016,Massango,Massango,name,0.598,0.072,Y,Y
+AGO.017.017,Mbanji ya Ngola,Marimba,area,0.799,0.426,Y,N
+AGO.017.018,Milando,Cunda-dia-Baze,area,0.67,0.022,Y,N
+AGO.017.019,Muquixe,Mucari,area,0.663,0.198,Y,N
+AGO.017.020,Ngola Luiji,Malanje,area,0.689,0.183,Y,N
+AGO.017.021,Pungu a Ndongo,Cacuso,area,0.432,0.023,Y,N
+AGO.017.022,Quela,Quela,name,0.457,0.022,Y,Y
+AGO.017.023,Quihuhu,Massango,area,0.441,0.007,Y,N
+AGO.017.024,Quirima,Quirima,name,0.029,0.057,N,N
+AGO.017.025,Quitapa,Xa-Muteba,area,0.757,0.462,Y,N
+AGO.017.026,Quêssua,Malanje,area,0.729,0.015,Y,N
+AGO.017.027,Xandel,Quela,area,0.706,0.086,Y,N
+AGO.018,Moxico,Moxico,name,0.379,0.015,Y,Y
+AGO.018.001,Alto Cuito,Luchazes,area,0.592,0.054,Y,N
+AGO.018.002,Camanongue,Camanongue,name,0.149,0.223,N,N
+AGO.018.003,Cangamba,Luchazes,area,0.519,0.054,Y,N
+AGO.018.004,Cangumbe,Luena,area,0.746,0.004,Y,N
+AGO.018.005,Chiúme,Bundas,area,0.82,0.008,Y,N
+AGO.018.006,Lucusse,Luena,area,0.83,0.039,Y,N
+AGO.018.007,Luena,Luena,name,0.804,0.048,Y,Y
+AGO.018.008,Lumbala Nguimbo,Bundas,area,0.743,0.007,Y,N
+AGO.018.009,Lutembo,Bundas,area,0.697,0.304,Y,N
+AGO.018.010,Lutuai,Luena,area,0.741,0.002,Y,N
+AGO.018.011,Léua,Leua,name,0.135,0.112,N,N
+AGO.018.012,Ninda,Bundas,area,0.751,0.001,Y,N
+AGO.019,Namibe,Namibe,name,0.018,0.004,N,N
+AGO.019.001,Bibala,Bibala,name,0.096,0.038,N,N
+AGO.019.002,Cacimbas,Camucuio,area,0.855,0.104,Y,N
+AGO.019.003,Camucuio,Camucuio,name,0.246,0.043,N,N
+AGO.019.004,Iona,Tombwa,area,0.126,0.016,N,N
+AGO.019.005,Lucira,Namibe,area,0.754,0.238,Y,N
+AGO.019.006,Moçâmedes,Namibe,area,0.729,0.047,Y,N
+AGO.019.007,Sacomar,Namibe,area,0.414,0.103,Y,N
+AGO.019.008,Tômbwa,Tombwa,name,0.835,0.129,Y,Y
+AGO.019.009,Virei,Virei,name,0.053,0.028,N,N
+AGO.020,Uíge,Uíge,name,0.011,0.022,N,N
+AGO.020.001,Alto Zaza,Quimbele,area,0.48,0.064,Y,N
+AGO.020.002,Ambuíla,Ambuila,name,0.577,0.068,Y,Y
+AGO.020.003,Bembe,Bembe,name,0.283,0.085,Y,N
+AGO.020.004,Bungo,Bungo,name,0.07,0.165,N,N
+AGO.020.005,Cangola,Cangola,name,0.154,0.036,N,N
+AGO.020.006,Damba,Damba,name,0.454,0.017,Y,Y
+AGO.020.007,Dange Quitexe,Quitexe,area,0.366,0.02,Y,N
+AGO.020.008,Lucunga,Bembe,area,0.77,0.192,Y,N
+AGO.020.009,Maquela do Zombo,Maquela do Zombo,name,0.692,0.054,Y,Y
+AGO.020.010,Massau,Milunga,area,0.388,0.048,Y,N
+AGO.020.011,Milunga,Milunga,name,0.653,0.102,Y,Y
+AGO.020.012,Mucaba,Mucaba,name,0.163,0.057,N,N
+AGO.020.013,Negage,Negage,name,0.095,0.035,N,N
+AGO.020.014,Nova Esperança,Buengas,area,0.13,0.09,N,N
+AGO.020.015,Nsosso,Damba,area,0.621,0.146,Y,N
+AGO.020.016,Puri,Puri,name,0.076,0.107,N,N
+AGO.020.017,Quimbele,Quimbele,name,0.524,0.056,Y,Y
+AGO.020.018,Quipedro,Ambuila,area,0.49,0.019,Y,N
+AGO.020.019,Sacandica,Maquela do Zombo,area,0.336,0.042,Y,N
+AGO.020.020,Sanza Pombo,Sanza Pombo,name,0.1,0.084,N,N
+AGO.020.021,Songo,Songo,name,0.087,0.079,N,N
+AGO.020.022,Uíge,Uige,name,0.19,0.065,N,N
+AGO.020.023,Vista Alegre,Quitexe,area,0.694,0.028,Y,N
+AGO.021,Zaire,Zaire,name,0.003,0.016,N,N
+AGO.021.001,Cuimba,Cuimba,name,0.477,0.062,Y,Y
+AGO.021.002,Lufíco,Noqui,area,0.495,0.052,Y,N
+AGO.021.003,Luvo,Mbanza Congo,area,0.805,0.099,Y,N
+AGO.021.004,Mbanza Kongo,Mbanza Congo,name,0.194,0.09,N,N
+AGO.021.005,Nzeto,N'Zeto,name,0.616,0.007,Y,Y
+AGO.021.006,Nóqui,Noqui,name,0.533,0.258,Y,Y
+AGO.021.007,Quindeje,N'Zeto,area,0.402,0.016,Y,N
+AGO.021.008,Quêlo,Soyo,area,0.528,0.131,Y,N
+AGO.021.009,Serra de Canda,Cuimba,area,0.562,0.104,Y,N
+AGO.021.010,Soyo,Soyo,name,0.405,0.0,Y,Y
+AGO.021.011,Tomboco,Tomboco,name,0.162,0.046,N,N
+BDI.001,Buhumuza,Ruyigi,area,0.004,0.618,Y,Y
+BDI.001.001,Butaganzwa,Butaganzwa,name,0.031,0.135,N,N
+BDI.001.002,Butihinda,Butihinda,name,0.01,0.656,Y,Y
+BDI.001.003,Cankuzo,Cankuzo,name,0.07,0.56,Y,Y
+BDI.001.004,Gisagara,Gisagara,name,0.002,0.624,Y,Y
+BDI.001.005,Gisuru,Gisuru,name,0.024,0.489,Y,Y
+BDI.001.006,Muyinga,Muyinga,name,0.002,0.63,Y,Y
+BDI.001.007,Ruyigi,Ruyigi,name,0.179,0.753,Y,Y
+BDI.002,Bujumbura,Cibitoke,area,0.0,0.535,Y,Y
+BDI.002.001,Bubanza,Bubanza,name,0.027,0.573,Y,Y
+BDI.002.002,Bukinanyana,Bukinanyan,name,0.032,0.456,Y,Y
+BDI.002.003,Cibitoke,Rugombo,area,0.004,0.46,Y,Y
+BDI.002.004,Isare,Isale,name,0.526,0.734,Y,Y
+BDI.002.005,Mpanda,Mpanda,name,0.001,0.784,Y,Y
+BDI.002.006,Mugere,Mutambu,area,0.07,0.352,Y,Y
+BDI.002.007,Mugina,Mugina,name,0.007,0.548,Y,Y
+BDI.002.008,Muhuta,Muhuta,name,0.022,0.284,Y,Y
+BDI.002.009,Mukaza,Mukaza,name,0.0,0.4,Y,Y
+BDI.002.010,Ntahangwa,Ntahangwa,name,0.023,0.553,Y,Y
+BDI.002.011,Rwibaga,Mukike,area,0.008,0.574,Y,Y
+BDI.003,Burunga,Makamba,area,0.0,0.577,Y,Y
+BDI.003.001,Bururi,Bururi,name,0.006,0.57,Y,Y
+BDI.003.002,Makamba,Makamba,name,0.024,0.705,Y,Y
+BDI.003.003,Matana,Matana,name,0.0,0.736,Y,Y
+BDI.003.004,Musongati,Musongati,name,0.012,0.78,Y,Y
+BDI.003.005,Nyanza,Nyanza-Lac,name,0.002,0.351,Y,Y
+BDI.003.006,Rumonge,Rumonge,name,0.013,0.317,Y,Y
+BDI.003.007,Rutana,Rutana,name,0.006,0.661,Y,Y
+BDI.004,Butanyerera,Kirundo,area,0.006,0.604,Y,Y
+BDI.004.001,Busoni,Busoni,name,0.016,0.417,Y,Y
+BDI.004.002,Kayanza,Kayanza,name,0.012,0.764,Y,Y
+BDI.004.003,Kiremba,Kiremba,name,0.028,0.543,Y,Y
+BDI.004.004,Kirundo,Kirundo,name,0.004,0.755,Y,Y
+BDI.004.005,Matongo,Matongo,name,0.001,0.671,Y,Y
+BDI.004.006,Muhanga,Muhanga,name,0.009,0.685,Y,Y
+BDI.004.007,Ngozi,Ngozi,name,0.042,0.527,Y,Y
+BDI.004.008,Tangara,Tangara,name,0.014,0.587,Y,Y
+BDI.005,Gitega,Gitega,name,0.032,0.598,Y,Y
+BDI.005.001,Bugendana,Bugendana,name,0.006,0.362,Y,Y
+BDI.005.002,Gishubi,Gishubi,name,0.013,0.775,Y,Y
+BDI.005.003,Gitega,Gitega,name,0.009,0.642,Y,Y
+BDI.005.004,Karusi,Buhiga,area,0.016,0.674,Y,Y
+BDI.005.005,Kiganda,Kiganda,name,0.018,0.588,Y,Y
+BDI.005.006,Muramvya,Muramvya,name,0.303,0.478,Y,Y
+BDI.005.007,Mwaro,Bisoro,area,0.016,0.695,Y,Y
+BDI.005.008,Nyabihanga,Nyabihanga,name,0.012,0.671,Y,Y
+BDI.005.009,Shombo,Shombo,name,0.016,0.736,Y,Y
+BEN.001,Alibori,Alibori,name,0.03,0.02,N,N
+BEN.001.001,Banikoara,Banikoara,name,0.017,0.035,N,N
+BEN.001.002,Gogounou,Gogounou,name,0.041,0.028,N,N
+BEN.001.003,Kandi,Kandi,name,0.032,0.06,N,N
+BEN.001.004,Karimama,Karimama,name,0.024,0.007,N,N
+BEN.001.005,Malanville,Malanville,name,0.041,0.019,N,N
+BEN.001.006,Ségbana,Segbana,name,0.04,0.004,N,N
+BEN.002,Atacora,Atakora,name,0.039,0.011,N,N
+BEN.002.001,Boukoumbé,Boukombe,name,0.005,0.14,N,N
+BEN.002.002,Cobli,Kobli,name,0.045,0.079,N,N
+BEN.002.003,Kouandé,Kouande,name,0.048,0.059,N,N
+BEN.002.004,Kérou,Kerou,name,0.049,0.029,N,N
+BEN.002.005,Matéri,Materi,name,0.052,0.029,N,N
+BEN.002.006,Natitingou,Natitingou,name,0.094,0.072,N,N
+BEN.002.007,Péhunco,Pehunco,name,0.064,0.026,N,N
+BEN.002.008,Tanguiéta,Tanguieta,name,0.039,0.009,N,N
+BEN.002.009,Toukountouna,Toucountouna,name,0.08,0.106,N,N
+BEN.003,Atlantique,Atlanique,name,0.017,0.092,N,N
+BEN.003.001,Abomey-Calavi,Abomey-Calavi,name,0.108,0.032,N,N
+BEN.003.002,Allada,Allada,name,0.071,0.072,N,N
+BEN.003.003,Kpomassè,Kpomasse,name,0.094,0.031,N,N
+BEN.003.004,Ouidah,Ouidah,name,0.033,0.17,N,N
+BEN.003.005,Sô-Ava,So-Ava,name,0.099,0.129,N,N
+BEN.003.006,Toffo,Toffo,name,0.044,0.141,N,N
+BEN.003.007,Tori-Bossito,Tori-Bossito,name,0.062,0.067,N,N
+BEN.003.008,Zè,Ze,name,0.044,0.093,N,N
+BEN.004,Borgou,Borgou,name,0.029,0.051,N,N
+BEN.004.001,Bembèrèkè,Bembereke,name,0.124,0.028,N,N
+BEN.004.002,Kalalé,Kalale,name,0.023,0.099,N,N
+BEN.004.003,N'Dali,N'dali,name,0.036,0.038,N,N
+BEN.004.004,Nikki,Nikki,name,0.03,0.05,N,N
+BEN.004.005,Parakou,Parakou,name,0.247,0.119,N,N
+BEN.004.006,Pèrèrè,Perere,name,0.06,0.022,N,N
+BEN.004.007,Sinendé,Sinende,name,0.033,0.074,N,N
+BEN.004.008,Tchaourou,Tchaourou,name,0.018,0.036,N,N
+BEN.005,Collines,Collines,name,0.031,0.016,N,N
+BEN.005.001,Bantè,Bante,name,0.014,0.027,N,N
+BEN.005.002,Dassa-Zoumè,Dassa-Zoume,name,0.022,0.032,N,N
+BEN.005.003,Glazoué,Glazoue,name,0.036,0.024,N,N
+BEN.005.004,Ouessè,Ouesse,name,0.021,0.006,N,N
+BEN.005.005,Savalou,Savalou,name,0.019,0.033,N,N
+BEN.005.006,Savè,Save,name,0.012,0.011,N,N
+BEN.006,Couffo,Kouffo,name,0.059,0.085,N,N
+BEN.006.001,Aplahoué,Aplahoue,name,0.014,0.042,N,N
+BEN.006.002,Djakotomey,Djakotomey,name,0.129,0.044,N,N
+BEN.006.003,Dogbo,Dogbo,name,0.131,0.122,N,N
+BEN.006.004,Klouékanmey,Klouekanme,name,0.041,0.075,N,N
+BEN.006.005,Lalo,Lalo,name,0.057,0.091,N,N
+BEN.006.006,Tovikliin,Toviklin,name,0.114,0.079,N,N
+BEN.007,Donga,Donga,name,0.053,0.062,N,N
+BEN.007.001,Bassila,Bassila,name,0.009,0.032,N,N
+BEN.007.002,Copargo,Copargo,name,0.117,0.101,N,N
+BEN.007.003,Djougou,Djougou,name,0.042,0.043,N,N
+BEN.007.004,Ouaké,Ouake,name,0.036,0.135,N,N
+BEN.008,Littoral,Littoral,name,0.091,0.21,N,N
+BEN.008.001,Cotonou,Cotonou,name,0.002,0.395,Y,N
+BEN.009,Mono,Mono,name,0.083,0.073,N,N
+BEN.009.001,Athiémé,Athieme,name,0.153,0.075,N,N
+BEN.009.002,Bopa,Bopa,name,0.049,0.044,N,N
+BEN.009.003,Comè,Come,name,0.162,0.066,N,N
+BEN.009.004,Grand-Popo,Grand-Popo,name,0.037,0.089,N,N
+BEN.009.005,Houéyogbé,Houeyogbe,name,0.054,0.074,N,N
+BEN.009.006,Lokossa,Lokossa,name,0.02,0.205,N,N
+BEN.010,Oueme,Oueme,name,0.113,0.091,N,N
+BEN.010.001,Adjarra,Adjarra,name,0.193,0.058,N,N
+BEN.010.002,Adjohoun,Adjohoun,name,0.156,0.079,N,N
+BEN.010.003,Aguégués,Aguegues,name,0.199,0.069,N,N
+BEN.010.004,Akpro-Missérété,Akpo-Misserete,name,0.088,0.099,N,N
+BEN.010.005,Avrankou,Avrankou,name,0.06,0.098,N,N
+BEN.010.006,Bonou,Bonou,name,0.095,0.09,N,N
+BEN.010.007,Dangbo,Dangbo,name,0.04,0.127,N,N
+BEN.010.008,Porto-Novo,Porto-Novo,name,0.106,0.179,N,N
+BEN.010.009,Sèmè-Podji,Seme-Kpodji,name,0.045,0.107,N,N
+BEN.011,Plateau,Plateau,name,0.071,0.062,N,N
+BEN.011.001,Adja-Ouèrè,Adja-Ouere,name,0.144,0.041,N,N
+BEN.011.002,Ifangni,Ifangni,name,0.061,0.013,N,N
+BEN.011.003,Kétou,Ketou,name,0.018,0.002,N,N
+BEN.011.004,Pobè,Pobe,name,0.007,0.077,N,N
+BEN.011.005,Sakété,Sakete,name,0.067,0.086,N,N
+BEN.012,Zou,Zou,name,0.045,0.073,N,N
+BEN.012.001,Abomey,Abomey,name,0.167,0.118,N,N
+BEN.012.002,Agbangnizoun,Agbangnizoun,name,0.159,0.06,N,N
+BEN.012.003,Bohicon,Bohicon,name,0.12,0.116,N,N
+BEN.012.004,Covè,Cove,name,0.219,0.073,N,N
+BEN.012.005,Djidja,Djidja,name,0.034,0.03,N,N
+BEN.012.006,Ouinhi,Ouinhi,name,0.081,0.051,N,N
+BEN.012.007,Za-Kpota,Za-Kpota,name,0.073,0.079,N,N
+BEN.012.008,Zangnanado,Zagnanado,name,0.061,0.148,N,N
+BEN.012.009,Zogbodomè,Zogbodomey,name,0.1,0.042,N,N
+BFA.001,Kadiogo,Centre,area,0.023,0.062,N,N
+BFA.001.001,Kadiogo,Kadiogo,name,0.023,0.062,N,N
+BFA.002,Tannounyan,Cascades,area,0.01,0.004,N,N
+BFA.002.001,Comoe,Comoe,name,0.012,0.005,N,N
+BFA.002.002,Leraba,Leraba,name,0.004,0.004,N,N
+BFA.003,Nakambe,Centre-Est,area,0.027,0.016,N,N
+BFA.003.001,Boulgou,Boulgou,name,0.036,0.013,N,N
+BFA.003.002,Koulpelogo,Koulpelogo,name,0.032,0.023,N,N
+BFA.003.003,Kourittenga,Kouritenga,name,0.028,0.041,N,N
+BFA.004,Koulse,Centre-Nord,area,0.011,0.015,N,N
+BFA.004.001,Bam,Bam,name,0.011,0.007,N,N
+BFA.004.002,Namentenga,Namentenga,name,0.031,0.031,N,N
+BFA.004.003,Sandbondtenga,Sanmatenga,area,0.014,0.023,N,N
+BFA.005,Nando,Centre-Ouest,area,0.007,0.004,N,N
+BFA.005.001,Boulkiemde,Boulkiemde,name,0.014,0.012,N,N
+BFA.005.002,Sanguie,Sanguie,name,0.011,0.011,N,N
+BFA.005.003,Sissili,Sissili,name,0.01,0.014,N,N
+BFA.005.004,Ziro,Ziro,name,0.018,0.004,N,N
+BFA.006,Nazinon,Centre-Sud,area,0.008,0.02,N,N
+BFA.006.001,Bazega,Bazega,name,0.077,0.02,N,N
+BFA.006.002,Nahouri,Nahouri,name,0.004,0.016,N,N
+BFA.006.003,Zoundweogo,Zoundweogo,name,0.013,0.091,N,N
+BFA.007,Guiriko,Hauts-Bassins,area,0.011,0.003,N,N
+BFA.007.001,Houet,Houet,name,0.021,0.007,N,N
+BFA.007.002,Kenedougou,Kenedougou,name,0.003,0.007,N,N
+BFA.007.003,Tuy,Tuy,name,0.026,0.013,N,N
+BFA.008,Yaadga,Nord,area,0.002,0.006,N,N
+BFA.008.001,Loroum,Loroum,name,0.006,0.025,N,N
+BFA.008.002,Passore,Passore,name,0.015,0.013,N,N
+BFA.008.003,Yatenga,Yatenga,name,0.014,0.012,N,N
+BFA.008.004,Zondoma,Zondoma,name,0.014,0.021,N,N
+BFA.009,Oubri,Plateau Central,area,0.03,0.028,N,N
+BFA.009.001,Ganzourgou,Ganzourgou,name,0.013,0.044,N,N
+BFA.009.002,Kourweogo,Kourweogo,name,0.013,0.021,N,N
+BFA.009.003,Bassitenga,Oubritenga,area,0.078,0.024,N,N
+BFA.010,Djoro,Sud-Ouest,area,0.002,0.013,N,N
+BFA.010.001,Bougouriba,Bougouriba,name,0.019,0.009,N,N
+BFA.010.002,Ioba,Ioba,name,0.011,0.019,N,N
+BFA.010.003,Noumbiel,Noumbiel,name,0.003,0.005,N,N
+BFA.010.004,Poni,Poni,name,0.003,0.025,N,N
+BFA.011,Sirba,Est,area,0.701,0.018,Y,N
+BFA.011.001,Gnagna,Gnagna,name,0.023,0.099,N,N
+BFA.011.002,Komandjari,Komonjdjari,name,0.081,0.027,N,N
+BFA.012,Soum,Sahel,area,0.641,0.001,Y,N
+BFA.012.001,Djelgodji,Soum,area,0.384,0.001,Y,N
+BFA.012.002,Karo-Peli,Soum,area,0.625,0.004,Y,N
+BFA.013,Tapoa,Est,area,0.68,0.0,Y,N
+BFA.013.001,Dyamongou,Tapoa,area,0.623,0.004,Y,N
+BFA.013.002,Gobnangou,Tapoa,area,0.379,0.007,Y,N
+BFA.014,Sourou,Boucle du Mouhoun,area,0.5,0.0,Y,N
+BFA.014.001,Kossin,Kossi,name,0.004,0.002,N,N
+BFA.014.002,Nayala,Nayala,name,0.009,0.004,N,N
+BFA.014.003,Sourou,Sourou,name,0.005,0.002,N,N
+BFA.015,Bankui,Boucle du Mouhoun,area,0.495,0.011,Y,N
+BFA.015.001,Bale,Bale,name,0.009,0.007,N,N
+BFA.015.002,Banwa,Banwa,name,0.005,0.006,N,N
+BFA.015.003,Mouhoun,Mouhoun,name,0.005,0.026,N,N
+BFA.016,Goulmou,Est,area,0.619,0.01,Y,N
+BFA.016.001,Gourma,Gourma,name,0.056,0.035,N,N
+BFA.016.002,Kompienga,Kompienga,name,0.005,0.005,N,N
+BFA.017,Liptako,Sahel,area,0.355,0.002,Y,N
+BFA.017.001,Oudalan,Oudalan,name,0.021,0.007,N,N
+BFA.017.002,Seno,Seno,name,0.02,0.043,N,N
+BFA.017.003,Yagha,Yagha,name,0.035,0.002,N,N
+BOL.001,Beni,Beni,name,0.0,0.024,N,N
+BOL.001.001,Cercado,Cercado,name,0.412,0.094,Y,N
+BOL.001.002,General José Ballivían,General José Ballivián,name,0.0,0.0,N,N
+BOL.001.003,Itenez,Iténez,name,0.0,0.094,N,N
+BOL.001.004,Mamore,Mamoré,name,0.0,0.0,N,N
+BOL.001.005,Marban,Marbán,name,0.002,0.003,N,N
+BOL.001.006,Moxos,Moxos,name,0.0,0.0,N,N
+BOL.001.007,Vaca Diez,Vaca Diez,name,0.0,0.001,N,N
+BOL.001.008,Yacuma,Yacuma,name,0.0,0.0,N,N
+BOL.002,Chuquisaca,Chuquisaca,name,0.005,0.003,N,N
+BOL.002.001,Azurduy,Azurduy,name,0.0,0.0,N,N
+BOL.002.002,Belisario Boeto,Belisario Boeto,name,0.001,0.001,N,N
+BOL.002.003,Hernando Siles,Hernando Siles,name,0.0,0.0,N,N
+BOL.002.004,Luis Calvo,Luis Calvo,name,0.02,0.009,N,N
+BOL.002.005,Nor Cinti,Nor Cinti,name,0.0,0.0,N,N
+BOL.002.006,Oropeza,Oropeza,name,0.0,0.0,N,N
+BOL.002.007,Sud Cinti,Sur Cinti,name,0.0,0.002,N,N
+BOL.002.008,Tomina,Tomina,name,0.0,0.0,N,N
+BOL.002.009,Yamparaez,Yamparáez,name,0.0,0.0,N,N
+BOL.002.010,Zudañez,Zudáñez,name,0.0,0.0,N,N
+BOL.003,Cochabamba,Cochabamba,name,0.0,0.001,N,N
+BOL.003.001,Arani,Arani,name,0.0,0.0,N,N
+BOL.003.002,Arque,Arque,name,0.0,0.0,N,N
+BOL.003.003,Ayopaya,Ayopaya,name,0.0,0.0,N,N
+BOL.003.004,Bolivar,Bolivar,name,0.0,0.0,N,N
+BOL.003.005,Campero,Campero,name,0.002,0.002,N,N
+BOL.003.006,Capinota,Capinota,name,0.0,0.001,N,N
+BOL.003.007,Carrasco,Carrasco,name,0.001,0.002,N,N
+BOL.003.008,Cercado,Cercado,name,0.984,0.001,Y,N
+BOL.003.009,Chapare,Chapare,name,0.0,0.0,N,N
+BOL.003.010,Esteban Arce,Esteban Arze,name,0.001,0.0,N,N
+BOL.003.011,German Jordan,Germán Jordán,name,0.002,0.005,N,N
+BOL.003.012,Mizque,Mizque,name,0.005,0.002,N,N
+BOL.003.013,Punata,Punata,name,0.0,0.0,N,N
+BOL.003.014,Quillacollo,Quillacollo,name,0.0,0.0,N,N
+BOL.003.015,Tapacari,Tapacarí,name,0.001,0.0,N,N
+BOL.003.016,Tiraque,Tiraque,name,0.0,0.0,N,N
+BOL.004,La Paz,La Paz,name,0.0,0.005,N,N
+BOL.004.001,Abel Iturralde,Abel Iturralde,name,0.0,0.017,N,N
+BOL.004.002,Aroma,Aroma,name,0.004,0.001,N,N
+BOL.004.003,Bautista Saavedra,Bautista Saavedra,name,0.0,0.0,N,N
+BOL.004.004,Camacho,Camacho,name,0.0,0.001,N,N
+BOL.004.005,Caranavi,Caranavi,name,0.0,0.001,N,N
+BOL.004.006,Franz Tamayo,Franz Tamayo,name,0.0,0.0,N,N
+BOL.004.007,General Jose Manuel,General José Manuel Pando,name,0.0,0.0,N,N
+BOL.004.008,Gualberto Villarroe,Gualberto Villarroe,name,0.001,0.393,Y,N
+BOL.004.009,Ingavi,Ingavi,name,0.0,0.001,N,N
+BOL.004.010,Inquisivi,Inquisivi,name,0.0,0.001,N,N
+BOL.004.011,Larecaja,Larecaja,name,0.0,0.0,N,N
+BOL.004.012,Loayza,Loayza,name,0.0,0.003,N,N
+BOL.004.013,Los Andes,Los Andes,name,0.0,0.0,N,N
+BOL.004.014,Manco Kapac,Manco Kapac,name,0.0,0.0,N,N
+BOL.004.015,Murillo,Murillo,name,0.001,0.0,N,N
+BOL.004.016,Muñecas,Muñecas,name,0.001,0.0,N,N
+BOL.004.017,Nor Yungas,Nor Yungas,name,0.0,0.0,N,N
+BOL.004.018,Omasuyos,Omasuyos,name,0.0,0.0,N,N
+BOL.004.019,Pacajes,Pacajes,name,0.0,0.0,N,N
+BOL.004.020,Sur Yungas,Sud Yungas,name,0.0,0.0,N,N
+BOL.005,Oruro,Oruro,name,0.0,0.0,N,N
+BOL.005.001,Abaroa,Abaroa,name,0.001,0.059,N,N
+BOL.005.002,Carangas,Carangas,name,0.0,0.0,N,N
+BOL.005.003,Cercado,Cercado,name,0.718,0.002,Y,N
+BOL.005.004,Ladislao Cabrera,Ladislao Cabrera,name,0.0,0.0,N,N
+BOL.005.005,Litoral,Litoral,name,0.0,0.0,N,N
+BOL.005.006,Mejillones,Mejillones,name,0.0,0.0,N,N
+BOL.005.007,Nor Carangas,Nor Carangas,name,0.0,0.0,N,N
+BOL.005.008,Pantaleon Dalence,Pantaleón Dalence,name,0.0,0.0,N,N
+BOL.005.009,Poopo,Poopó,name,0.0,0.0,N,N
+BOL.005.010,Sabaya,Sabaya,name,0.0,0.0,N,N
+BOL.005.011,Sajama,Sajama,name,0.0,0.0,N,N
+BOL.005.012,San Pedro De Totora,San Pedro de Totora,name,0.0,0.0,N,N
+BOL.005.013,Saucari,Saucarí,name,0.0,0.0,N,N
+BOL.005.014,Sebastian Pagador,Sebastián Pagador,name,0.1,0.0,N,N
+BOL.005.015,Sur Carangas,Sur Carangas,name,0.0,0.0,N,N
+BOL.005.016,Tomas Barron,Tomás Barrón,name,0.007,0.001,N,N
+BOL.006,Pando,Pando,name,0.011,0.0,N,N
+BOL.006.001,Abuná,Abuná,name,0.0,0.0,N,N
+BOL.006.002,Federico Roman,Federico Román,name,0.0,0.0,N,N
+BOL.006.003,Madre De Dios,Madre de Dios,name,0.059,0.001,N,N
+BOL.006.004,Manuripi,Manuripi,name,0.0,0.0,N,N
+BOL.006.005,Nicolas Suarez,Nicolás Suárez,name,0.0,0.0,N,N
+BOL.007,Potosi,Potosí,name,0.0,0.0,N,N
+BOL.007.001,Alonso de Ibañez,Alonso de Ibáñez,name,0.0,0.0,N,N
+BOL.007.002,Antonio Quijarro,Antonio Quijarro,name,0.0,0.0,N,N
+BOL.007.003,Charcas,Chárcas,name,0.0,0.0,N,N
+BOL.007.004,Chayanta,Chayanta,name,0.0,0.0,N,N
+BOL.007.005,Cornelio Saavedra,Cornelio Saavedra,name,0.0,0.0,N,N
+BOL.007.006,Daniel Campos,Daniel Campos,name,0.0,0.0,N,N
+BOL.007.007,Enrique Baldivieso,Enrique Baldivieso,name,0.0,0.0,N,N
+BOL.007.008,General Bernardino Bilbao,General Bilbao,area,0.0,0.0,N,N
+BOL.007.009,Jose Maria Linares,José María Linares,name,0.0,0.0,N,N
+BOL.007.010,Modesto Omiste,Modesto Omiste,name,0.0,0.0,N,N
+BOL.007.011,Nor Chichas,Nor Chichas,name,0.002,0.001,N,N
+BOL.007.012,Nor Lipez,Nor Lipez,name,0.0,0.0,N,N
+BOL.007.013,Rafael Bustillo,Rafael Bustillo,name,0.0,0.0,N,N
+BOL.007.014,Sur Chichas,Sur Chichas,name,0.0,0.0,N,N
+BOL.007.015,Sur Lipez,Sur Lipez,name,0.0,0.0,N,N
+BOL.007.016,Tomas Frias,Tomás Frías,name,0.0,0.0,N,N
+BOL.008,Santa Cruz,Santa Cruz,name,0.014,0.001,N,N
+BOL.008.001,Andres Ibañez,Andrés Ibáñez,name,0.0,0.0,N,N
+BOL.008.002,Angel Sandoval,Angel Sandoval,name,0.0,0.0,N,N
+BOL.008.003,Chiquitos,Chiquitos,name,0.001,0.0,N,N
+BOL.008.004,Cordillera,Cordillera,name,0.001,0.003,N,N
+BOL.008.005,Florida,Florida,name,0.0,0.0,N,N
+BOL.008.006,German Busch,Germán Busch,name,0.001,0.0,N,N
+BOL.008.007,Guarayos,Guarayos,name,0.107,0.001,N,N
+BOL.008.008,Ichilo,Ichilo,name,0.002,0.001,N,N
+BOL.008.009,Manuel María Caballero,Manuel María Caballero,name,0.0,0.001,N,N
+BOL.008.010,Obispo Santisteban,Obispo Santistéban,name,0.0,0.0,N,N
+BOL.008.011,Sara,Sara,name,0.0,0.0,N,N
+BOL.008.012,Valle Grande,Vallegrande,name,0.001,0.001,N,N
+BOL.008.013,Velasco,Velasco,name,0.007,0.0,N,N
+BOL.008.014,Warnes,Warnes,name,0.0,0.001,N,N
+BOL.008.015,Ñuflo De Chavez,Ñuflo De Chávez,name,0.024,0.001,N,N
+BOL.009,Tarija,Tarija,name,0.001,0.0,N,N
+BOL.009.001,Arce,Arce,name,0.0,0.0,N,N
+BOL.009.002,Avilez,Avilés,name,0.0,0.0,N,N
+BOL.009.003,Cercado,Cercado,name,0.886,0.0,Y,N
+BOL.009.004,Gran Chaco,Gran Chaco,name,0.003,0.0,N,N
+BOL.009.005,Mendez,Méndez,name,0.0,0.0,N,N
+BOL.009.006,O'Connor,O'Connor,name,0.0,0.0,N,N
+CAF.001,Ombella M'Poko,Ombella-M'Poko,name,0.105,0.02,N,N
+CAF.001.001,Damara,Damara,name,0.011,0.022,N,N
+CAF.001.002,Bogangolo,Bogangolo,name,0.023,0.023,N,N
+CAF.001.003,Boali,Boali,name,0.026,0.027,N,N
+CAF.001.004,Bossembélé,Bossembélé,name,0.023,0.021,N,N
+CAF.001.005,Yaloké,Yaloké,name,0.019,0.029,N,N
+CAF.002,Lobaye,Lobaye,name,0.007,0.022,N,N
+CAF.002.001,Mbaïki,Mbaïki,name,0.194,0.02,N,N
+CAF.002.002,Mongoumba,Mongoumba,name,0.019,0.063,N,N
+CAF.002.003,Boda,Boda,name,0.027,0.033,N,N
+CAF.002.004,Boganangone,Boganangone,name,0.026,0.024,N,N
+CAF.002.005,Boganda,Boganda,name,0.038,0.042,N,N
+CAF.002.006,Moboma,Mbaïki,area,0.805,0.021,Y,N
+CAF.003,Mambéré-Kadéï,Mambéré-Kadéï,name,0.552,0.033,Y,Y
+CAF.003.001,Berbérati,Berbérati,name,0.018,0.02,N,N
+CAF.003.002,Gamboula,Gamboula,name,0.032,0.004,N,N
+CAF.003.003,Sosso-Nakombo,Sosso-Nakombo,name,0.063,0.057,N,N
+CAF.003.004,Dédé-Mokouba,Dédé-Mokouba,name,0.047,0.013,N,N
+CAF.004,Nana-Mambéré,Nana-Mambéré,name,0.013,0.016,N,N
+CAF.004.001,Bouar,Bouar,name,0.014,0.01,N,N
+CAF.004.002,Baoro,Baoro,name,0.017,0.01,N,N
+CAF.004.003,Baboua,Baboua,name,0.016,0.001,N,N
+CAF.004.004,Abba,Abba,name,0.01,0.023,N,N
+CAF.005,Sangha-Mbaéré,Sangha-Mbaéré,name,0.028,0.043,N,N
+CAF.005.001,Nola,Nola,name,0.02,0.01,N,N
+CAF.005.002,Bambio,Bambio,name,0.012,0.019,N,N
+CAF.005.003,Bayanga,Bayanga,name,0.001,0.025,N,N
+CAF.006,Mambéré,Mambéré-Kadéï,area,0.481,0.023,Y,N
+CAF.006.001,Carnot,Carnot,name,0.413,0.026,Y,Y
+CAF.006.002,Amada-Gaza,Amada-Gaza,name,0.023,0.008,N,N
+CAF.006.003,Gadzi,Gadzi,name,0.021,0.012,N,N
+CAF.006.004,Semkpa-Mbaéré,Carnot,area,0.606,0.026,Y,N
+CAF.007,Ouham Pendé,Ouham-Pendé,name,0.403,0.008,Y,Y
+CAF.007.001,Bozoum,Bozoum,name,0.014,0.013,N,N
+CAF.007.002,Bocaranga,Bocaranga,name,0.014,0.013,N,N
+CAF.007.003,Koui,Koui,name,0.025,0.25,Y,N
+CAF.007.004,Bossemptélé,Bossemtélé,name,0.023,0.022,N,N
+CAF.008,Ouham,Ouham,name,0.617,0.008,Y,Y
+CAF.008.001,Bossangoa,Bossangoa,name,0.015,0.01,N,N
+CAF.008.002,Nana-Bakassa,Nana-Bakassa,name,0.023,0.021,N,N
+CAF.008.003,Markounda,Markounda,name,0.005,0.006,N,N
+CAF.008.004,Nanga-Boguila,Nagha Boguila,name,0.015,0.008,N,N
+CAF.009,Ouham-Fafa,Ouham,area,0.389,0.011,Y,N
+CAF.009.001,Batangafo,Batangafo,name,0.012,0.004,N,N
+CAF.009.002,Kabo,Kabo,name,0.219,0.01,N,N
+CAF.009.003,Bouca,Bouca,name,0.012,0.007,N,N
+CAF.009.004,Sido,Kabo,area,0.785,0.007,Y,N
+CAF.010,Lim-pendé,Ouham-Pendé,area,0.611,0.0,Y,N
+CAF.010.001,Paoua,Paoua,name,0.372,0.002,Y,Y
+CAF.010.002,Ngaoundaye,Ngaoundaye,name,0.896,0.0,Y,Y
+CAF.010.003,Ndim,Ngaoundaye,area,0.598,0.016,Y,N
+CAF.010.004,Kodi,Ngaoundaye,area,0.683,0.005,Y,N
+CAF.010.005,Taley,Paoua,area,0.63,0.012,Y,N
+CAF.011,Kémo,Kémo,name,0.014,0.019,N,N
+CAF.011.001,Sibut,Sibut,name,0.029,0.027,N,N
+CAF.011.002,Dékoa,Dékoa,name,0.031,0.026,N,N
+CAF.011.003,Mala,Mala,name,0.041,0.035,N,N
+CAF.011.004,Njoukou,Djoukou,name,0.014,0.027,N,N
+CAF.012,Nana-Gribizi,Nana-Grébizi,name,0.023,0.02,N,N
+CAF.012.001,Kaga-Bandoro,Kaga-Bandoro,name,0.48,0.007,Y,Y
+CAF.012.002,Mbrès,Mbrès,name,0.021,0.019,N,N
+CAF.012.003,Nana-Outa,Kaga-Bandoro,area,0.53,0.007,Y,N
+CAF.013,Ouaka,Ouaka,name,0.015,0.017,N,N
+CAF.013.001,Bambari,Bambari,name,0.043,0.044,N,N
+CAF.013.002,Bakala,Bakala,name,0.017,0.016,N,N
+CAF.013.003,Grimari,Grimari,name,0.039,0.03,N,N
+CAF.013.004,Kouango,Kouango,name,0.024,0.031,N,N
+CAF.013.005,Ippy,Ippy,name,0.016,0.011,N,N
+CAF.014,Bamingui-Bangoran,Bamingui-Bangoran,name,0.005,0.012,N,N
+CAF.014.001,Ndélé,Ndélé,name,0.007,0.004,N,N
+CAF.014.002,Bamingui,Bamingui,name,0.01,0.002,N,N
+CAF.015,Haute-Kotto,Haute-Kotto,name,0.011,0.007,N,N
+CAF.015.001,Bria,Bria,name,0.024,0.02,N,N
+CAF.015.002,Ouadda,Ouadda,name,0.218,0.004,N,N
+CAF.015.003,Yalinga,Yalinga,name,0.013,0.008,N,N
+CAF.015.004,Ouandja-Kotto,Ouadda,area,0.794,0.007,Y,N
+CAF.016,Vakaga,Vakaga,name,0.008,0.001,N,N
+CAF.016.001,Birao,Birao,name,0.686,0.0,Y,Y
+CAF.016.002,Ouada-Djallé,Ouanda-Djallé,name,0.016,0.006,N,N
+CAF.016.003,Ouandja,Birao,area,0.478,0.012,Y,N
+CAF.016.004,Am-Dafok,Birao,area,0.83,0.0,Y,N
+CAF.017,Basse-Kotto,Basse-Kotto,name,0.013,0.028,N,N
+CAF.017.001,Mobaye,Mobaye,name,0.028,0.061,N,N
+CAF.017.002,Alindao,Alindao,name,0.045,0.039,N,N
+CAF.017.003,Kembé,Kembé,name,0.064,0.066,N,N
+CAF.017.004,Mingala,Mingala,name,0.038,0.041,N,N
+CAF.017.005,Zangba,Zangba,name,0.031,0.059,N,N
+CAF.017.006,Satéma,Satéma,name,0.047,0.129,N,N
+CAF.018,Mbomou,Mbomou,name,0.009,0.006,N,N
+CAF.018.001,Bangassou,Bangassou,name,0.022,0.047,N,N
+CAF.018.002,Ouango,Ouango,name,0.007,0.112,N,N
+CAF.018.003,Gambo,Gambo,name,0.031,0.041,N,N
+CAF.018.004,Rafai,Rafaï,name,0.015,0.023,N,N
+CAF.018.005,Bakouma,Bakouma,name,0.023,0.018,N,N
+CAF.019,Haut-Mbomou,Haut-Mbomou,name,0.006,0.003,N,N
+CAF.019.001,Obo,Obo,name,0.27,0.038,Y,Y
+CAF.019.002,Bambouti,Bambouti,name,0.006,0.03,N,N
+CAF.019.003,Zémio,Zémio,name,0.017,0.054,N,N
+CAF.019.004,Djémah,Djéma,name,0.02,0.006,N,N
+CAF.019.005,Mboki,Obo,area,0.747,0.077,Y,N
+CAF.020,Bangui,Bangui,name,0.0,0.911,Y,N
+CAF.020.001,Bangui-Centre,Bangui,area,0.775,0.002,Y,N
+CAF.020.002,Bangui-Kagas,Bimbo,area,0.723,0.066,Y,N
+CAF.020.003,Bangui-Fleuve,Bimbo,area,0.391,0.037,Y,N
+CAF.020.004,Bangui-Rapides,Bimbo,area,0.883,0.128,Y,N
+COD.001,Kinshasa,Kinshasa,name,0.054,0.008,N,N
+COD.001.001,Kinshasa,Kinshasa,name,0.083,0.021,N,N
+COD.002,Kongo-Central,Kongo-Central,name,0.001,0.01,N,N
+COD.002.001,Matadi,Matadi,name,0.003,0.784,Y,Y
+COD.002.002,Boma,Boma,name,0.374,0.115,Y,Y
+COD.002.003,Moanda,Moanda,name,0.075,0.034,N,N
+COD.002.004,Lukula,Lukula,name,0.06,0.059,N,N
+COD.002.005,Tshela,Tshela,name,0.037,0.056,N,N
+COD.002.006,Seke-Banza,Seke-Banza,name,0.061,0.076,N,N
+COD.002.007,Luozi,Luozi,name,0.032,0.004,N,N
+COD.002.008,Songololo,Songololo,name,0.012,0.04,N,N
+COD.002.009,Mbanza-Ngungu,Mbanza-Ngungu,name,0.021,0.017,N,N
+COD.002.010,Kasangulu,Kasangulu,name,0.129,0.128,N,N
+COD.002.011,Madimba,Madimba,name,0.035,0.094,N,N
+COD.002.012,Kimvula,Kimvula,name,0.082,0.063,N,N
+COD.003,Kwango,Kwango,name,0.004,0.01,N,N
+COD.003.001,Kenge,Kenge,name,0.053,0.012,N,N
+COD.003.002,Feshi,Feshi,name,0.051,0.023,N,N
+COD.003.003,Kahemba,Kahemba,name,0.009,0.023,N,N
+COD.003.004,Kasongo-Lunda,Kasongo-Lunda,name,0.013,0.018,N,N
+COD.003.005,Popokabaka,Popokabaka,name,0.014,0.099,N,N
+COD.004,Kwilu,Kwilu,name,0.012,0.005,N,N
+COD.004.001,Bandundu,Bandundu,name,0.133,0.829,Y,Y
+COD.004.002,Bagata,Bagata,name,0.132,0.022,N,N
+COD.004.003,Kikwit,Kikwit,name,0.039,0.631,Y,Y
+COD.004.004,Bulungu,Bulungu,name,0.018,0.235,N,N
+COD.004.005,Idiofa,Idiofa,name,0.035,0.133,N,N
+COD.004.006,Gungu,Gungu,name,0.199,0.045,N,N
+COD.004.007,Masi-Manimba,Masi-Manimba,name,0.239,0.02,N,N
+COD.005,Maï-Ndombe,Mai-Ndombe,name,0.006,0.032,N,N
+COD.005.001,Inongo,Inongo,name,0.146,0.133,N,N
+COD.005.002,Kiri,Kiri,name,0.074,0.232,N,N
+COD.005.003,Oshwe,Oshwe,name,0.05,0.096,N,N
+COD.005.004,Kutu,Kutu,name,0.188,0.115,N,N
+COD.005.005,Kwamouth,Kwamouth,name,0.025,0.023,N,N
+COD.005.006,Bolobo,Bolobo,name,0.025,0.108,N,N
+COD.005.007,Yumbi,Yumbi,name,0.079,0.456,Y,Y
+COD.005.008,Mushie,Mushie,name,0.23,0.024,N,N
+COD.006,Equateur,Équateur,name,0.051,0.017,N,N
+COD.006.001,Mbandaka,Mbandaka,name,0.144,0.813,Y,Y
+COD.006.002,Bikoro,Bikoro,name,0.219,0.087,N,N
+COD.006.003,Lukolela,Lukolela,name,0.088,0.129,N,N
+COD.006.004,Bomongo,Bomongo,name,0.199,0.043,N,N
+COD.006.005,Makanza,Makanza,name,0.125,0.285,Y,Y
+COD.006.006,Basankusu,Basankusu,name,0.147,0.075,N,N
+COD.006.007,Bolomba,Bolomba,name,0.114,0.152,N,N
+COD.006.008,Ingende,Ingende,name,0.166,0.103,N,N
+COD.007,Sud-Ubangi,Sud-Ubangi,name,0.032,0.008,N,N
+COD.007.001,Gemena,Gemena,name,0.04,0.082,N,N
+COD.007.002,Budjala,Budjala,name,0.063,0.027,N,N
+COD.007.003,Kungu,Kungu,name,0.029,0.042,N,N
+COD.007.004,Libenge,Libenge,name,0.051,0.006,N,N
+COD.007.005,Zongo,Zongo,name,0.059,0.199,N,N
+COD.008,Nord-Ubangi,Nord-Ubangi,name,0.017,0.027,N,N
+COD.008.001,Gbadolite,Gbadolite,name,0.009,0.38,Y,Y
+COD.008.002,Mobayi-Mbongo,Mobayi-Mbongo,name,0.192,0.064,N,N
+COD.008.003,Yakoma,Yakoma,name,0.048,0.102,N,N
+COD.008.004,Businga,Businga,name,0.146,0.114,N,N
+COD.008.005,Bosobolo,Bosobolo,name,0.025,0.034,N,N
+COD.009,Mongala,Mongala,name,0.016,0.051,N,N
+COD.009.001,Lisala,Lisala,name,0.079,0.026,N,N
+COD.009.002,Bumba,Bumba,name,0.009,0.098,N,N
+COD.009.003,Bongandanga,Bongandanga,name,0.051,0.098,N,N
+COD.010,Tshuapa,Tshuapa,name,0.038,0.017,N,N
+COD.010.001,Boende,Boende,name,0.083,0.334,Y,Y
+COD.010.002,Befale,Befale,name,0.086,0.047,N,N
+COD.010.003,Djolu,Djolu,name,0.105,0.07,N,N
+COD.010.004,Ikela,Ikela,name,0.121,0.178,N,N
+COD.010.005,Bokungu,Bokungu,name,0.085,0.185,N,N
+COD.010.006,Monkoto,Monkoto,name,0.238,0.041,N,N
+COD.011,Tshopo,Tshopo,name,0.022,0.028,N,N
+COD.011.001,Kisangani,Kisangani,name,0.182,0.574,Y,Y
+COD.011.002,Ubundu,Ubundu,name,0.173,0.058,N,N
+COD.011.003,Opala,Opala,name,0.14,0.111,N,N
+COD.011.004,Isangi,Isangi,name,0.102,0.129,N,N
+COD.011.005,Yahuma,Yahuma,name,0.13,0.01,N,N
+COD.011.006,Basoko,Basoko,name,0.024,0.012,N,N
+COD.011.007,Banalia,Banalia,name,0.063,0.026,N,N
+COD.011.008,Bafwasende,Bafwasende,name,0.04,0.087,N,N
+COD.012,Bas-Uele,Lower Uele,area,0.015,0.02,N,N
+COD.012.001,Buta,Buta,name,0.05,0.105,N,N
+COD.012.002,Aketi,Aketi,name,0.073,0.028,N,N
+COD.012.003,Bondo,Bondo,name,0.017,0.051,N,N
+COD.012.004,Ango,Ango,name,0.06,0.037,N,N
+COD.012.005,Poko,Poko,name,0.026,0.062,N,N
+COD.012.006,Bambesa,Bambesa,name,0.125,0.056,N,N
+COD.013,Haut-Uele,Upper Uele,area,0.033,0.016,N,N
+COD.013.001,Rungu,Rungu,name,0.165,0.05,N,N
+COD.013.002,Niangara,Niangara,name,0.04,0.081,N,N
+COD.013.003,Dungu,Dungu,name,0.066,0.023,N,N
+COD.013.004,Faradje,Faradje,name,0.026,0.078,N,N
+COD.013.005,Watsa,Watsa,name,0.058,0.044,N,N
+COD.013.006,Wamba,Wamba,name,0.097,0.129,N,N
+COD.014,Ituri,Ituri,name,0.025,0.028,N,N
+COD.014.001,Irumu,Irumu,name,0.043,0.025,N,N
+COD.014.002,Mambasa,Mambasa,name,0.061,0.033,N,N
+COD.014.003,Djugu,Djugu,name,0.024,0.199,N,N
+COD.014.004,Mahagi,Mahagi,name,0.05,0.041,N,N
+COD.014.005,Aru,Aru,name,0.052,0.047,N,N
+COD.015,Nord-Kivu,North Kivu,name,0.033,0.01,N,N
+COD.015.001,Goma,Goma,name,0.063,0.502,Y,Y
+COD.015.002,Nyiragongo,Nyiragongo,name,0.116,0.13,N,N
+COD.015.003,Masisi,Masisi,name,0.118,0.07,N,N
+COD.015.004,Walikale,Walikale,name,0.091,0.041,N,N
+COD.015.005,Lubero,Lubero,name,0.08,0.098,N,N
+COD.015.006,Oïcha,Oïcha,name,0.083,0.074,N,N
+COD.015.007,Beni,Beni,name,0.123,0.57,Y,Y
+COD.015.008,Butembo,Butembo,name,0.264,0.029,Y,Y
+COD.015.009,Rutshuru,Rutshuru,name,0.023,0.15,N,N
+COD.016,Sud-Kivu,South Kivu,area,0.007,0.006,N,N
+COD.016.001,Bukavu,Bukavu,name,0.174,0.036,N,N
+COD.016.002,Kabare,Kabare,name,0.18,0.198,N,N
+COD.016.003,Shabunda,Shabunda,name,0.02,0.025,N,N
+COD.016.004,Kalehe,Kalehe,name,0.063,0.093,N,N
+COD.016.005,Idjwi,Idjwi,name,0.165,0.101,N,N
+COD.016.006,Walungu,Walungu,name,0.294,0.139,Y,Y
+COD.016.007,Uvira,Uvira,name,0.05,0.055,N,N
+COD.016.008,Fizi,Fizi,name,0.028,0.039,N,N
+COD.016.009,Mwenga,Mwenga,name,0.061,0.037,N,N
+COD.017,Maniema,Maniema,name,0.029,0.029,N,N
+COD.017.001,Kindu,Kindu,name,0.17,0.784,Y,Y
+COD.017.002,Kailo,Kailo,name,0.082,0.039,N,N
+COD.017.003,Punia,Punia,name,0.027,0.089,N,N
+COD.017.004,Lubutu,Lubutu,name,0.021,0.088,N,N
+COD.017.005,Pangi,Pangi,name,0.062,0.043,N,N
+COD.017.006,Kabambare,Kabambare,name,0.03,0.026,N,N
+COD.017.007,Kasongo,Kasongo,name,0.073,0.082,N,N
+COD.017.008,Kibombo,Kibombo,name,0.009,0.041,N,N
+COD.018,Haut-Katanga,Haut-Katanga,name,0.019,0.024,N,N
+COD.018.001,Lubumbashi,Lubumbashi,name,0.233,0.09,N,N
+COD.018.002,Kipushi,Kipushi,name,0.028,0.191,N,N
+COD.018.003,Sakania,Sakania,name,0.074,0.004,N,N
+COD.018.004,Kambove,Kambove,name,0.033,0.054,N,N
+COD.018.005,Likasi,Likasi,name,0.188,0.133,N,N
+COD.018.006,Kasenga,Kasenga,name,0.036,0.055,N,N
+COD.018.007,Mitwaba,Mitwaba,name,0.034,0.072,N,N
+COD.018.008,Pweto,Pweto,name,0.065,0.039,N,N
+COD.019,Lualaba,Lualaba,name,0.031,0.016,N,N
+COD.019.001,Kolwezi,Kolwezi,name,0.742,0.684,Y,Y
+COD.019.002,Mutshatsha,Mutshatsha,name,0.064,0.106,N,N
+COD.019.003,Lubudi,Lubudi,name,0.176,0.098,N,N
+COD.019.004,Dilolo,Dilolo,name,0.015,0.034,N,N
+COD.019.005,Sandoa,Sandoa,name,0.059,0.056,N,N
+COD.019.006,Kapanga,Kapanga,name,0.073,0.041,N,N
+COD.020,Haut-Lomami,Haut-Lomami,name,0.026,0.024,N,N
+COD.020.001,Kamina,Kamina,name,0.01,0.02,N,N
+COD.020.002,Kaniama,Kaniama,name,0.044,0.02,N,N
+COD.020.003,Kabongo,Kabongo,name,0.036,0.05,N,N
+COD.020.004,Malemba-Nkulu,Malemba-Nkulu,name,0.039,0.033,N,N
+COD.020.005,Bukama,Bukama,name,0.024,0.015,N,N
+COD.021,Tanganyika,Tanganyika,name,0.016,0.023,N,N
+COD.021.001,Kalemie,Kalemie,name,0.104,0.045,N,N
+COD.021.002,Moba,Moba,name,0.044,0.066,N,N
+COD.021.003,Manono,Manono,name,0.036,0.041,N,N
+COD.021.004,Kabalo,Kabalo,name,0.036,0.048,N,N
+COD.021.005,Kongolo,Kongolo,name,0.067,0.034,N,N
+COD.021.006,Nyunzu,Nyunzu,name,0.066,0.083,N,N
+COD.022,Lomami,Lomami,name,0.032,0.044,N,N
+COD.022.001,Kabinda,Kabinda,name,0.054,0.112,N,N
+COD.022.002,Mwene-Ditu,Mwene-Ditu,name,0.142,0.772,Y,Y
+COD.022.003,Luilu,Luilu,name,0.064,0.069,N,N
+COD.022.004,Kamiji,Kamiji,name,0.054,0.14,N,N
+COD.022.005,Ngandajika,Ngandajika,name,0.064,0.043,N,N
+COD.022.006,Lubao,Lubao,name,0.086,0.035,N,N
+COD.023,Kasaï-Oriental,Kasai-Oriental,name,0.055,0.021,N,N
+COD.023.001,Mbuji-Mayi,Mbuji-Mayi,name,0.065,0.23,N,N
+COD.023.002,Tshilenge,Tshilenge,name,0.044,0.034,N,N
+COD.023.003,Miabi,Miabi,name,0.035,0.135,N,N
+COD.023.004,Kabeya-Kamwanga,Kabeya-Kamwanga,name,0.065,0.18,N,N
+COD.023.005,Lupatapata,Lupatapata,name,0.284,0.064,Y,Y
+COD.023.006,Katanda,Katanda,name,0.228,0.032,N,N
+COD.024,Sankuru,Sankuru,name,0.022,0.035,N,N
+COD.024.001,Lusambo,Lusambo,name,0.047,0.342,Y,Y
+COD.024.002,Lodja,Lodja,name,0.41,0.267,Y,Y
+COD.024.003,Kole,Kole,name,0.153,0.07,N,N
+COD.024.004,Lomela,Lomela,name,0.093,0.062,N,N
+COD.024.005,Katako Kombe,Katako-Kombe,name,0.271,0.102,Y,Y
+COD.024.006,Lubefu,Lubefu,name,0.109,0.286,Y,Y
+COD.025,Kasaï-Central,Kasai-Oriental,name,0.994,0.999,Y,N
+COD.025.001,Kananga,Kananga,name,0.021,0.51,Y,Y
+COD.025.002,Dibaya,Dibaya,name,0.074,0.05,N,N
+COD.025.003,Luiza,Luiza,name,0.032,0.024,N,N
+COD.025.004,Kazumba,Kazumba,name,0.044,0.013,N,N
+COD.025.005,Demba,Demba,name,0.075,0.053,N,N
+COD.025.006,Dimbelenge,Dimbelenge,name,0.017,0.046,N,N
+COD.026,Kasaï,Kasai,name,0.011,0.025,N,N
+COD.026.001,Kamonia,Kamonia,name,0.009,0.011,N,N
+COD.026.002,Luebo,Luebo,name,0.016,0.04,N,N
+COD.026.003,Ilebo,Ilebo,name,0.03,0.019,N,N
+COD.026.004,Mweka,Mweka,name,0.026,0.032,N,N
+COD.026.005,Dekese,Dekese,name,0.008,0.039,N,N
+DJI.001,Ali Sabieh,Ali Sabieh,name,0.02,0.017,N,N
+DJI.001.001,Ali Addeh,Ali Sabeh,area,0.703,0.0,Y,N
+DJI.001.002,Ali Sabieh,Ali Sabeh,name,0.805,0.199,Y,N
+DJI.001.003,Holl-Holl,Ali Sabeh,area,0.6,0.07,Y,N
+DJI.002,Arta,Arta,name,0.021,0.188,N,N
+DJI.002.001,Arta,Dilkhil,area,0.545,0.544,Y,N
+DJI.002.002,Damarjog,Djibouti,area,0.708,0.093,Y,N
+DJI.003,Dikhill,Dikhil,name,0.051,0.011,N,N
+DJI.003.001,As Eyla,As Eyla,name,0.243,0.05,N,N
+DJI.003.002,Dickil,Dilkhil,area,0.653,0.339,Y,N
+DJI.003.003,Mouloud,Dilkhil,area,0.839,0.001,Y,N
+DJI.003.004,Yoboki,YobokiI,name,0.156,0.073,N,N
+DJI.004,Djibouti,Djibouti,name,0.095,0.061,N,N
+DJI.004.001,Balbala 4Eme,Djibouti,area,0.979,0.0,Y,N
+DJI.004.002,Balbala 5Eme,Djibouti,area,0.97,0.0,Y,N
+DJI.004.003,Boulhoas 2Eme,Djibouti,area,0.977,0.0,Y,N
+DJI.004.004,Boulhoas 3Eme,Djibouti,area,0.972,0.0,Y,N
+DJI.004.005,Djibouti Ville,Djibouti,area,0.802,0.0,Y,N
+DJI.004.006,Ras Dika & Boulhaos 1Er,Djibouti,area,0.981,0.0,Y,N
+DJI.005,Obock,Obock,name,0.033,0.002,N,N
+DJI.005.001,Alaili Dada,Alaili Dadda,name,0.001,0.486,Y,N
+DJI.005.002,Obock,Obock,name,0.556,0.0,Y,N
+DJI.005.003,Obock Ville,Obock,area,0.992,0.0,Y,N
+DJI.006,Tadjourah,Tadjourah,name,0.014,0.024,N,N
+DJI.006.001,Adailou,Randa,area,0.428,0.113,Y,N
+DJI.006.002,Dorra,Dorra,name,0.027,0.364,Y,N
+DJI.006.003,Lac Assal,Balha,area,0.623,0.377,Y,N
+DJI.006.004,Randa,Randa,name,0.743,0.107,Y,N
+DJI.006.005,Tadjourah,Tadjourah,name,0.408,0.221,Y,N
+ETH.001,Tigray,Tigray,name,0.354,0.001,Y,Y
+ETH.001.001,North Western,North Western,name,0.23,0.001,N,N
+ETH.001.002,Central,Central,name,0.092,0.012,N,N
+ETH.001.003,Eastern,"Eastern
+",name,0.005,0.026,N,N
+ETH.001.004,Southern,Southern,name,0.757,0.001,Y,Y
+ETH.001.005,South Eastern,Southern,name,0.531,0.142,Y,Y
+ETH.001.006,Mekelle,Southern,area,0.969,0.0,Y,N
+ETH.002,Afar,Somali,area,0.004,0.001,N,N
+ETH.002.001,Awsi /Zone 1,Zone 1,area,0.181,0.046,N,N
+ETH.002.002,Kilbati /Zone 2,Zone 2,area,0.011,0.083,N,N
+ETH.002.003,Gabi /Zone 3,Zone 3,area,0.395,0.005,Y,Y
+ETH.002.004,Fanti /Zone 4,Zone 4,area,0.124,0.156,N,N
+ETH.002.005,Hari /Zone 5,Zone 5,area,0.138,0.159,N,N
+ETH.002.006,Mahi /Zone 6,Zone 3,area,0.667,0.365,Y,N
+ETH.003,Amhara,Amhara,name,0.001,0.001,N,N
+ETH.003.001,North Gondar,North Gonder,name,0.839,0.004,Y,N
+ETH.003.002,South Gondar,South Gonder,name,0.01,0.006,N,N
+ETH.003.003,North Wello,North Wollo,name,0.097,0.008,N,N
+ETH.003.004,South Wello,South Wollo,name,0.009,0.079,N,N
+ETH.003.005,North Shewa (AM),North Shewa(R3),name,0.005,0.01,N,N
+ETH.003.006,East Gojam,East Gojam,name,0.017,0.005,N,N
+ETH.003.007,West Gojam,West Gojam,name,0.512,0.016,Y,Y
+ETH.003.008,Wag Hamra,Wag Himra,name,0.015,0.012,N,N
+ETH.003.009,Awi,Awi/Agew,area,0.011,0.025,N,N
+ETH.003.010,Oromo Nationality Administration,Oromia,area,0.097,0.032,N,N
+ETH.003.011,Central Gondar,North Gonder,area,0.546,0.006,Y,N
+ETH.003.012,West Gondar,North Gonder,area,0.616,0.0,Y,N
+ETH.003.013,North Gojam,West Gojam,area,0.526,0.029,Y,N
+ETH.003.014,Bahir Dar town Admin,West Gojam,area,0.977,0.059,Y,N
+ETH.004,Oromia,Oromia,name,0.582,0.0,Y,N
+ETH.004.001,West Wellega,West Wellega,name,0.043,0.008,N,N
+ETH.004.002,East Wellega,East Wellega,name,0.034,0.015,N,N
+ETH.004.003,Ilu Aba Bora,Ilubabor,name,0.383,0.043,Y,N
+ETH.004.004,Jimma,Jimma,name,0.666,0.014,Y,N
+ETH.004.005,West Shewa,Jimma,area,0.732,0.017,Y,N
+ETH.004.006,North Shewa (OR),North Shewa(R4),name,0.061,0.018,N,N
+ETH.004.007,East Shewa,West Arsi,area,0.641,0.058,Y,N
+ETH.004.008,Arsi,Arsi,name,0.036,0.02,N,N
+ETH.004.009,West Hararge,West Harerge,name,0.017,0.021,N,N
+ETH.004.010,East Hararge,East Harerge,name,0.012,0.009,N,N
+ETH.004.011,Bale,Bale,name,0.625,0.008,Y,N
+ETH.004.012,Borena,Borena,name,0.4,0.0,Y,N
+ETH.004.013,South West Shewa,South West Shewa,name,0.091,0.044,N,N
+ETH.004.014,Guji,Guji,name,0.482,0.004,Y,Y
+ETH.004.015,West Guji,Borena,area,0.84,0.148,Y,N
+ETH.004.016,Buno Bedele,Ilubabor,area,0.631,0.056,Y,N
+ETH.004.017,West Arsi,West Arsi,name,0.534,0.019,Y,N
+ETH.004.018,Kelem Wellega,Kelem Wellega,name,0.025,0.044,N,N
+ETH.004.019,Horo Gudru Wellega,Horo Guduru,area,0.021,0.03,N,N
+ETH.004.020,Shager City,North Shewa(R4),area,0.953,0.647,Y,N
+ETH.004.021,East Bale,Bale,area,0.54,0.006,Y,N
+ETH.004.022,East Borena,Borena,area,0.754,0.562,Y,N
+ETH.005,Somali,Somali,name,0.994,0.995,Y,N
+ETH.005.001,Siti,Siti,name,0.007,0.011,N,N
+ETH.005.002,Fafan,Fafan,name,0.037,0.306,Y,N
+ETH.005.003,Jarar,Jarar,name,0.204,0.184,N,N
+ETH.005.004,Erer,Nogob,area,0.321,0.017,Y,N
+ETH.005.005,Korahe,Korahe,name,0.238,0.258,Y,N
+ETH.005.006,Shabelle,Shabelle,name,0.386,0.405,Y,N
+ETH.005.007,Doolo,Doolo,name,0.139,0.028,N,N
+ETH.005.008,Afder,Afder,name,0.317,0.014,Y,N
+ETH.005.009,Liban,Liben,name,0.336,0.243,Y,N
+ETH.005.010,Nogob,Nogob,name,0.707,0.741,Y,N
+ETH.005.011,Daawa,Liben,area,0.66,0.0,Y,N
+ETH.006,Benishangul-Gumuz,Beneshangul Gumu,name,0.002,0.001,N,N
+ETH.006.001,Metekel,Metekel,name,0.012,0.004,N,N
+ETH.006.002,Assosa,Asosa,name,0.209,0.019,N,N
+ETH.006.003,Kamashi,Kemashi,name,0.035,0.031,N,N
+ETH.006.004,Mao-komo Special,Asosa,area,0.784,0.002,Y,N
+ETH.007,Central Ethiopia,Oromia,area,0.978,0.0,Y,N
+ETH.007.001,Kebena Special,Jimma,area,0.996,0.0,Y,N
+ETH.007.002,Guraghe,Jimma,area,0.928,0.002,Y,N
+ETH.007.003,Hadiya,Jimma,area,0.943,0.152,Y,N
+ETH.007.004,Kembata,KT,area,0.31,0.05,Y,N
+ETH.007.005,East Guraghe,Jimma,area,0.976,0.003,Y,N
+ETH.007.006,Halaba,West Arsi,area,0.964,0.032,Y,N
+ETH.007.007,Siltie,West Arsi,area,0.909,0.086,Y,N
+ETH.007.008,Yem,Jimma,area,0.986,0.0,Y,N
+ETH.007.009,Mareko Special,Jimma,area,0.994,0.002,Y,N
+ETH.007.010,Tembaro Special,KT,area,0.788,0.124,Y,N
+ETH.008,South Ethiopia,Oromia,area,0.936,0.0,Y,N
+ETH.008.001,Wolayita,Wolayita,name,0.023,0.034,N,N
+ETH.008.002,Gamo,South Omo,area,0.821,0.015,Y,N
+ETH.008.003,Gofa,South Omo,area,0.886,0.0,Y,N
+ETH.008.004,Basketo,South Omo,area,0.983,0.0,Y,N
+ETH.008.005,Ari,South Omo,area,0.938,0.0,Y,N
+ETH.008.006,Alle Special,Segen Peoples',area,0.878,0.002,Y,N
+ETH.008.007,Derashe,Segen Peoples',area,0.906,0.083,Y,N
+ETH.008.008,Kore,Segen Peoples',area,0.765,0.015,Y,N
+ETH.008.009,Konso,Segen Peoples',area,0.665,0.006,Y,Y
+ETH.008.010,Burji,Segen Peoples',area,0.799,0.004,Y,N
+ETH.008.011,Gedeo,Gedio,name,0.006,0.022,N,N
+ETH.008.012,South Omo,South Omo,name,0.509,0.003,Y,N
+ETH.009,South West Ethiopia,Oromia,area,0.948,0.0,Y,N
+ETH.009.001,Sheka,Sheka,name,0.041,0.039,N,N
+ETH.009.002,Kefa,Keffa,name,0.434,1,Y,N
+ETH.009.003,Bench Sheko,Bench Maji,area,0.757,0.012,Y,N
+ETH.009.004,Dawuro,South Omo,area,0.891,0.012,Y,N
+ETH.009.005,West Omo,Bench Maji,area,0.244,0.01,N,N
+ETH.009.006,Konta,South Omo,area,0.938,0.011,Y,N
+ETH.010,Gambela,Oromia,area,0.958,0.0,Y,N
+ETH.010.001,Nuwer,Nuer,name,0.017,0.003,N,N
+ETH.010.002,Agnewak,Agnuak,area,0.096,0.004,N,N
+ETH.010.003,Majang,Majang,name,0.018,0.015,N,N
+ETH.010.004,Itang Special,Agnuak,area,0.907,0.011,Y,N
+ETH.011,Harari,Somali,area,0.99,0.01,Y,N
+ETH.011.001,Harari,Hareri,name,0.01,0.01,N,N
+ETH.012,Addis Ababa,Addis Ababa,name,0.01,0.01,N,N
+ETH.012.001,Region 14,Region 14,name,0.01,0.01,N,N
+ETH.013,Dire Dawa,Oromia,area,0.996,0.0,Y,N
+ETH.013.001,Dire Dawa urban,Dire Dawa,area,0.926,0.0,Y,N
+ETH.013.002,Dire Dawa rural,Dire Dawa,area,0.081,0.007,N,N
+ETH.014,Sidama,Oromia,area,0.989,0.0,Y,N
+ETH.014.001,Hawassa town Admin,Sidama,area,0.97,0.0,Y,N
+ETH.014.002,Northern,Sidama,area,0.777,0.001,Y,N
+ETH.014.003,Central,Sidama,area,0.723,0.003,Y,Y
+ETH.014.004,Southern,Sidama,area,0.815,0.003,Y,N
+ETH.014.005,Eastern,Sidama,area,0.734,0.006,Y,N
+ETH.015,Contested,Tigray,area,0.627,0.002,Y,N
+ETH.015.001,Area 1,Western,area,0.0,0.003,N,N
+ETH.015.002,Area 2,North Western,area,0.716,0.007,Y,N
+ETH.015.003,Area 3,Southern,area,0.745,0.004,Y,N
+GEO.001,Abkhazeti (Abkhazia) Autonomous Republic,Abkhazia,area,0.002,0.009,N,N
+GEO.001.001,Gagra,Gagra,name,0.088,0.001,N,N
+GEO.001.002,Gali,Gali,name,0.152,0.212,N,N
+GEO.001.003,Gudauta,Gudauta,name,0.073,0.077,N,N
+GEO.001.004,Gulripshi,Gulripshi,name,0.06,0.064,N,N
+GEO.001.005,Ochamchire,Ochamchire,name,0.065,0.122,N,N
+GEO.001.006,Sokhumi,Sokhumi,name,0.041,0.097,N,N
+GEO.001.007,Sokhumi (City),Sokhumi,area,0.956,0.116,Y,N
+GEO.002,Adjara (Adjaria) Autonomous Republic,Adjara,area,0.032,0.0,N,N
+GEO.002.001,Batumi (City),Khelvachauri,area,0.72,0.053,Y,N
+GEO.002.002,Keda,Keda,name,0.216,0.041,N,N
+GEO.002.003,Khelvachauri,Khelvachauri,name,0.153,0.075,N,N
+GEO.002.004,Khulo,Khulo,name,0.134,0.06,N,N
+GEO.002.005,Kobuleti,Kobuleti,name,0.238,0.179,N,N
+GEO.002.006,Shuakhevi,Shuakhevi,name,0.188,0.056,N,N
+GEO.003,Guria,Guria,name,0.035,0.047,N,N
+GEO.003.001,Chokhatauri,Chokhatauri,name,0.242,0.247,N,N
+GEO.003.002,Lanchkhuti,Lanchkhuti,name,0.445,0.383,Y,N
+GEO.003.003,Ozurgeti,Ozurgeti,name,0.337,0.327,Y,N
+GEO.004,Imereti,Imereti,name,0.022,0.044,N,N
+GEO.004.001,Baghdati,Baghdati,name,0.153,0.182,N,N
+GEO.004.002,Chiatura,Chiatura,name,0.164,0.2,N,N
+GEO.004.003,Kharagauli,Kharagauli,name,0.112,0.163,N,N
+GEO.004.004,Khoni,Khoni,name,0.202,0.289,Y,N
+GEO.004.005,Kutaisi,Tsqaltubo,area,0.956,0.472,Y,N
+GEO.004.006,Sachkhere,Sachkhere,name,0.113,0.239,N,N
+GEO.004.007,Samtredia,Samtredia,name,0.307,0.394,Y,N
+GEO.004.008,Terjola,Terjola,name,0.249,0.279,Y,N
+GEO.004.009,Tqibuli,Tkibuli,name,0.208,0.245,N,N
+GEO.004.010,Tsqaltubo,Tsqaltubo,name,0.212,0.222,N,N
+GEO.004.011,Vani,Vani,name,0.187,0.219,N,N
+GEO.004.012,Zestaponi,Zestaponi,name,0.203,0.252,Y,N
+GEO.005,Kakheti,Kakheti,name,0.01,0.002,N,N
+GEO.005.001,Akhmeta,Akhmeta,name,0.053,0.04,N,N
+GEO.005.002,Dedoplistsqaro,Dedoplis Tskaro,name,0.04,0.028,N,N
+GEO.005.003,Gurjaani,Gurjaani,name,0.05,0.095,N,N
+GEO.005.004,Lagodekhi,Lagodekhi,name,0.027,0.087,N,N
+GEO.005.005,Qvareli,Qvareli,name,0.013,0.089,N,N
+GEO.005.006,Sagarejo,Sagarejo,name,0.055,0.073,N,N
+GEO.005.007,Sighnaghi,Sighnaghi,name,0.121,0.096,N,N
+GEO.005.008,Telavi,Telavi,name,0.113,0.061,N,N
+GEO.006,Kvemo Kartli,Kvemo Kartli,name,0.044,0.014,N,N
+GEO.006.001,Bolnisi,Bolnisi,name,0.143,0.083,N,N
+GEO.006.002,Dmanisi,Dmanisi,name,0.077,0.054,N,N
+GEO.006.003,Gardabani,Gardabani,name,0.228,0.046,N,N
+GEO.006.004,Marneuli,Marneuli,name,0.049,0.098,N,N
+GEO.006.005,Rustavi (City),Gardabani,area,0.942,0.009,Y,N
+GEO.006.006,Tetritsqaro,Tetri Sqaro,name,0.049,0.107,N,N
+GEO.006.007,Tsalka,Tsalka,name,0.078,0.077,N,N
+GEO.007,Mtskheta-Mtianeti,Mtskheta-Mtianeti,name,0.048,0.018,N,N
+GEO.007.001,Akhalgori,Akhalgori,name,0.145,0.179,N,N
+GEO.007.002,Dusheti,Dusheti,name,0.064,0.058,N,N
+GEO.007.003,Mtskheta,Mtskheta,name,0.149,0.051,N,N
+GEO.007.004,Qazbegi,Kazbegi,name,0.171,0.025,N,N
+GEO.007.005,Tianeti,Tianeti,name,0.071,0.125,N,N
+GEO.008,Racha-Lechkhumi-Kvemo Svaneti,Racha-Lechkhumi and Kvemo Svaneti,name,0.02,0.026,N,N
+GEO.008.001,Ambrolauri,Ambrolauri,name,0.098,0.172,N,N
+GEO.008.002,Lentekhi,Lentekhi,name,0.106,0.132,N,N
+GEO.008.003,Oni,Oni,name,0.119,0.012,N,N
+GEO.008.004,Tsageri,Tsageri,name,0.096,0.194,N,N
+GEO.009,Samegrelo-Zemo Svaneti,Samegrelo-Zemo Svaneti,name,0.017,0.02,N,N
+GEO.009.001,Abasha,Abasha,name,0.362,0.415,Y,N
+GEO.009.002,Chkhorotsqu,Chkhorotsku,name,0.209,0.223,N,N
+GEO.009.003,Khobi,Khobi,name,0.31,0.275,Y,N
+GEO.009.004,Martvili,Martvili,name,0.125,0.215,N,N
+GEO.009.005,Mestia,Mestia,name,0.059,0.027,N,N
+GEO.009.006,Poti City,Lanchkhuti,area,0.931,0.377,Y,N
+GEO.009.007,Senaki,Senaki,name,0.349,0.339,Y,N
+GEO.009.008,Tsalenjikha,Tsalenjikha,name,0.117,0.212,N,N
+GEO.009.009,Zugdidi,Zugdidi,name,0.301,0.344,Y,N
+GEO.010,Samtskhe-Javakheti,Samtskhe–Javakheti,name,0.009,0.019,N,N
+GEO.010.001,Adigeni,Adigeni,name,0.182,0.069,N,N
+GEO.010.002,Akhalkalaki,Akhalkalaki,name,0.094,0.027,N,N
+GEO.010.003,Akhaltsikhe,Akhaltsikhe,name,0.127,0.047,N,N
+GEO.010.004,Aspindza,Aspindza,name,0.119,0.029,N,N
+GEO.010.005,Borjomi,Borjomi,name,0.113,0.109,N,N
+GEO.010.006,Ninotsminda,Ninotsminda,name,0.07,0.039,N,N
+GEO.011,Shida Kartli,Shida Kartli,name,0.047,0.046,N,N
+GEO.011.001,Gori,Gori,name,0.063,0.1,N,N
+GEO.011.002,Java,Java,name,0.174,0.135,N,N
+GEO.011.003,Kareli,Kareli,name,0.075,0.096,N,N
+GEO.011.004,Kaspi,Kaspi,name,0.059,0.076,N,N
+GEO.011.005,Khashuri,Khashuri,name,0.098,0.115,N,N
+GEO.011.006,Tskhinvali (City),Gori,area,0.996,0.0,Y,N
+GEO.012,Tbilisi (City),Tbilisi,area,0.031,0.52,Y,N
+GEO.012.001,Area without administration at the 2nd level,Tbilisi,area,0.042,0.371,Y,N
+KGZ.001,Issyk-Kul,Issyk-Kul Region,area,0.005,0.011,N,N
+KGZ.001.001,Ak-Suu,Ak-Suu,name,0.044,0.028,N,N
+KGZ.001.002,Jeti-Oguz,Jeti-Oguz,name,0.026,0.031,N,N
+KGZ.001.003,Issyk-Kul,Issyk Kul,name,0.03,0.035,N,N
+KGZ.001.004,Ton,Tong,name,0.099,0.053,N,N
+KGZ.001.005,Tup,Tup,name,0.18,0.071,N,N
+KGZ.001.006,Karakol (city),Ak-Suu,area,0.995,0.025,Y,N
+KGZ.001.007,Balykchy (city),Issyk Kul,area,0.995,0.11,Y,N
+KGZ.002,Jalal-Abad,Jalal-Abad Region,area,0.013,0.131,N,N
+KGZ.002.001,Ala-Buka,Ala-Buka,name,0.054,0.029,N,N
+KGZ.002.002,Bazar-Korgon,Bazar-Korgon,name,0.21,0.22,N,N
+KGZ.002.003,Aksy,Aksy,name,0.062,0.049,N,N
+KGZ.002.004,Nooken,Nooken,name,0.12,0.139,N,N
+KGZ.002.005,Suzak,Suzak,name,0.237,0.209,N,N
+KGZ.002.006,Kok-Zhangak (city),Suzak,area,0.987,0.0,Y,N
+KGZ.002.007,Toguz-Toro,Toguz-Toro,name,0.194,0.173,N,N
+KGZ.002.008,Toktogul,Toktogul,name,0.104,0.072,N,N
+KGZ.002.009,Chatkal,Chatkal,name,0.048,0.036,N,N
+KGZ.002.010,Jalal-Abad (city),Suzak,area,0.981,0.0,Y,N
+KGZ.002.011,Tash-Kumir (city),Aksy,area,0.99,0.199,Y,N
+KGZ.002.012,Mailuu-Suu (city),Nooken,area,0.936,0.0,Y,N
+KGZ.002.013,Kara-Kul (city),Toktogul,area,1.0,0.0,Y,N
+KGZ.003,Naryn,Naryn Region,area,0.095,0.009,N,N
+KGZ.003.001,Ak-Tala,Ak-Talaa,name,0.128,0.135,N,N
+KGZ.003.002,Ak-Bashy,At-Bashy,name,0.021,0.099,N,N
+KGZ.003.003,Jumgal,Jumgal,name,0.289,0.252,Y,N
+KGZ.003.004,Kochokor,Kochkor,name,0.163,0.075,N,N
+KGZ.003.005,Naryn,Naryn,name,0.254,0.137,Y,N
+KGZ.003.006,Naryn (city),Naryn,area,0.995,0.0,Y,N
+KGZ.004,Batken,Batken Region,area,0.028,0.01,N,N
+KGZ.004.001,Batken,Batken,name,0.074,0.032,N,N
+KGZ.004.002,Leilek,Leilek,name,0.005,0.103,N,N
+KGZ.004.003,Kadamjai,Kadamjay,name,0.037,0.015,N,N
+KGZ.004.004,Batken (city),Batken,area,0.927,0.0,Y,N
+KGZ.004.005,Sulukta (city),Leilek,area,0.962,0.0,Y,N
+KGZ.004.006,Kyzyl-Kia (city),Nookat,area,0.992,0.089,Y,N
+KGZ.005,Osh,Osh Region,area,0.012,0.028,N,N
+KGZ.005.001,Alai,Alay,area,0.009,0.087,N,N
+KGZ.005.002,Aravan,Aravan,name,0.268,0.048,Y,N
+KGZ.005.003,Kara-Suu,Kara-Suu,name,0.162,0.093,N,N
+KGZ.005.004,Nookat,Nookat,name,0.077,0.09,N,N
+KGZ.005.005,Kara-Kulja,Kara-Kulja,name,0.053,0.115,N,N
+KGZ.005.006,Uzgen,Uzgen,name,0.168,0.208,N,N
+KGZ.005.007,Chon-Alai,Chong-Alay,name,0.011,0.007,N,N
+KGZ.006,Talas,Talas Region,area,0.004,0.006,N,N
+KGZ.006.001,Kara-Buura,Kara-Buura,name,0.052,0.092,N,N
+KGZ.006.002,Bakai-Ata,Bakay-Ata,name,0.156,0.053,N,N
+KGZ.006.003,Manas,Manas,name,0.139,0.052,N,N
+KGZ.006.004,Talas,Talas,name,0.051,0.039,N,N
+KGZ.006.005,Talas (city),Talas,area,0.974,0.0,Y,N
+KGZ.007,Chui,Chuy Region,area,0.022,0.005,N,N
+KGZ.007.001,Alamudun,Alamudun,name,0.038,0.036,N,N
+KGZ.007.002,Ysyk-Ata,Ysyk-Ata,name,0.031,0.011,N,N
+KGZ.007.003,Jaiyl,Jayyl,name,0.028,0.481,Y,N
+KGZ.007.004,Kemin,Kemin,name,0.038,0.217,N,N
+KGZ.007.005,Moscow,Moskva,area,0.031,0.034,N,N
+KGZ.007.006,Panfilov,Panfilov,name,0.14,0.051,N,N
+KGZ.007.007,Sokuluk,Sokuluk,name,0.029,0.02,N,N
+KGZ.007.008,Chui,Chuy,area,0.315,0.028,Y,N
+KGZ.007.009,Tokmok (city),City of Tomok,area,0.133,0.185,N,N
+KGZ.008,Bishkek (city),Chuy Region,area,0.99,0.0,Y,N
+KGZ.008.001,Bishkek (city),Alamudun,area,0.982,0.01,Y,N
+KGZ.009,Osh (city),Osh Region,area,0.995,0.0,Y,N
+KGZ.009.001,Osh (city),Kara-Suu,area,0.986,0.014,Y,N
+KHM.001,Banteay Meanchey,Bantey Meanchey,name,0.0,0.0,N,N
+KHM.001.001,Mongkol Borei,Mongkol Borei,name,0.0,0.0,N,N
+KHM.001.002,Phnum Srok,Phnum Srok,name,0.0,0.0,N,N
+KHM.001.003,Preah Netr Preah,Preah Netr Preah,name,0.0,0.0,N,N
+KHM.001.004,Ou Chrov,Ou Chrov,name,0.0,0.0,N,N
+KHM.001.005,Serei Saophoan,Serei Saophoan,name,0.0,0.0,N,N
+KHM.001.006,Thma Puok,Thma Puok,name,0.0,0.0,N,N
+KHM.001.007,Svay Chek,Svay Chek,name,0.0,0.0,N,N
+KHM.001.008,Malai,Malai,name,0.001,0.001,N,N
+KHM.001.009,Paoy Paet,Paoy Paet,name,0.0,0.0,N,N
+KHM.002,Battambang,Battambang,name,0.003,0.005,N,N
+KHM.002.001,Banan,Banan,name,0.0,0.0,N,N
+KHM.002.002,Thma Koul,Thma Koul,name,0.0,0.0,N,N
+KHM.002.003,Battambang,Battambang,name,0.001,0.0,N,N
+KHM.002.004,Bavel,Bavel,name,0.0,0.0,N,N
+KHM.002.005,Aek Phnum,Aek Phnum,name,0.0,0.0,N,N
+KHM.002.006,Moung Ruessei,Moung Ruessei,name,0.0,0.0,N,N
+KHM.002.007,Rotonak Mondol,Rotonak Mondol,name,0.0,0.0,N,N
+KHM.002.008,Sangkae,Sangkae,name,0.0,0.0,N,N
+KHM.002.009,Samlout,Samlout,name,0.0,0.0,N,N
+KHM.002.010,Sampov Lun,Sampov Lun,name,0.001,0.001,N,N
+KHM.002.011,Phnum Proek,Phnum Proek,name,0.0,0.0,N,N
+KHM.002.012,Kamrieng,Kamrieng,name,0.0,0.0,N,N
+KHM.002.013,Koas Krala,Koas Krala,name,0.0,0.0,N,N
+KHM.002.014,Rukh Kiri,Rukh Kiri,name,0.0,0.0,N,N
+KHM.003,Kampong Cham,Kampong Cham,name,0.0,0.001,N,N
+KHM.003.001,Batheay,Batheay,name,0.0,0.0,N,N
+KHM.003.002,Chamkar Leu,Chamkar Leu,name,0.0,0.0,N,N
+KHM.003.003,Cheung Prey,Cheung Prey,name,0.0,0.0,N,N
+KHM.003.004,Kampong Cham,Kampong Cham,name,0.001,0.001,N,N
+KHM.003.005,Kampong Siem,Kampong Siem,name,0.0,0.0,N,N
+KHM.003.006,Kang Meas,Kang Meas,name,0.001,0.0,N,N
+KHM.003.007,Kaoh Soutin,Kaoh Soutin,name,0.0,0.001,N,N
+KHM.003.008,Prey Chhor,Prey Chhor,name,0.0,0.0,N,N
+KHM.003.009,Srei Santhor,Srei Santhor,name,0.0,0.0,N,N
+KHM.003.010,Stueng Trang,Stueng Trang,name,0.0,0.0,N,N
+KHM.004,Kampong Chhnang,Kampong Chhnang,name,0.01,0.001,N,N
+KHM.004.001,Baribour,Baribour,name,0.0,0.0,N,N
+KHM.004.002,Chol Kiri,Chol Kiri,name,0.001,0.0,N,N
+KHM.004.003,Kampong Chhnang,Kampong Chhnang,name,0.001,0.001,N,N
+KHM.004.004,Kampong Leaeng,Kampong Leaeng,name,0.0,0.0,N,N
+KHM.004.005,Kampong Tralach,Kampong Tralach,name,0.0,0.0,N,N
+KHM.004.006,Rolea B'Ier,Rolea B'ier,name,0.0,0.0,N,N
+KHM.004.007,Sameakki Mean Chey,Sameakki Mean Chey,name,0.0,0.0,N,N
+KHM.004.008,Tuek Phos,Tuek Phos,name,0.0,0.0,N,N
+KHM.005,Kampong Speu,Kampong Speu,name,0.001,0.0,N,N
+KHM.005.001,Basedth,Basedth,name,0.0,0.0,N,N
+KHM.005.002,Chbar Mon,Chbar Mon,name,0.001,0.001,N,N
+KHM.005.003,Kong Pisei,Kong Pisei,name,0.0,0.0,N,N
+KHM.005.004,Aoral,Aoral,name,0.0,0.0,N,N
+KHM.005.005,Odongk,Odongk,name,0.0,0.0,N,N
+KHM.005.006,Phnum Sruoch,Phnum Sruoch,name,0.0,0.0,N,N
+KHM.005.007,Samraong Tong,Samraong Tong,name,0.0,0.0,N,N
+KHM.005.008,Thpong,Thpong,name,0.0,0.0,N,N
+KHM.006,Kampong Thom,Kampong Thom,name,0.002,0.007,N,N
+KHM.006.001,Baray,Baray,name,0.386,0.0,Y,Y
+KHM.006.002,Kampong Svay,Kampong Svay,name,0.0,0.0,N,N
+KHM.006.003,Stueng Saen,Stueng Saen,name,0.001,0.001,N,N
+KHM.006.004,Prasat Ballangk,Prasat Ballangk,name,0.0,0.0,N,N
+KHM.006.005,Prasat Sambour,Prasat Sambour,name,0.0,0.0,N,N
+KHM.006.006,Sandan,Sandan,name,0.0,0.0,N,N
+KHM.006.007,Santuk,Santuk,name,0.0,0.0,N,N
+KHM.006.008,Stoung,Stoung,name,0.0,0.0,N,N
+KHM.006.009,Taing Kouk,Baray,area,0.614,0.0,Y,N
+KHM.007,Kampot,Kampot,name,0.0,0.0,N,N
+KHM.007.001,Angkor Chey,Angkor Chey,name,0.001,0.001,N,N
+KHM.007.002,Banteay Meas,Banteay Meas,name,0.001,0.001,N,N
+KHM.007.003,Chhuk,Chhuk,name,0.0,0.0,N,N
+KHM.007.004,Chum Kiri,Chum Kiri,name,0.001,0.0,N,N
+KHM.007.005,Dang Tong,Dang Tong,name,0.0,0.001,N,N
+KHM.007.006,Kampong Trach,Kampong Trach,name,0.0,0.0,N,N
+KHM.007.007,Tuek Chhou,Tuek Chhou,name,0.0,0.0,N,N
+KHM.007.008,Kampot,Kampot,name,0.001,0.003,N,N
+KHM.008,Kandal,Kandal,name,0.005,0.006,N,N
+KHM.008.001,Kandal Stueng,Kandal Stueng,name,0.001,0.001,N,N
+KHM.008.002,Kien Svay,Kien Svay,name,0.001,0.001,N,N
+KHM.008.003,Khsach Kandal,Khsach Kandal,name,0.001,0.0,N,N
+KHM.008.004,Kaoh Thum,Kaoh Thum,name,0.0,0.0,N,N
+KHM.008.005,Leuk Daek,Leuk Daek,name,0.0,0.001,N,N
+KHM.008.006,Lvea Aem,Lvea Aem,name,0.002,0.001,N,N
+KHM.008.007,Mukh Kampul,Mukh Kampul,name,0.0,0.001,N,N
+KHM.008.008,Angk Snuol,Angk Snuol,name,0.001,0.001,N,N
+KHM.008.009,Ponhea Lueu,Ponhea Lueu,name,0.0,0.001,N,N
+KHM.008.010,S'Ang,S'ang,name,0.149,0.0,N,N
+KHM.008.011,Ta Khmau,Ta Khmau,name,0.001,0.711,Y,N
+KHM.009,Koh Kong,Koh Kong,name,0.0,0.0,N,N
+KHM.009.001,Botum Sakor,Botum Sakor,name,0.0,0.0,N,N
+KHM.009.002,Kiri Sakor,Kiri Sakor,name,0.0,0.0,N,N
+KHM.009.003,Kaoh Kong,Kaoh Kong,name,0.0,0.0,N,N
+KHM.009.004,Khemara Phoumin,Khemara Phoumin,name,0.004,0.004,N,N
+KHM.009.005,Mondol Seima,Mondol Seima,name,0.0,0.0,N,N
+KHM.009.006,Srae Ambel,Srae Ambel,name,0.0,0.0,N,N
+KHM.009.007,Thma Bang,Thma Bang,name,0.0,0.0,N,N
+KHM.010,Kratie,Kratie,name,0.0,0.0,N,N
+KHM.010.001,Chhloung,Chhloung,name,0.0,0.0,N,N
+KHM.010.002,Kracheh,Kracheh,name,0.0,0.0,N,N
+KHM.010.003,Prek Prasab,Prek Prasab,name,0.0,0.0,N,N
+KHM.010.004,Sambour,Sambour,name,0.0,0.0,N,N
+KHM.010.005,Snuol,Snuol,name,0.0,0.0,N,N
+KHM.010.006,Chetr Borei,Chetr Borei,name,0.0,0.0,N,N
+KHM.011,Mondul Kiri,Mondulkiri,name,0.0,0.0,N,N
+KHM.011.001,Kaev Seima,Kaev Seima,name,0.0,0.0,N,N
+KHM.011.002,Kaoh Nheaek,Kaoh Nheaek,name,0.0,0.0,N,N
+KHM.011.003,Ou Reang,Ou Reang,name,0.0,0.0,N,N
+KHM.011.004,Pech Chreada,Pech Chreada,name,0.0,0.0,N,N
+KHM.011.005,Saen Monourom,Saen Monourom,name,0.0,0.0,N,N
+KHM.012,Phnom Penh,Phnom Penh,name,0.005,0.012,N,N
+KHM.012.001,Chamkar Mon,Chamkar Mon,name,0.357,0.003,Y,Y
+KHM.012.002,Doun Penh,Doun Penh,name,0.012,0.014,N,N
+KHM.012.003,Prampir Meakkakra,Prampir Meakkakra,name,0.005,0.015,N,N
+KHM.012.004,Tuol Kouk,Tuol Kouk,name,0.002,0.002,N,N
+KHM.012.005,Dangkao,Dangkao,name,0.076,0.007,N,N
+KHM.012.006,Mean Chey,Mean Chey,name,0.025,0.003,N,N
+KHM.012.007,Russey Keo,Russey Keo,name,0.005,0.001,N,N
+KHM.012.008,Saensokh,Saensokh,name,0.004,0.001,N,N
+KHM.012.009,Pur Senchey,Pur SenChey,name,0.592,0.003,Y,Y
+KHM.012.010,Chraoy Chongvar,Chraoy Chongvar,name,0.002,0.003,N,N
+KHM.012.011,Praek Pnov,Praek Pnov,name,0.001,0.001,N,N
+KHM.012.012,Chbar Ampov,Chbar Ampov,name,0.002,0.003,N,N
+KHM.012.013,Boeng Keng Kang,Chamkar Mon,area,0.644,0.0,Y,N
+KHM.012.014,Kamboul,Pur SenChey,area,0.409,0.09,Y,N
+KHM.013,Preah Vihear,Preah Vihear,name,0.0,0.0,N,N
+KHM.013.001,Chey Saen,Chey Saen,name,0.0,0.0,N,N
+KHM.013.002,Chhaeb,Chhaeb,name,0.0,0.0,N,N
+KHM.013.003,Choam Ksant,Choam Ksant,name,0.0,0.0,N,N
+KHM.013.004,Kuleaen,Kuleaen,name,0.0,0.0,N,N
+KHM.013.005,Rovieng,Rovieng,name,0.0,0.0,N,N
+KHM.013.006,Sangkum Thmei,Sangkum Thmei,name,0.0,0.0,N,N
+KHM.013.007,Tbaeng Mean Chey,Tbaeng Mean Chey,name,0.0,0.0,N,N
+KHM.013.008,Preah Vihear,Preah Vihear,name,0.0,0.0,N,N
+KHM.014,Prey Veng,Prey Veng,name,0.003,0.002,N,N
+KHM.014.001,Ba Phnum,Ba Phnum,name,0.0,0.0,N,N
+KHM.014.002,Kamchay Mear,Kamchay Mear,name,0.0,0.0,N,N
+KHM.014.003,Kampong Trabaek,Kampong Trabaek,name,0.0,0.0,N,N
+KHM.014.004,Kanhchriech,Kanhchriech,name,0.001,0.001,N,N
+KHM.014.005,Me Sang,Me Sang,name,0.0,0.0,N,N
+KHM.014.006,Peam Chor,Peam Chor,name,0.0,0.0,N,N
+KHM.014.007,Peam Ro,Peam Ro,name,0.001,0.001,N,N
+KHM.014.008,Pea Reang,Pea Reang,name,0.0,0.0,N,N
+KHM.014.009,Preah Sdach,Preah Sdach,name,0.0,0.0,N,N
+KHM.014.010,Prey Veng,Prey Veng,name,0.002,0.002,N,N
+KHM.014.011,Pur Rieng,Pur Rieng,name,0.0,0.001,N,N
+KHM.014.012,Sithor Kandal,Sithor Kandal,name,0.0,0.0,N,N
+KHM.014.013,Svay Antor,Svay Antor,name,0.0,0.0,N,N
+KHM.015,Pursat,Pursat,name,0.008,0.004,N,N
+KHM.015.001,Bakan,Bakan,name,0.198,0.0,N,N
+KHM.015.002,Kandieng,Kandieng,name,0.0,0.0,N,N
+KHM.015.003,Krakor,Krakor,name,0.0,0.0,N,N
+KHM.015.004,Phnum Kravanh,Phnum Kravanh,name,0.046,0.0,N,N
+KHM.015.005,Pursat,Pursat,name,0.0,0.0,N,N
+KHM.015.006,Veal Veaeng,Veal Veaeng,name,0.0,0.0,N,N
+KHM.015.007,Ta Lou Senchey,Bakan,area,0.802,0.339,Y,N
+KHM.016,Ratanak Kiri,Ratanakiri Province,area,0.0,0.0,N,N
+KHM.016.001,Andoung Meas,Andoung Meas,name,0.0,0.0,N,N
+KHM.016.002,Ban Lung,Ban Lung,name,0.0,0.001,N,N
+KHM.016.003,Bar Kaev,Bar Kaev,name,0.0,0.0,N,N
+KHM.016.004,Koun Mom,Koun Mom,name,0.0,0.0,N,N
+KHM.016.005,Lumphat,Lumphat,name,0.0,0.0,N,N
+KHM.016.006,Ou Chum,Ou Chum,name,0.0,0.0,N,N
+KHM.016.007,Ou Ya Dav,Ou Ya Dav,name,0.0,0.0,N,N
+KHM.016.008,Ta Veaeng,Ta Veaeng,name,0.0,0.0,N,N
+KHM.016.009,Veun Sai,Veun Sai,name,0.0,0.0,N,N
+KHM.017,Siemreap,Siem Reap,name,0.003,0.004,N,N
+KHM.017.001,Angkor Chum,Angkor Chum,name,0.0,0.0,N,N
+KHM.017.002,Angkor Thum,Angkor Thum,name,0.0,0.0,N,N
+KHM.017.003,Banteay Srei,Banteay Srei,name,0.0,0.0,N,N
+KHM.017.004,Chi Kraeng,Chi Kraeng,name,0.0,0.0,N,N
+KHM.017.005,Kralanh,Kralanh,name,0.0,0.0,N,N
+KHM.017.006,Puok,Puok,name,0.0,0.0,N,N
+KHM.017.007,Prasat Bakong,Prasat Bakong,name,0.0,0.0,N,N
+KHM.017.008,Siem Reap,Siem Reap,name,0.0,0.0,N,N
+KHM.017.009,Soutr Nikom,Soutr Nikom,name,0.0,0.0,N,N
+KHM.017.010,Srei Snam,Srei Snam,name,0.0,0.0,N,N
+KHM.017.011,Svay Leu,Svay Leu,name,0.0,0.0,N,N
+KHM.017.012,Varin,Varin,name,0.0,0.001,N,N
+KHM.018,Preah Sihanouk,Preah Sihanouk,name,0.0,0.0,N,N
+KHM.018.001,Preah Sihanouk,Preah Sihanouk,name,0.534,0.0,Y,Y
+KHM.018.002,Prey Nob,Prey Nob,name,0.0,0.0,N,N
+KHM.018.003,Stueng Hav,Stueng Hav,name,0.002,0.001,N,N
+KHM.018.004,Kampong Seila,Kampong Seila,name,0.0,0.0,N,N
+KHM.018.005,Kaoh Rung,Preah Sihanouk,area,0.444,0.0,Y,N
+KHM.019,Stung Treng,Stung Treng,name,0.0,0.0,N,N
+KHM.019.001,Sesan,Sesan,name,0.0,0.0,N,N
+KHM.019.002,Siem Bouk,Siem Bouk,name,0.0,0.0,N,N
+KHM.019.003,Siem Pang,Siem Pang,name,0.0,0.0,N,N
+KHM.019.004,Stueng Traeng,Stueng Traeng,name,0.0,0.0,N,N
+KHM.019.005,Thala Barivat,Thala Barivat,name,0.236,0.0,N,N
+KHM.019.006,Borei Ou Svay Senchey,Thala Barivat,area,0.764,0.0,Y,N
+KHM.020,Svay Rieng,Svay Rieng,name,0.0,0.0,N,N
+KHM.020.001,Chantrea,Chantrea,name,0.0,0.0,N,N
+KHM.020.002,Kampong Rou,Kampong Rou,name,0.0,0.0,N,N
+KHM.020.003,Rumduol,Rumduol,name,0.0,0.0,N,N
+KHM.020.004,Romeas Haek,Romeas Haek,name,0.0,0.0,N,N
+KHM.020.005,Svay Chrum,Svay Chrum,name,0.0,0.0,N,N
+KHM.020.006,Svay Rieng,Svay Rieng,name,0.0,0.0,N,N
+KHM.020.007,Svay Teab,Svay Teab,name,0.0,0.0,N,N
+KHM.020.008,Bavet,Bavet,name,0.0,0.0,N,N
+KHM.021,Takeo,Takeo,name,0.0,0.0,N,N
+KHM.021.001,Angkor Borei,Angkor Borei,name,0.0,0.0,N,N
+KHM.021.002,Bati,Bati,name,0.0,0.0,N,N
+KHM.021.003,Borei Cholsar,Borei Cholsar,name,0.0,0.0,N,N
+KHM.021.004,Kiri Vong,Kiri Vong,name,0.0,0.0,N,N
+KHM.021.005,Kaoh Andaet,Kaoh Andaet,name,0.0,0.0,N,N
+KHM.021.006,Prey Kabbas,Prey Kabbas,name,0.0,0.0,N,N
+KHM.021.007,Samraong,Samraong,name,0.001,0.0,N,N
+KHM.021.008,Doun Kaev,Doun Kaev,name,0.001,0.001,N,N
+KHM.021.009,Tram Kak,Tram Kak,name,0.0,0.001,N,N
+KHM.021.010,Treang,Treang,name,0.0,0.0,N,N
+KHM.022,Oddar Meanchey,Oddar Meanchey,name,0.0,0.0,N,N
+KHM.022.001,Anlong Veaeng,Anlong Veaeng,name,0.0,0.0,N,N
+KHM.022.002,Banteay Ampil,Banteay Ampil,name,0.0,0.0,N,N
+KHM.022.003,Chong Kal,Chong Kal,name,0.0,0.0,N,N
+KHM.022.004,Samraong,Samraong,name,0.0,0.0,N,N
+KHM.022.005,Trapeang Prasat,Trapeang Prasat,name,0.0,0.0,N,N
+KHM.023,Kep,Kep,name,0.001,0.0,N,N
+KHM.023.001,Damnak Chang'Aeur,Damnak Chang'aeur,name,0.001,0.001,N,N
+KHM.023.002,Kaeb,Kaeb,name,0.0,0.0,N,N
+KHM.024,Pailin,Pailin,name,0.0,0.0,N,N
+KHM.024.001,Pailin,Pailin,name,0.0,0.001,N,N
+KHM.024.002,Sala Krau,Sala Krau,name,0.0,0.0,N,N
+KHM.025,Tboung Khmum,Tbong Khmum,name,0.001,0.0,N,N
+KHM.025.001,Dambae,Dambae,name,0.0,0.0,N,N
+KHM.025.002,Krouch Chhmar,Krouch Chhmar,name,0.0,0.0,N,N
+KHM.025.003,Memot,Memot,name,0.0,0.0,N,N
+KHM.025.004,Ou Reang Ov,Ou Reang Ov,name,0.001,0.0,N,N
+KHM.025.005,Ponhea Kraek,Ponhea Kraek,name,0.0,0.0,N,N
+KHM.025.006,Suong,Suong,name,0.001,0.0,N,N
+KHM.025.007,Tboung Khmum,Tboung Khmum,name,0.0,0.0,N,N
+MDG.001,Analamanga,Analamanga,name,0.036,0.057,N,N
+MDG.001.001,Antananarivo Avaradrano,Antananarivo Avaradrano,name,0.0,0.0,N,N
+MDG.001.002,Ambohidratrimo,Ambohidratrimo,name,0.0,0.0,N,N
+MDG.001.003,Ankazobe,Ankazobe,name,0.0,0.0,N,N
+MDG.001.004,Manjakandriana,Manjakandriana,name,0.0,0.0,N,N
+MDG.001.005,Anjozorobe,Anjozorobe,name,0.0,0.0,N,N
+MDG.001.006,Andramasina,Andramasina,name,0.0,0.0,N,N
+MDG.001.007,Antananarivo Atsimondrano,Antananarivo Atsimondrano,name,0.0,0.0,N,N
+MDG.001.008,1er Arrondissement,1er Arrondissement,name,0.004,0.002,N,N
+MDG.001.009,2e Arrondissement,2e Arrondissement,name,0.002,0.005,N,N
+MDG.001.010,3e Arrondissement,3e Arrondissement,name,0.01,0.005,N,N
+MDG.001.011,4e Arrondissement,4e Arrondissement,name,0.001,0.001,N,N
+MDG.001.012,5e Arrondissement,5e Arrondissement,name,0.0,0.002,N,N
+MDG.001.013,6e Arrondissement,6e Arrondissement,name,0.001,0.001,N,N
+MDG.002,Vakinankaratra,Vakinankaratra,name,0.021,0.053,N,N
+MDG.002.001,Antsirabe I,Antsirabe I,name,0.0,0.0,N,N
+MDG.002.002,Betafo,Betafo,name,0.0,0.0,N,N
+MDG.002.003,Ambatolampy,Ambatolampy,name,0.0,0.0,N,N
+MDG.002.004,Antanifotsy,Antanifotsy,name,0.0,0.0,N,N
+MDG.002.005,Faratsiho,Faratsiho,name,0.0,0.0,N,N
+MDG.002.006,Antsirabe II,Antsirabe II,name,0.0,0.0,N,N
+MDG.002.007,Mandoto,Mandoto,name,0.0,0.0,N,N
+MDG.003,Itasy,Itasy,name,0.109,0.096,N,N
+MDG.003.001,Arivonimamo,Arivonimamo,name,0.0,0.0,N,N
+MDG.003.002,Miarinarivo,Miarinarivo,name,0.0,0.0,N,N
+MDG.003.003,Soavinandriana,Soavinandriana,name,0.0,0.0,N,N
+MDG.004,Bongolava,Bongolava,name,0.078,0.059,N,N
+MDG.004.001,Tsiroanomandidy,Tsiroanomandidy,name,0.0,0.0,N,N
+MDG.004.002,Fenoarivobe,Fenoarivobe,name,0.0,0.0,N,N
+MDG.005,Haute Matsiatra,Matsiatra Ambony,area,0.04,0.025,N,N
+MDG.005.001,Fianarantsoa I,Fianarantsoa I,name,0.001,0.001,N,N
+MDG.005.002,Ambalavao,Ambalavao,name,0.0,0.0,N,N
+MDG.005.003,Ambohimahasoa,Ambohimahasoa,name,0.0,0.0,N,N
+MDG.005.004,Ikalamavony,Ikalamavony,name,0.0,0.0,N,N
+MDG.005.005,Lalangina,Lalangina,name,0.0,0.0,N,N
+MDG.005.006,Vohibato,Vohibato,name,0.0,0.0,N,N
+MDG.005.007,Isandra,Isandra,name,0.0,0.0,N,N
+MDG.006,Amoron I Mania,Amoron'i Mania,name,0.027,0.043,N,N
+MDG.006.001,Ambatofinandrahana,Ambatofinandrahana,name,0.0,0.0,N,N
+MDG.006.002,Ambositra,Ambositra,name,0.0,0.0,N,N
+MDG.006.003,Fandriana,Fandriana,name,0.0,0.0,N,N
+MDG.006.004,Manandriana,Manandriana,name,0.0,0.0,N,N
+MDG.007,Ihorombe,Ihorombe,name,0.026,0.052,N,N
+MDG.007.001,Ihosy,Ihosy,name,0.0,0.0,N,N
+MDG.007.002,Ivohibe,Ivohibe,name,0.0,0.0,N,N
+MDG.007.003,Iakora,Iakora,name,0.0,0.0,N,N
+MDG.008,Atsimo Atsinanana,Atsimo-Atsinanana,name,0.108,0.017,N,N
+MDG.008.001,Farafangana,Farafangana,name,0.0,0.0,N,N
+MDG.008.002,Vangaindrano,Vangaindrano,name,0.0,0.0,N,N
+MDG.008.003,Midongy-Atsimo,Midongy-Atsimo,name,0.0,0.0,N,N
+MDG.008.004,Vondrozo,Vondrozo,name,0.0,0.0,N,N
+MDG.008.005,Befotaka,Befotaka,name,0.0,0.0,N,N
+MDG.009,Vatovavy,Vatovavy-Fitovinany,area,0.348,0.023,Y,N
+MDG.009.001,Ifanadiana,Ifanadiana,name,0.0,0.0,N,N
+MDG.009.002,Nosy-Varika,Nosy-Varika,name,0.0,0.0,N,N
+MDG.009.003,Mananjary,Mananjary,name,0.0,0.0,N,N
+MDG.010,Fitovinany,Vatovavy-Fitovinany,area,0.682,0.154,Y,N
+MDG.010.001,Manakara Atsimo,Manakara Atsimo,name,0.0,0.0,N,N
+MDG.010.002,Ikongo,Ikongo,name,0.0,0.0,N,N
+MDG.010.003,Vohipeno,Vohipeno,name,0.0,0.0,N,N
+MDG.011,Atsinanana,Atsinanana,name,0.048,0.017,N,N
+MDG.011.001,Toamasina I,Toamasina I,name,0.0,0.0,N,N
+MDG.011.002,Brickaville,Brickaville,name,0.0,0.0,N,N
+MDG.011.003,Vatomandry,Vatomandry,name,0.0,0.0,N,N
+MDG.011.004,Mahanoro,Mahanoro,name,0.0,0.0,N,N
+MDG.011.005,Marolambo,Marolambo,name,0.0,0.0,N,N
+MDG.011.006,Toamasina II,Toamasina II,name,0.0,0.0,N,N
+MDG.011.007,Antanambao Manampontsy,Antanambao Manampontsy,name,0.0,0.0,N,N
+MDG.012,Analanjirofo,Analanjirofo,name,0.547,0.032,Y,Y
+MDG.012.001,Sainte Marie,Sainte Marie,name,0.0,0.0,N,N
+MDG.012.002,Fenerive Est,Fenerive Est,name,0.0,0.0,N,N
+MDG.012.003,Vavatenina,Vavatenina,name,0.0,0.0,N,N
+MDG.012.004,Soanierana Ivongo,Soanierana Ivongo,name,0.0,0.0,N,N
+MDG.013,Alaotra Mangoro,Alaotra-Mangoro,name,0.03,0.05,N,N
+MDG.013.001,Amparafaravola,Amparafaravola,name,0.0,0.0,N,N
+MDG.013.002,Ambatondrazaka,Ambatondrazaka,name,0.0,0.0,N,N
+MDG.013.003,Moramanga,Moramanga,name,0.0,0.0,N,N
+MDG.013.004,Andilamena,Andilamena,name,0.0,0.0,N,N
+MDG.013.005,Anosibe-An'ala,Anosibe-An'ala,name,0.0,0.0,N,N
+MDG.014,Ambatosoa,Analanjirofo,area,0.491,0.029,Y,N
+MDG.014.001,Maroantsetra,Maroantsetra,name,0.0,0.0,N,N
+MDG.014.002,Mananara-Avaratra,Mananara-Avaratra,name,0.0,0.0,N,N
+MDG.015,Boeny,Boeny,name,0.022,0.052,N,N
+MDG.015.001,Mahajanga I,Mahajanga I,name,0.0,0.0,N,N
+MDG.015.002,Soalala,Soalala,name,0.0,0.0,N,N
+MDG.015.003,Ambato Boeni,Ambato Boeni,name,0.0,0.0,N,N
+MDG.015.004,Marovoay,Marovoay,name,0.0,0.0,N,N
+MDG.015.005,Mitsinjo,Mitsinjo,name,0.0,0.0,N,N
+MDG.015.006,Mahajanga II,Mahajanga II,name,0.0,0.0,N,N
+MDG.016,Sofia,Sofia,name,0.01,0.017,N,N
+MDG.016.001,Port-Berge (Boriziny-Vaovao),Port-Berge (Boriziny-Vaovao),name,0.0,0.0,N,N
+MDG.016.002,Mandritsara,Mandritsara,name,0.0,0.0,N,N
+MDG.016.003,Analalava,Analalava,name,0.0,0.0,N,N
+MDG.016.004,Befandriana Nord,Befandriana Nord,name,0.0,0.0,N,N
+MDG.016.005,Antsohihy,Antsohihy,name,0.0,0.0,N,N
+MDG.016.006,Bealanana,Bealanana,name,0.0,0.0,N,N
+MDG.016.007,Mampikony,Mampikony,name,0.0,0.0,N,N
+MDG.017,Betsiboka,Betsiboka,name,0.068,0.052,N,N
+MDG.017.001,Maevatanana,Maevatanana,name,0.0,0.0,N,N
+MDG.017.002,Tsaratanana,Tsaratanana,name,0.0,0.0,N,N
+MDG.017.003,Kandreho,Kandreho,name,0.0,0.0,N,N
+MDG.018,Melaky,Melaky,name,0.034,0.018,N,N
+MDG.018.001,Besalampy,Besalampy,name,0.0,0.0,N,N
+MDG.018.002,Ambatomainty,Ambatomainty,name,0.0,0.0,N,N
+MDG.018.003,Antsalova,Antsalova,name,0.0,0.0,N,N
+MDG.018.004,Maintirano,Maintirano,name,0.0,0.0,N,N
+MDG.018.005,Morafenobe,Morafenobe,name,0.0,0.0,N,N
+MDG.019,Atsimo Andrefana,Atsimo-Andrefana,name,0.008,0.011,N,N
+MDG.019.001,Toliary-I,Toliary-I,name,0.001,0.001,N,N
+MDG.019.002,Beroroha,Beroroha,name,0.0,0.0,N,N
+MDG.019.003,Morombe,Morombe,name,0.0,0.0,N,N
+MDG.019.004,Ankazoabo,Ankazoabo,name,0.0,0.0,N,N
+MDG.019.005,Betioky Atsimo,Betioky Atsimo,name,0.0,0.0,N,N
+MDG.019.006,Ampanihy Ouest,Ampanihy Ouest,name,0.0,0.0,N,N
+MDG.019.007,Sakaraha,Sakaraha,name,0.0,0.0,N,N
+MDG.019.008,Toliary-II,Toliary-II,name,0.0,0.0,N,N
+MDG.019.009,Benenitra,Benenitra,name,0.0,0.0,N,N
+MDG.020,Androy,Androy,name,0.012,0.023,N,N
+MDG.020.001,Beloha,Beloha,name,0.0,0.0,N,N
+MDG.020.002,Tsihombe,Tsihombe,name,0.0,0.0,N,N
+MDG.020.003,Ambovombe-Androy,Ambovombe-Androy,name,0.611,0.0,Y,Y
+MDG.020.004,Bekily,Bekily,name,0.0,0.0,N,N
+MDG.020.005,Antanimora Atsimo,Ambovombe-Androy,area,0.389,0.0,Y,N
+MDG.021,Anosy,Anosy,name,0.024,0.012,N,N
+MDG.021.001,Taolagnaro,Taolagnaro,name,0.0,0.0,N,N
+MDG.021.002,Betroka,Betroka,name,0.0,0.0,N,N
+MDG.021.003,Amboasary-Atsimo,Amboasary-Atsimo,name,0.0,0.0,N,N
+MDG.022,Menabe,Menabe,name,0.023,0.02,N,N
+MDG.022.001,Manja,Manja,name,0.0,0.0,N,N
+MDG.022.002,Morondava,Morondava,name,0.0,0.0,N,N
+MDG.022.003,Mahabo,Mahabo,name,0.0,0.0,N,N
+MDG.022.004,Belo Sur Tsiribihina,Belo Sur Tsiribihina,name,0.0,0.0,N,N
+MDG.022.005,Miandrivazo,Miandrivazo,name,0.0,0.0,N,N
+MDG.023,Diana,Diana,name,0.0,0.0,N,N
+MDG.023.001,Antsiranana II,Antsiranana II,name,0.0,0.0,N,N
+MDG.023.002,Antsiranana I,Antsiranana I,name,0.001,0.001,N,N
+MDG.023.003,Ambilobe,Ambilobe,name,0.0,0.0,N,N
+MDG.023.004,Nosy-Be,Nosy-Be,name,0.0,0.0,N,N
+MDG.023.005,Ambanja,Ambanja,name,0.0,0.0,N,N
+MDG.024,Sava,Sava,name,0.013,0.007,N,N
+MDG.024.001,Antalaha,Antalaha,name,0.0,0.0,N,N
+MDG.024.002,Sambava,Sambava,name,0.0,0.0,N,N
+MDG.024.003,Andapa,Andapa,name,0.0,0.0,N,N
+MDG.024.004,Vohemar,Vohemar,name,0.0,0.0,N,N
+MLI.001,Kayes,Kayes,name,0.482,0.0,Y,Y
+MLI.001.001,Kayes,Kayes,name,0.813,0.0,Y,Y
+MLI.001.002,Bafoulebe,Bafoulabe,name,0.315,0.005,Y,Y
+MLI.001.003,Yelimane,Yelimane,name,0.118,0.021,N,N
+MLI.001.004,Kenieba,Kenieba,name,0.162,0.003,N,N
+MLI.001.005,Ambididi,Kayes,area,0.875,0.0,Y,N
+MLI.001.006,Aourou,Kayes,area,0.744,0.001,Y,N
+MLI.001.007,Diamou,Kayes,area,0.875,0.002,Y,N
+MLI.001.008,Oussoubidiagna,Bafoulabe,area,0.687,0.005,Y,N
+MLI.001.009,Segala,Kayes,area,0.91,0.258,Y,N
+MLI.001.010,Sadiola,Kayes,area,0.773,0.319,Y,N
+MLI.002,Koulikoro,Koulikouro,name,0.525,0.004,Y,Y
+MLI.002.001,Koulikoro,Koulikoro,name,0.318,0.033,Y,Y
+MLI.002.002,Banamba,Banamba,name,0.029,0.038,N,N
+MLI.002.003,Kangaba,Kangaba,name,0.086,0.004,N,N
+MLI.002.004,Kati,Kati,name,0.59,0.008,Y,Y
+MLI.002.005,Kolokani,Kolokani,name,0.033,0.007,N,N
+MLI.002.006,Nyamina,Koulikoro,area,0.691,0.029,Y,N
+MLI.002.007,Siby,Kati,area,0.83,0.013,Y,N
+MLI.002.008,Neguela,Kati,area,0.793,0.013,Y,N
+MLI.003,Sikasso,Sikasso,name,0.706,0.001,Y,Y
+MLI.003.001,Sikasso,Sikasso,name,0.762,0.001,Y,Y
+MLI.003.002,Kadiolo,Kadiolo,name,0.275,0.006,Y,Y
+MLI.003.003,Danderesso,Sikasso,area,0.876,0.002,Y,N
+MLI.003.004,Kignan,Sikasso,area,0.807,0.007,Y,N
+MLI.003.005,Klela,Sikasso,area,0.88,0.006,Y,N
+MLI.003.006,Lobougoula,Sikasso,area,0.894,0.002,Y,N
+MLI.003.007,Loulouni,Kadiolo,area,0.71,0.003,Y,N
+MLI.003.008,Niena,Sikasso,area,0.782,0.005,Y,N
+MLI.004,Segou,Segou,name,0.242,0.102,N,N
+MLI.004.001,Segou,Segou,name,0.702,0.074,Y,Y
+MLI.004.002,Bla,Bla,name,0.319,0.009,Y,Y
+MLI.004.003,Baraoueli,Baroueli,name,0.081,0.014,N,N
+MLI.004.004,Niono,Niono,name,0.794,0.001,Y,Y
+MLI.004.005,Macina,Macina,name,0.204,0.012,N,N
+MLI.004.006,Dioro,Segou,area,0.909,0.002,Y,N
+MLI.004.007,Farako,Segou,area,0.491,0.029,Y,N
+MLI.004.008,Nampala,Niono,area,0.677,0.488,Y,N
+MLI.004.009,Sokolo,Niono,area,0.536,0.017,Y,N
+MLI.004.010,Markala,Segou,area,0.908,0.024,Y,N
+MLI.004.011,Sarro,Macina,area,0.8,0.03,Y,N
+MLI.005,Mopti,Mopti,name,0.664,0.006,Y,Y
+MLI.005.001,Mopti,Mopti,name,0.28,0.008,Y,Y
+MLI.005.002,Djenne,Djenne,name,0.151,0.03,N,N
+MLI.005.003,Tenenkou,Tenenkou,name,0.617,0.007,Y,Y
+MLI.005.004,Youwarou,Youwarou,name,0.008,0.018,N,N
+MLI.005.005,Konna,Mopti,area,0.87,0.114,Y,N
+MLI.005.006,Korientze,Mopti,area,0.868,0.025,Y,N
+MLI.005.007,Sofara,Djenne,area,0.873,0.009,Y,N
+MLI.005.008,Togueré-Coumbé,Tenenkou,area,0.809,0.0,Y,N
+MLI.006,Timbuktu,Tombouctou,area,0.586,0.0,Y,Y
+MLI.006.001,Timbuktu,Tombouctou,area,0.99,0.003,Y,Y
+MLI.006.002,Goundam,Goundam,name,0.517,0.0,Y,Y
+MLI.006.003,Dire,Dire,name,0.017,0.73,Y,Y
+MLI.006.004,Soumpi,Niafunke,area,0.634,0.002,Y,Y
+MLI.006.005,Rharous,Gourma-Rharous,area,0.874,0.001,Y,Y
+MLI.006.006,Bintagoungou,Goundam,area,0.991,0.0,Y,N
+MLI.006.007,Sarafere,Niafunke,area,0.638,0.024,Y,N
+MLI.006.008,Bambara-Maoude,Gourma-Rharous,area,0.749,0.003,Y,N
+MLI.006.009,Lere,Niafunke,area,0.74,0.003,Y,N
+MLI.006.010,Gossi,Gourma-Rharous,area,0.535,0.0,Y,N
+MLI.006.011,Tonka,Goundam,area,0.993,0.004,Y,N
+MLI.006.012,Ber,Tombouctou,area,0.893,0.0,Y,N
+MLI.006.013,Gargando,Goundam,area,0.498,0.0,Y,N
+MLI.007,Gao,Gao,name,0.432,0.01,Y,N
+MLI.007.001,Gao,Gao,name,0.985,0.0,Y,Y
+MLI.007.002,Bourem,Bourem,name,0.819,0.0,Y,Y
+MLI.007.003,Ansongo,Ansongo,name,0.683,0.0,Y,Y
+MLI.007.004,Almoustrat,Bourem,area,0.909,0.004,Y,N
+MLI.007.005,Bamba,Bourem,area,0.582,0.001,Y,N
+MLI.007.006,Ouattagouna,Ansongo,area,0.868,0.0,Y,N
+MLI.007.007,Sony Aliber,Gao,area,0.971,0.002,Y,N
+MLI.007.008,Djebock,Gao,area,0.602,0.0,Y,N
+MLI.007.009,Talataye,Ansongo,area,0.667,0.002,Y,N
+MLI.007.010,Tessit,Ansongo,area,0.791,0.0,Y,N
+MLI.007.011,Ntillit,Gao,area,0.699,0.0,Y,N
+MLI.007.012,Gabero,Gao,area,0.893,0.0,Y,N
+MLI.007.013,Ersane,Bourem,area,0.836,0.0,Y,N
+MLI.007.014,Tabankort,Bourem,area,0.87,0.152,Y,N
+MLI.007.015,Tin-Aouker,Gao,area,0.848,0.0,Y,N
+MLI.007.016,Kassambere,Bourem,area,0.984,0.0,Y,N
+MLI.008,Kidal,Kidal,name,0.007,0.0,N,N
+MLI.008.001,Kidal,Kidal,name,0.625,0.278,Y,Y
+MLI.008.002,Abelbara,Abeibara,name,0.0,0.0,N,N
+MLI.008.003,Tin-Essako,Tin-Essako,name,0.349,0.0,Y,Y
+MLI.008.004,Tessalit,Tessalit,name,0.565,0.0,Y,Y
+MLI.008.005,Achibogho,Tin-Essako,area,0.651,0.0,Y,N
+MLI.008.006,Anefi,Kidal,area,0.685,0.0,Y,N
+MLI.008.007,Timetrine,Tessalit,area,0.62,0.0,Y,N
+MLI.008.008,Aguelhoc,Tessalit,area,0.858,0.0,Y,N
+MLI.008.009,Takalote,Kidal,area,0.689,0.0,Y,N
+MLI.009,Taoudenni,Tombouctou,area,0.414,0.0,Y,N
+MLI.009.001,Taoudenni,Tombouctou,area,0.577,0.0,Y,N
+MLI.009.002,Araouane,Tombouctou,area,0.938,0.0,Y,N
+MLI.009.003,Foum-Elba,Tombouctou,area,0.859,0.0,Y,N
+MLI.009.004,Bou-Djebeha,Tombouctou,area,0.961,0.0,Y,N
+MLI.009.005,Al-Ourche,Tombouctou,area,0.953,0.0,Y,N
+MLI.009.006,Achouratt,Tombouctou,area,0.824,0.001,Y,N
+MLI.010,Ménaka,Gao,area,0.561,0.0,Y,N
+MLI.010.001,Menaka,Menaka,name,0.837,0.002,Y,Y
+MLI.010.002,Tidermene,Menaka,area,0.58,0.012,Y,N
+MLI.010.003,Inekar,Menaka,area,0.777,0.0,Y,N
+MLI.010.004,Anderamboukane,Menaka,area,0.906,0.0,Y,N
+MLI.010.005,Anouzagrene,Menaka,area,0.963,0.0,Y,N
+MLI.010.006,Inlamawane (Fanfi),Menaka,area,0.864,0.0,Y,N
+MLI.011,Nioro,Kayes,area,0.808,0.001,Y,N
+MLI.011.001,Nioro,Nioro,name,0.53,0.001,Y,Y
+MLI.011.002,Diema,Diema,name,0.489,0.004,Y,Y
+MLI.011.003,Diangounte Camara,Diema,area,0.818,0.002,Y,N
+MLI.011.004,Sandare,Nioro,area,0.773,0.419,Y,N
+MLI.011.005,Troungoumbe,Nioro,area,0.703,0.003,Y,N
+MLI.011.006,Bema,Diema,area,0.839,0.002,Y,N
+MLI.012,Kita,Kayes,area,0.707,0.002,Y,N
+MLI.012.001,Kita,Kita,name,0.858,0.0,Y,Y
+MLI.012.002,Sagabari,Kita,area,0.763,0.001,Y,N
+MLI.012.003,Sebekoro,Kita,area,0.705,0.006,Y,N
+MLI.012.004,Toukoto,Kita,area,0.913,0.002,Y,N
+MLI.012.005,Sefeto,Kita,area,0.831,0.002,Y,N
+MLI.012.006,Sirakoro,Kita,area,0.92,0.011,Y,N
+MLI.013,Dioïla,Koulikouro,area,0.864,0.005,Y,N
+MLI.013.001,Dioila,Dioila,name,0.729,0.006,Y,Y
+MLI.013.002,Banco,Dioila,area,0.887,0.001,Y,N
+MLI.013.003,Beleko,Dioila,area,0.892,0.013,Y,N
+MLI.013.004,Fana,Dioila,area,0.695,0.008,Y,N
+MLI.013.005,Massigui,Dioila,area,0.876,0.002,Y,N
+MLI.013.006,Mena,Dioila,area,0.927,0.014,Y,N
+MLI.014,Nara,Koulikouro,area,0.657,0.003,Y,N
+MLI.014.001,Nara,Nara,name,0.857,0.0,Y,Y
+MLI.014.002,Balle,Nara,area,0.836,0.007,Y,N
+MLI.014.003,Dilly,Nara,area,0.78,0.0,Y,N
+MLI.014.004,Mourdiah,Nara,area,0.839,0.0,Y,N
+MLI.014.005,Guire,Nara,area,0.789,0.001,Y,N
+MLI.014.006,Fallou,Nara,area,0.904,0.02,Y,N
+MLI.015,Bougouni,Sikasso,area,0.484,0.083,Y,N
+MLI.015.001,Bougouni,Bougouni,name,0.638,0.087,Y,Y
+MLI.015.002,Yanfolila,Yanfolila,name,0.164,0.004,N,N
+MLI.015.003,Kolondieba,Kolondieba,name,0.507,0.008,Y,Y
+MLI.015.004,Garalo,Bougouni,area,0.679,0.006,Y,N
+MLI.015.005,Koumantou,Bougouni,area,0.825,0.003,Y,N
+MLI.015.006,Selingue,Yanfolila,area,0.891,0.513,Y,N
+MLI.015.007,Ouelessebougou,Kati,area,0.869,0.001,Y,N
+MLI.015.008,Kadiana,Kolondieba,area,0.771,0.015,Y,N
+MLI.015.009,Fakola,Kolondieba,area,0.719,0.01,Y,N
+MLI.015.010,Dogo,Bougouni,area,0.856,0.016,Y,N
+MLI.016,Koutiala,Sikasso,area,0.801,0.044,Y,N
+MLI.016.001,Koutiala,Koutiala,name,0.741,0.133,Y,Y
+MLI.016.002,Yorosso,Yorosso,name,0.263,0.001,Y,Y
+MLI.016.003,M’Pessoba,Koutiala,area,0.822,0.001,Y,N
+MLI.016.004,Molobala,Koutiala,area,0.83,0.005,Y,N
+MLI.016.005,Koury,Yorosso,area,0.728,0.001,Y,N
+MLI.016.006,Konseguel a,Koutiala,area,0.835,0.004,Y,N
+MLI.016.007,Kouniana,Koutiala,area,0.906,0.237,Y,N
+MLI.016.008,Zangasso,Koutiala,area,0.862,0.006,Y,N
+MLI.017,San,Segou,area,0.77,0.004,Y,N
+MLI.017.001,San,San,name,0.71,0.012,Y,Y
+MLI.017.002,Tominian,Tominian,name,0.631,0.005,Y,Y
+MLI.017.003,Kimparana,San,area,0.611,0.014,Y,N
+MLI.017.004,Yangasso,Bla,area,0.783,0.287,Y,N
+MLI.017.005,Fangasso,Tominian,area,0.672,0.016,Y,N
+MLI.017.006,Mandiakuy,Tominian,area,0.696,0.001,Y,N
+MLI.017.007,Sy,San,area,0.772,0.004,Y,N
+MLI.018,Douentza,Mopti,area,0.713,0.006,Y,N
+MLI.018.001,Douentza,Douentza,name,0.76,0.02,Y,Y
+MLI.018.002,Bore,Douentza,area,0.892,0.002,Y,N
+MLI.018.003,Hombori,Douentza,area,0.904,0.0,Y,N
+MLI.018.004,Ngouna,Douentza,area,0.861,0.012,Y,N
+MLI.018.005,Mondoro,Douentza,area,0.752,0.0,Y,N
+MLI.018.006,Boni,Douentza,area,0.838,0.0,Y,N
+MLI.019,Bandiagara,Mopti,area,0.685,0.0,Y,N
+MLI.019.001,Bandiagara,Bandiagara,name,0.48,0.02,Y,Y
+MLI.019.002,Koro,Koro,name,0.0,0.015,N,N
+MLI.019.003,Bankass,Bankass,name,0.69,0.021,Y,Y
+MLI.019.004,Kendie,Bandiagara,area,0.736,0.0,Y,N
+MLI.019.005,Ningari,Bandiagara,area,0.905,0.003,Y,N
+MLI.019.006,Diallassagou,Bankass,area,0.795,0.0,Y,N
+MLI.019.007,Sangha,Bandiagara,area,0.954,0.0,Y,N
+MLI.019.008,Kani,Bandiagara,area,0.951,0.0,Y,N
+MLI.019.009,Sokoura,Bankass,area,0.512,0.0,Y,N
+MLI.020,Bamako,Bamako,name,0.0,0.665,Y,Y
+MLI.020.001,Bamako,Bamako,name,0.0,0.665,Y,Y
+MOZ.001,Niassa,Niassa,name,0.006,0.003,N,N
+MOZ.001.001,Cidade de Lichinga,Cidade De Lichinga,name,0.007,0.918,Y,Y
+MOZ.001.002,Cuamba,Cuamba,name,0.068,0.01,N,N
+MOZ.001.003,Lago,Lago,name,0.024,0.467,Y,N
+MOZ.001.004,Chimbonila,Chimbonila,name,0.322,0.006,Y,Y
+MOZ.001.005,Majune,Majune,name,0.002,0.037,N,N
+MOZ.001.006,Mandimba,Mandimba,name,0.005,0.014,N,N
+MOZ.001.007,Marrupa,Marrupa,name,0.128,0.002,N,N
+MOZ.001.008,Maua,Maua,name,0.004,0.044,N,N
+MOZ.001.009,Mavago,Mavago,name,0.025,0.068,N,N
+MOZ.001.010,Mecanhelas,Mecanhelas,name,0.007,0.068,N,N
+MOZ.001.011,Mecula,Mecula,name,0.001,0.115,N,N
+MOZ.001.012,Metarica,Metarica,name,0.072,0.003,N,N
+MOZ.001.013,Muembe,Muembe,name,0.117,0.016,N,N
+MOZ.001.014,N'gauma,Ngauma,name,0.132,0.003,N,N
+MOZ.001.015,Nipepe,Nipepe,name,0.002,0.005,N,N
+MOZ.001.016,Sanga,Sanga,name,0.034,0.018,N,N
+MOZ.002,Cabo Delgado,Cabo Delgado,name,0.004,0.006,N,N
+MOZ.002.001,Cidade de Pemba,Cidade De Pemba,name,0.122,0.068,N,N
+MOZ.002.002,Ancuabe,Ancuabe,name,0.086,0.025,N,N
+MOZ.002.003,Balama,Balama,name,0.047,0.043,N,N
+MOZ.002.004,Chiúre,Chiure,name,0.026,0.019,N,N
+MOZ.002.005,Ibo,Ibo,name,0.0,0.552,Y,Y
+MOZ.002.006,Macomia,Macomia,name,0.028,0.009,N,N
+MOZ.002.007,Mecúfi,Mecufi,name,0.368,0.001,Y,Y
+MOZ.002.008,Meluco,Meluco,name,0.045,0.01,N,N
+MOZ.002.009,Mocímboa da Praia,Mocimboa Da Praia,name,0.022,0.096,N,N
+MOZ.002.010,Montepuez,Montepuez,name,0.009,0.017,N,N
+MOZ.002.011,Mueda,Mueda,name,0.014,0.037,N,N
+MOZ.002.012,Muidumbe,Muidumbe,name,0.189,0.004,N,N
+MOZ.002.013,Namuno,Namuno,name,0.027,0.055,N,N
+MOZ.002.014,Nangade,Nangade,name,0.029,0.055,N,N
+MOZ.002.015,Palma,Palma,name,0.082,0.012,N,N
+MOZ.002.016,Metuge,Metuge,name,0.076,0.232,N,N
+MOZ.002.017,Quissanga,Quissanga,name,0.014,0.181,N,N
+MOZ.003,Nampula,Nampula,name,0.005,0.005,N,N
+MOZ.003.001,Cidade de Nampula,Cidade De Nampula,name,0.001,0.81,Y,Y
+MOZ.003.002,Angoche,Angoche,name,0.022,0.011,N,N
+MOZ.003.003,Erati,Erati,name,0.016,0.014,N,N
+MOZ.003.004,Ilha de Moçambique,Ilha De Moçambique,name,0.092,0.177,N,N
+MOZ.003.005,Lalaua,Lalaua,name,0.013,0.028,N,N
+MOZ.003.006,Malema,Malema,name,0.017,0.023,N,N
+MOZ.003.007,Meconta,Meconta,name,0.111,0.036,N,N
+MOZ.003.008,Mecuburi,Mecuburi,name,0.004,0.049,N,N
+MOZ.003.009,Memba,Memba,name,0.014,0.027,N,N
+MOZ.003.010,Mogincual,Mogincual,name,0.089,0.098,N,N
+MOZ.003.011,Mogovolas,Mogovolas,name,0.028,0.044,N,N
+MOZ.003.012,Moma,Moma,name,0.008,0.095,N,N
+MOZ.003.013,Monapo,Monapo,name,0.058,0.066,N,N
+MOZ.003.014,Mossuril,Mossuril,name,0.097,0.02,N,N
+MOZ.003.015,Muecate,Muecate,name,0.075,0.069,N,N
+MOZ.003.016,Murrupula,Murrupula,name,0.036,0.083,N,N
+MOZ.003.017,Nacala Porto,Nacala,area,0.007,0.393,Y,Y
+MOZ.003.018,Nacala-a-Velha,Nacala-A-Velha,name,0.087,0.143,N,N
+MOZ.003.019,Nacaroa,Nacaroa,name,0.099,0.07,N,N
+MOZ.003.020,Rapale,Rapale,name,0.374,0.025,Y,Y
+MOZ.003.021,Ribáuè,Ribaue,name,0.094,0.013,N,N
+MOZ.003.022,Larde,Larde,name,0.213,0.003,N,N
+MOZ.003.023,Liupo,Liúpo,name,0.059,0.071,N,N
+MOZ.004,Zambézia,Zambézia,name,0.003,0.013,N,N
+MOZ.004.001,Quelimane,Maquival,area,0.054,0.234,N,Y
+MOZ.004.002,Alto Molocue,Alto Molocue,name,0.03,0.038,N,N
+MOZ.004.003,Chinde,Chinde,name,0.063,0.047,N,N
+MOZ.004.004,Gile,Gile,name,0.026,0.031,N,N
+MOZ.004.005,Gurue,Gurue,name,0.022,0.044,N,N
+MOZ.004.006,Ile,Ile,name,0.009,0.095,N,N
+MOZ.004.007,Inhassunge,Inhassunge,name,0.066,0.342,Y,Y
+MOZ.004.008,Lugela,Lugela,name,0.033,0.003,N,N
+MOZ.004.009,Maganja da Costa,Maganja Da Costa,name,0.008,0.291,Y,Y
+MOZ.004.010,Milange,Milange,name,0.089,0.03,N,N
+MOZ.004.011,Mocuba,Mocuba,name,0.048,0.024,N,N
+MOZ.004.012,Mopeia,Mopeia,name,0.069,0.012,N,N
+MOZ.004.013,Morrumbala,Morrumbala,name,0.033,0.054,N,N
+MOZ.004.014,Namacurra,Namacurra,name,0.098,0.032,N,N
+MOZ.004.015,Namarroi,Namarroi,name,0.102,0.002,N,N
+MOZ.004.016,Nicoadala,Nicoadala,name,0.161,0.151,N,N
+MOZ.004.017,Pebane,Pebane,name,0.033,0.001,N,N
+MOZ.004.018,Derre,Derre,name,0.057,0.085,N,N
+MOZ.004.019,Luabo,Luabo,name,0.012,0.187,N,N
+MOZ.004.020,Mocubela,Mocubela,name,0.226,0.006,N,N
+MOZ.004.021,Molumbo,Molumbo,name,0.011,0.11,N,N
+MOZ.004.022,Mulevala,Mulevala,name,0.1,0.098,N,N
+MOZ.005,Tete,Tete,name,0.003,0.002,N,N
+MOZ.005.001,Cidade de Tete,Cidade De Tete,name,0.022,0.555,Y,Y
+MOZ.005.002,Angónia,Angonia,name,0.003,0.008,N,N
+MOZ.005.003,Cahora Bassa,Cahora Bassa,name,0.289,0.018,Y,Y
+MOZ.005.004,Changara,Changara,name,0.095,0.292,Y,Y
+MOZ.005.005,Chifunde,Chifunde,name,0.027,0.043,N,N
+MOZ.005.006,Chiúta,Chiuta,name,0.03,0.008,N,N
+MOZ.005.007,Macanga,Macanga,name,0.063,0.037,N,N
+MOZ.005.008,Mágoe,Magoe,name,0.001,0.044,N,N
+MOZ.005.009,Marávia,Maravia,name,0.007,0.001,N,N
+MOZ.005.010,Moatize,Moatize,name,0.009,0.04,N,N
+MOZ.005.011,Mutarara,Mutarara,name,0.003,0.002,N,N
+MOZ.005.012,Tsangano,Tsangano,name,0.046,0.001,N,N
+MOZ.005.013,Zumbo,Zumbu,name,0.001,0.001,N,N
+MOZ.005.014,Doa,Doa,name,0.003,0.004,N,N
+MOZ.005.015,Marara,Marara,name,0.153,0.191,N,N
+MOZ.006,Manica,Manica,name,0.031,0.01,N,N
+MOZ.006.001,Cidade de Chimoio,Cidade De Chimoio,name,0.007,0.283,Y,Y
+MOZ.006.002,Báruè,Barue,name,0.041,0.001,N,N
+MOZ.006.003,Gondola,Gondola,name,0.047,0.076,N,N
+MOZ.006.004,Guro,Guro,name,0.013,0.052,N,N
+MOZ.006.005,Machaze,Machaze,name,0.127,0.023,N,N
+MOZ.006.006,Macossa,Macossa,name,0.006,0.026,N,N
+MOZ.006.007,Manica,Manica,name,0.002,0.139,N,N
+MOZ.006.008,Mossurize,Mossurize,name,0.054,0.176,N,N
+MOZ.006.009,Sussundenga,Sussundenga,name,0.017,0.002,N,N
+MOZ.006.010,Tambara,Tambara,name,0.088,0.037,N,N
+MOZ.006.011,Macate,Macate,name,0.132,0.004,N,N
+MOZ.006.012,Vanduzi,Vanduzi,name,0.137,0.036,N,N
+MOZ.007,Sofala,Sofala,name,0.02,0.028,N,N
+MOZ.007.001,Cidade da Beira,Cidade Da Beira,name,0.017,0.248,N,N
+MOZ.007.002,Búzi,Buzi,name,0.034,0.008,N,N
+MOZ.007.003,Caia,Caia,name,0.041,0.018,N,N
+MOZ.007.004,Chemba,Chemba,name,0.024,0.087,N,N
+MOZ.007.005,Cheringoma,Cheringoma,name,0.002,0.041,N,N
+MOZ.007.006,Chibabava,Chibabava,name,0.188,0.069,N,N
+MOZ.007.007,Dondo,Dondo,name,0.096,0.056,N,N
+MOZ.007.008,Gorongosa,Gorongosa,name,0.004,0.1,N,N
+MOZ.007.009,Machanga,Machanga,name,0.004,0.228,N,N
+MOZ.007.010,Maringue,Maringue,name,0.171,0.029,N,N
+MOZ.007.011,Marromeu,Marromeu,name,0.008,0.013,N,N
+MOZ.007.012,Muanza,Muanza,name,0.053,0.003,N,N
+MOZ.007.013,Nhamatanda,Nhamatanda,name,0.012,0.058,N,N
+MOZ.008,Inhambane,Inhambane,name,0.005,0.007,N,N
+MOZ.008.001,Cidade de Inhambane,Cidade De Inhambane,name,0.0,0.066,N,N
+MOZ.008.002,Funhalouro,Funhalouro,name,0.06,0.077,N,N
+MOZ.008.003,Govuro,Govuro,name,0.023,0.18,N,N
+MOZ.008.004,Homoine,Homoine,name,0.063,0.096,N,N
+MOZ.008.005,Inharrime,Inharrime,name,0.233,0.043,N,N
+MOZ.008.006,Inhassoro,Inhassoro,name,0.166,0.102,N,N
+MOZ.008.007,Jangamo,Jangamo,name,0.074,0.055,N,N
+MOZ.008.008,Mabote,Mabote,name,0.1,0.011,N,N
+MOZ.008.009,Massinga,Massinga,name,0.142,0.079,N,N
+MOZ.008.010,Cidade da Maxixe,Maxixe,area,0.018,0.02,N,N
+MOZ.008.011,Morrumbene,Morrumbene,name,0.092,0.127,N,N
+MOZ.008.012,Panda,Panda,name,0.064,0.073,N,N
+MOZ.008.013,Vilankulo,Vilankulo,name,0.02,0.18,N,N
+MOZ.008.014,Zavala,Zavala,name,0.025,0.193,N,N
+MOZ.009,Gaza,Gaza,name,0.009,0.005,N,N
+MOZ.009.001,Xai-Xai,Limpopo,area,0.89,0.419,Y,Y
+MOZ.009.002,Bilene,Bilene,name,0.128,0.194,N,N
+MOZ.009.003,Chibuto,Chibuto,name,0.07,0.101,N,N
+MOZ.009.004,Chicualacuala,Chicualacuala,name,0.358,0.246,Y,Y
+MOZ.009.005,Chigubo,Chigubo,name,0.012,0.031,N,N
+MOZ.009.006,Chókwè,Chokwe,name,0.065,0.051,N,N
+MOZ.009.007,Guijá,Guija,name,0.171,0.031,N,N
+MOZ.009.008,Mabalane,Mabalane,name,0.025,0.064,N,N
+MOZ.009.009,Mandlakazi,Mandlakaze,name,0.053,0.203,N,N
+MOZ.009.010,Massangena,Massangena,name,0.248,0.012,N,N
+MOZ.009.011,Massingir,Massingir,name,0.005,0.016,N,N
+MOZ.009.012,Limpopo,Limpopo,name,0.301,0.038,Y,Y
+MOZ.009.013,Chongoene,Chongoene,name,0.225,0.034,N,N
+MOZ.009.014,Mapai,Mapai,name,0.089,0.281,Y,Y
+MOZ.010,Maputo,Maputo,name,0.016,0.012,N,N
+MOZ.010.001,Cidade da Matola,Cidade Da Matola,name,0.024,0.026,N,N
+MOZ.010.002,Boane,Boane,name,0.015,0.016,N,N
+MOZ.010.003,Magude,Magude,name,0.016,0.029,N,N
+MOZ.010.004,Manhiça,Manhiça,name,0.035,0.097,N,N
+MOZ.010.005,Marracuene,Marracuene,name,0.036,0.063,N,N
+MOZ.010.006,Matutuine,Matutuine,name,0.001,0.001,N,N
+MOZ.010.007,Moamba,Moamba,name,0.054,0.015,N,N
+MOZ.010.008,Namaacha,Namaacha,name,0.003,0.003,N,N
+MOZ.011,Cidade de Maputo,Maputo,area,0.98,0.0,Y,N
+MOZ.011.001,KaMpfumo,Cidade De Maputo,area,0.955,0.0,Y,N
+MOZ.011.002,Nhlamankulo,Cidade De Maputo,area,0.968,0.0,Y,N
+MOZ.011.003,KaMaxaqueni,Cidade De Maputo,area,0.955,0.0,Y,N
+MOZ.011.004,KaMavota,Cidade De Maputo,area,0.76,0.0,Y,N
+MOZ.011.005,KaMubukwana,Cidade De Maputo,area,0.838,0.015,Y,N
+MOZ.011.006,KaTembe,Cidade De Maputo,area,0.651,0.026,Y,N
+MOZ.011.007,KaNyaka,Cidade De Maputo,area,0.857,0.0,Y,N
+MRT.001,Hodh Chargui,Hodh ech Chargui,name,0.022,0.001,N,N
+MRT.001.001,Amourj,Amourj,name,0.586,0.002,Y,Y
+MRT.001.002,Bassiknou,Basseknou,name,0.001,0.0,N,N
+MRT.001.003,Djiguenni,Djigueni,name,0.054,0.001,N,N
+MRT.001.004,Néma,Moughataa d'Enneama,area,0.013,0.018,N,N
+MRT.001.005,Oualata,Oualata,name,0.004,0.033,N,N
+MRT.001.006,Timbédra,Timbedgha,name,0.008,0.01,N,N
+MRT.001.007,N’Beiket Lehwach,N'beiket Lehouach,name,0.039,0.001,N,N
+MRT.001.008,Adel Bagrou,Amourj,area,0.42,0.0,Y,N
+MRT.002,Hodh El Gharbi,Hodh el Gharbi,name,0.005,0.009,N,N
+MRT.002.001,Aïoun,Eayoune El Atrous,area,0.002,0.039,N,N
+MRT.002.002,Kobeni,Koubenni,name,0.002,0.03,N,N
+MRT.002.003,Tamchekett,Tamchekett,name,0.004,0.028,N,N
+MRT.002.004,Tintane,Tintane,name,0.203,0.008,N,N
+MRT.002.005,Touil,Tintane,area,0.801,0.004,Y,N
+MRT.003,Assaba,Assaba,name,0.009,0.009,N,N
+MRT.003.001,Barkéol,Barkeol,name,0.027,0.006,N,N
+MRT.003.002,Boumdeid,Boumdeid,name,0.059,0.066,N,N
+MRT.003.003,Guerou,Guerrou,name,0.016,0.036,N,N
+MRT.003.004,Kankoussa,Kankossa,name,0.01,0.016,N,N
+MRT.003.005,Kiffa,Kiffa,name,0.03,0.022,N,N
+MRT.004,Gorgol,Gorgol,name,0.014,0.005,N,N
+MRT.004.001,Kaedi,Kaedi,name,0.429,0.004,Y,Y
+MRT.004.002,Maghama,Maghama,name,0.006,0.005,N,N
+MRT.004.003,M’Bout,M'bout,name,0.008,0.008,N,N
+MRT.004.004,Mounguel,Monguel,name,0.037,0.008,N,N
+MRT.004.005,Lexeibe 1,Kaedi,area,0.57,0.002,Y,N
+MRT.005,Brakna,Brakna,name,0.003,0.007,N,N
+MRT.005.001,Aleg,Aleg,name,0.476,0.027,Y,Y
+MRT.005.002,Bababé,Bababe,name,0.014,0.03,N,N
+MRT.005.003,Boghé,Boghe,name,0.011,0.092,N,N
+MRT.005.004,Magtalahjar,Magta lahjar,name,0.033,0.008,N,N
+MRT.005.005,M’Bagne,M'Bagne,name,0.025,0.011,N,N
+MRT.005.006,Maal,Aleg,area,0.532,0.017,Y,N
+MRT.006,Trarza,Trarza,name,0.055,0.01,N,N
+MRT.006.001,Boutilimit,Boutilimitt,name,0.039,0.028,N,N
+MRT.006.002,Keur Macen,Keur Macene,name,0.143,0.01,N,N
+MRT.006.003,Mederdra,Mederdra,name,0.011,0.076,N,N
+MRT.006.004,Ouad Naga,Ouad Naga,name,0.082,0.065,N,N
+MRT.006.005,R’Kiz,R'Kiz,name,0.46,0.0,Y,Y
+MRT.006.006,Rosso,Rosso,name,0.027,0.005,N,N
+MRT.006.007,Tekane,R'Kiz,area,0.58,0.013,Y,N
+MRT.007,Adrar,Adrar,name,0.024,0.025,N,N
+MRT.007.001,Aoujeft,Aoujeft,name,0.013,0.016,N,N
+MRT.007.002,Atar,Atar,name,0.05,0.038,N,N
+MRT.007.003,Chinguitti,Chinguitti,name,0.031,0.012,N,N
+MRT.007.004,Ouadane,Ouadane,name,0.023,0.023,N,N
+MRT.008,Dakhlet Nouadhibou,Dakhlet Nouadhibou,name,0.0,0.537,Y,N
+MRT.008.001,Nouadhibou,Nouadhibou,name,0.032,0.0,N,N
+MRT.008.002,Chami,Chami,name,0.013,0.032,N,N
+MRT.009,Tagant,Tagant,name,0.003,0.036,N,N
+MRT.009.001,Moudjeria,El Mejrya,area,0.015,0.032,N,N
+MRT.009.002,Tichit,Tichitt,name,0.017,0.003,N,N
+MRT.009.003,Tidjikja,Tijigja,name,0.02,0.027,N,N
+MRT.010,Guidimagha,Guidimaka,name,0.01,0.015,N,N
+MRT.010.001,Ould Yengé,Ould Yenge,name,0.011,0.008,N,N
+MRT.010.002,Sélibaby,Selibabi,name,0.569,0.006,Y,Y
+MRT.010.003,Ghabou,Ghabou,name,0.005,0.006,N,N
+MRT.010.004,Wompou,Selibabi,area,0.439,0.012,Y,N
+MRT.011,Tiris Zemmour,Tiris Zemmour,name,0.013,0.0,N,N
+MRT.011.001,Bir Moughrein,Bir Moghrein,name,0.0,0.009,N,N
+MRT.011.002,F’Deirick,F'Derick,name,0.005,0.968,Y,N
+MRT.011.003,Zoueirat,Zoueratt,name,0.985,0.035,Y,N
+MRT.012,Inchiri,Inchiri,name,0.419,0.176,Y,N
+MRT.012.001,Akjoujt,Akjoujt,name,0.225,0.1,N,N
+MRT.012.002,Bennechab,Benichab,name,0.024,0.19,N,N
+MRT.013,Nouakchott Ouest,Nouakchott,name,0.702,0.219,Y,N
+MRT.013.001,Ksar,Ksar,name,0.499,0.936,Y,N
+MRT.013.002,Tevragh Zeina,Tevragh Zein,name,0.006,0.825,Y,N
+MRT.013.003,Sebkha,Sebkha,name,0.017,0.004,N,N
+MRT.014,Nouakchott Nord,Nouakchott,name,0.853,0.0,Y,N
+MRT.014.001,Toujounine,Teyarett,area,0.002,0.573,Y,N
+MRT.014.002,Dar Naïm,Dar Naim,name,0.005,0.446,Y,N
+MRT.014.003,Teyarett,Ouad Naga,area,0.995,0.363,Y,N
+MRT.015,Nouakchott Sud,Nouakchott,name,0.803,0.113,Y,Y
+MRT.015.001,El Mina,El Mina,name,0.002,0.617,Y,N
+MRT.015.002,Arafat,Arafat,name,0.097,0.006,N,N
+MRT.015.003,Riad,Riyadh,name,0.08,0.71,Y,N
+NAM.001,Erongo,Erongo,name,0.01,0.003,N,N
+NAM.001.001,Arandis,Soweto,area,0.002,0.001,N,N
+NAM.001.002,Daures,Sesfontein,area,0.0,0.0,N,N
+NAM.001.003,Karibib,Wanaheda,area,0.001,0.001,N,N
+NAM.001.004,Omaruru,Oranjemund,area,0.0,0.001,N,N
+NAM.001.005,Swakopmund,Outjo,area,0.0,0.002,N,N
+NAM.001.006,Walvis Bay Rural,Walvisbay Urban,name,1.0,0.995,Y,N
+NAM.001.007,Walvis Bay Urban,Opuwo,area,0.121,0.064,N,N
+NAM.002,Hardap,Hardap,name,0.011,0.003,N,N
+NAM.002.001,Aranos,Onyaanya,area,0.361,0.0,Y,N
+NAM.002.002,Daweb,Omaruru,area,0.204,0.001,N,N
+NAM.002.003,Gibeon,Omaruru,area,0.798,0.0,Y,N
+NAM.002.004,Mariental Rural,Onyaanya,area,0.641,0.003,Y,N
+NAM.002.005,Mariental Urban,Swakopmund,area,0.169,0.0,N,N
+NAM.002.006,Rehoboth East Urban,Katutura Central,area,0.0,0.018,N,N
+NAM.002.007,Rehoboth Rural,Walvisbay Rural,area,0.0,0.093,N,N
+NAM.002.008,Rehoboth West Urban,Katutura East,area,0.007,0.007,N,N
+NAM.003,Karas,Karas,name,0.001,0.003,N,N
+NAM.003.001,Berseba,Daures,area,0.002,0.001,N,N
+NAM.003.002,Karasburg East,Oniipa,area,0.366,0.0,Y,N
+NAM.003.003,Karasburg West,Oniipa,area,0.633,0.002,Y,N
+NAM.003.004,Keetmanshoop Rural,Onayena,area,0.0,0.0,N,N
+NAM.003.005,Keetmanshoop Urban,Karibib,area,0.0,0.001,N,N
+NAM.003.006,Luderitz,Mariental Rural,area,0.01,0.005,N,N
+NAM.003.007,Orangemund,Omuthiyagwipundi,area,0.023,0.101,N,N
+NAM.004,Kavango East,Kavango,area,0.574,0.226,Y,N
+NAM.004.001,Mashare,Tsumeb,area,0.022,0.001,N,N
+NAM.004.002,Mukwe,Arandis,area,0.002,0.0,N,N
+NAM.004.003,Ndiyona,Grootfontein,area,0.363,0.0,Y,N
+NAM.004.004,Ndonga Linena,Grootfontein,area,0.651,0.001,Y,N
+NAM.004.005,Rundu Rural,Luderitz,area,0.603,0.001,Y,N
+NAM.004.006,Rundu Urban,Rundu Urban,name,0.0,0.841,Y,N
+NAM.005,Kavango West,Kavango,area,0.428,0.008,Y,N
+NAM.005.001,Kapako,Berseba,area,0.82,0.079,Y,N
+NAM.005.002,Mankumpi,Rehoboth West,area,0.734,0.001,Y,N
+NAM.005.003,Mpungu,Luderitz,area,0.029,0.007,N,N
+NAM.005.004,Musese,Rehoboth West,area,0.84,0.0,Y,N
+NAM.005.005,Ncamagoro,Berseba,area,0.189,0.01,N,N
+NAM.005.006,Ncuncuni,Luderitz,area,0.478,0.003,Y,N
+NAM.005.007,Nkurenkure,Luderitz,area,0.974,0.182,Y,N
+NAM.005.008,Tondoro,Rehoboth West,area,0.443,0.002,Y,N
+NAM.006,Khomas,Khomas,name,0.016,0.024,N,N
+NAM.006.001,John Pandeni,Okakarara,area,0.022,0.428,Y,N
+NAM.006.002,Katutura Central,Eenhana,area,0.01,0.192,N,N
+NAM.006.003,Katutura East,Epupa,area,0.0,0.435,Y,N
+NAM.006.004,Khomasdal,Windhoek East,area,0.132,0.044,N,N
+NAM.006.005,Moses ||Garoëb,Kamanjab,area,0.398,0.005,Y,N
+NAM.006.006,Samora Machel,Khorixas,area,0.025,0.076,N,N
+NAM.006.007,Tobias Hainyeko,Kamanjab,area,0.655,0.001,Y,N
+NAM.006.008,Windhoek East,Windhoek East,name,1,1.0,Y,N
+NAM.006.009,Windhoek Rural,Windhoek Rural,name,0.998,1.0,Y,N
+NAM.006.010,Windhoek West,Windhoek West,name,1,1,Y,N
+NAM.007,Kunene,Kunene,name,0.003,0.002,N,N
+NAM.007.001,Epupa,Olukonda,area,0.0,0.002,N,N
+NAM.007.002,Kamanjab,Engela,area,0.0,0.0,N,N
+NAM.007.003,Khorixas,Omatako,area,0.0,0.001,N,N
+NAM.007.004,Opuwo Rural,Tsumkwe,area,0.167,0.0,N,N
+NAM.007.005,Opuwo Urban,Tsumkwe,area,0.932,0.001,Y,N
+NAM.007.006,Outjo,Kapako,area,0.0,0.0,N,N
+NAM.007.007,Sesfontein,Endola,area,0.001,0.111,N,N
+NAM.008,Ohangwena,Ohangwena,name,0.023,0.006,N,N
+NAM.008.001,Eenhana,Okatana,area,0.296,0.01,Y,N
+NAM.008.002,Endola,Kalahari,area,0.337,0.006,Y,N
+NAM.008.003,Engela,Oshikango,area,0.065,0.101,N,N
+NAM.008.004,Epembe,Oshakati East,area,0.546,0.315,Y,N
+NAM.008.005,Ohangwena,Gobabis,area,0.012,0.267,Y,N
+NAM.008.006,Okongo,Rundu Rural,area,0.185,0.001,N,N
+NAM.008.007,Omulonga,Ogongo,area,0.633,0.471,Y,N
+NAM.008.008,Omundaungilo,Okaku,area,0.092,0.286,Y,N
+NAM.008.009,Ondobe,Ogongo,area,0.379,0.0,Y,N
+NAM.008.010,Ongenga,Ongenga,name,0.071,0.054,N,N
+NAM.008.011,Oshikango,Oshikango,name,1,0.971,Y,N
+NAM.008.012,Oshikunde,Rundu Rural,area,0.82,0.481,Y,N
+NAM.009,Omaheke,Omaheke,name,0.005,0.009,N,N
+NAM.009.001,Aminuis,Gibeon,area,0.0,0.0,N,N
+NAM.009.002,Epukiro,Keetmanshoop Rural,area,0.376,0.001,Y,N
+NAM.009.003,Gobabis,Luderitz,area,0.0,0.018,N,N
+NAM.009.004,Kalahari,Okahandja,area,0.0,0.0,N,N
+NAM.009.005,Okarukambe,Keetmanshoop Urban,area,0.009,0.006,N,N
+NAM.009.006,Otjinene,Keetmanshoop Rural,area,0.633,0.001,Y,N
+NAM.009.007,Otjombinde,Karas,area,0.007,0.004,N,N
+NAM.010,Omusati,Omusati,name,0.003,0.003,N,N
+NAM.010.001,Anamulenge,Etayi,area,0.028,0.129,N,N
+NAM.010.002,Elim,Elim,name,1.0,1,Y,N
+NAM.010.003,Etayi,Epembe,area,0.158,0.003,N,N
+NAM.010.004,Ogongo,Okongo,name,1,1.0,Y,N
+NAM.010.005,Okahao,Anamulenge,area,0.291,0.01,Y,N
+NAM.010.006,Okalongo,Ondombe,area,0.229,0.042,N,N
+NAM.010.007,Onesi,Ongwediva,area,0.018,0.237,N,N
+NAM.010.008,Oshikuku,Omundaungilo,area,0.001,0.347,Y,N
+NAM.010.009,Otamanzi,Anamulenge,area,0.709,0.033,Y,N
+NAM.010.010,Outapi,Tsandi,area,0.108,0.076,N,N
+NAM.010.011,Ruacana,Ruacana,name,1,1.0,Y,N
+NAM.010.012,Tsandi,Tsandi,name,0.997,1,Y,N
+NAM.011,Oshana,Oshana,name,0.008,0.025,N,N
+NAM.011.001,Okaku,Okalongo,area,0.175,0.11,N,N
+NAM.011.002,Okatana,Ohangwena,area,0.004,0.004,N,N
+NAM.011.003,Okatyali,Outapi,area,0.001,0.001,N,N
+NAM.011.004,Ompundja,Steinhausen,area,0.001,0.001,N,N
+NAM.011.005,Ondangwa Rural,Onesi,area,0.284,0.001,Y,N
+NAM.011.006,Ondangwa Urban,Onesi,area,0.715,0.0,Y,N
+NAM.011.007,Ongwediva,Kalahari,area,0.121,0.191,N,N
+NAM.011.008,Oshakati East,Otjinene,area,0.001,0.008,N,N
+NAM.011.009,Oshakati West,Otjombinde,area,0.009,0.002,N,N
+NAM.011.010,Uukwiyu,Oshikuku,area,0.001,0.0,N,N
+NAM.011.011,Uuvudhiya,Otavi,area,0.0,0.0,N,N
+NAM.012,Oshikoto,Oshikoto,name,0.005,0.009,N,N
+NAM.012.001,Eengondi,Mpungu,area,0.73,0.0,Y,N
+NAM.012.002,Guinas,Luderitz,area,0.552,0.0,Y,N
+NAM.012.003,Nehale Lyampingana,Mpungu,area,0.27,0.427,Y,N
+NAM.012.004,Okankolo,Ndiyona,area,0.538,0.001,Y,N
+NAM.012.005,Olukonda,Ompundja,area,0.002,0.001,N,N
+NAM.012.006,Omuntele,Otjiwarongo,area,0.094,0.001,N,N
+NAM.012.007,Omuthiyagwiipundi,Mashare,area,0.0,0.0,N,N
+NAM.012.008,Onayena,Okatyali,area,0.004,0.002,N,N
+NAM.012.009,Oniipa,Okahao,area,0.002,0.001,N,N
+NAM.012.010,Onyaanya,Ondangwa,area,0.0,0.235,N,N
+NAM.012.011,Tsumeb,Luderitz,area,0.676,0.082,Y,N
+NAM.013,Otjozondjupa,Otjozondjupa,name,0.008,0.013,N,N
+NAM.013.001,Grootfontein,Rehoboth Rural,area,0.0,0.001,N,N
+NAM.013.002,Okahandja,Luderitz,area,0.005,0.001,N,N
+NAM.013.003,Okakarara,Rehoboth East,area,0.002,0.002,N,N
+NAM.013.004,Omatako,Luderitz,area,0.071,0.003,N,N
+NAM.013.005,Otavi,Luderitz,area,0.002,0.092,N,N
+NAM.013.006,Otjiwarongo,Kahenge,area,0.003,0.08,N,N
+NAM.013.007,Tsumkwe,Mariental Urban,area,0.0,0.02,N,N
+NAM.014,Zambezi,Caprivi,area,0.268,0.0,Y,N
+NAM.014.001,Judea Lyaboloma,Sibinda,area,0.54,0.001,Y,N
+NAM.014.002,Kabbe North,Kabe,area,0.549,0.178,Y,N
+NAM.014.003,Kabbe South,Kabe,area,0.442,0.08,Y,N
+NAM.014.004,Katima Mulilo Rural,Katima Muliro Rural,name,0.168,0.004,N,N
+NAM.014.005,Katima Mulilo Urban,Katima Muliro Urban,name,0.006,0.375,Y,N
+NAM.014.006,Kongola,Kongola,name,0.002,0.028,N,N
+NAM.014.007,Linyanti,Linyandi,name,0.999,0.996,Y,N
+NAM.014.008,Sibbinda,Sibinda,name,0.943,0.906,Y,N
+PRY.001,Asunción,ASUNCION,name,0.002,0.004,N,N
+PRY.001.001,Asunción,Asuncion,name,0.002,0.004,N,N
+PRY.002,Concepción,CONCEPCION,name,0.0,0.0,N,N
+PRY.002.001,Concepción,Concepcion,name,0.94,0.046,Y,Y
+PRY.002.002,Belén,Belen,name,0.018,0.073,N,N
+PRY.002.003,Horqueta,Horqueta,name,0.433,0.076,Y,Y
+PRY.002.004,Loreto,Loreto,name,0.117,0.065,N,N
+PRY.002.005,San Carlos del Apa,San Carlos,area,0.148,0.0,N,N
+PRY.002.006,San Lázaro,San Lazaro,name,0.0,0.0,N,N
+PRY.002.007,Yby Yaú,Yvy Ya´U,name,0.001,0.001,N,N
+PRY.002.008,Azote'y,Azotey,name,0.0,0.0,N,N
+PRY.002.009,Sargento José Félix López,Sgto. Jose Felix Lopez,name,0.0,0.001,N,N
+PRY.002.010,San Alfredo,Concepcion,area,0.751,0.103,Y,N
+PRY.002.011,Paso Barreto,Concepcion,area,0.697,0.0,Y,N
+PRY.002.012,Arroyito,Horqueta,area,0.584,0.002,Y,N
+PRY.002.013,Paso Horqueta,Concepcion,area,0.853,0.0,Y,N
+PRY.002.014,Itacuá,Concepcion,area,0.765,0.046,Y,N
+PRY.003,San Pedro,SAN PEDRO,name,0.0,0.0,N,N
+PRY.003.001,San Pedro del Ycuamandyyú,San Pedro Del Ykuamandiyu,name,0.0,0.0,N,N
+PRY.003.002,Antequera,Antequera,name,0.029,0.002,N,N
+PRY.003.003,Choré,Chore,name,0.0,0.0,N,N
+PRY.003.004,General Elizardo Aquino,General Elizardo Aquino,name,0.23,0.0,N,N
+PRY.003.005,Itacurubí del Rosario,Itacurubi Del Rosario,name,0.0,0.0,N,N
+PRY.003.006,Lima,Lima,name,0.0,0.0,N,N
+PRY.003.007,Nueva Germania,Nueva Germania,name,0.0,0.0,N,N
+PRY.003.008,San Estanislao,San Estanislao,name,0.0,0.0,N,N
+PRY.003.009,San Pablo,San Pablo,name,0.0,0.037,N,N
+PRY.003.010,Tacuatí,Tacuati,name,0.0,0.0,N,N
+PRY.003.011,Unión,Union,name,0.0,0.001,N,N
+PRY.003.012,25 de Diciembre,25 De Diciembre,name,0.0,0.0,N,N
+PRY.003.013,Villa del Rosario,Villa Del Rosario,name,0.264,0.0,Y,Y
+PRY.003.014,General Francisco Isidoro Resquín,General Resquin,area,0.332,0.0,Y,Y
+PRY.003.015,Yataity del Norte,Yataity Del Norte,name,0.0,0.0,N,N
+PRY.003.016,Guajayvi,Guajayvi,name,0.0,0.0,N,N
+PRY.003.017,Capiibary,Capiibary,name,0.0,0.0,N,N
+PRY.003.018,Santa Rosa del Aguaray,Santa Rosa Del Aguaray,name,0.0,0.0,N,N
+PRY.003.019,Yrybucua,Yryvu Cua,name,0.0,0.0,N,N
+PRY.003.020,Liberación,Liberacion,name,0.0,0.001,N,N
+PRY.003.021,San Vicente Pancholo,General Resquin,area,0.668,0.0,Y,N
+PRY.003.022,San José del Rosario,Villa Del Rosario,area,0.743,0.282,Y,N
+PRY.004,Cordillera,CORDILLERA,name,0.006,0.006,N,N
+PRY.004.001,Caacupé,Caacupe,name,0.001,0.001,N,N
+PRY.004.002,Altos,Altos,name,0.0,0.0,N,N
+PRY.004.003,Arroyos y Esteros,Arroyos Y Esteros,name,0.001,0.001,N,N
+PRY.004.004,Atyrá,Atyra,name,0.0,0.001,N,N
+PRY.004.005,Caraguatay,Caraguatay,name,0.0,0.0,N,N
+PRY.004.006,Emboscada,Emboscada,name,0.001,0.001,N,N
+PRY.004.007,Eusebio Ayala,Eusebio Ayala,name,0.001,0.001,N,N
+PRY.004.008,Isla Pucú,Isla Pucu,name,0.001,0.001,N,N
+PRY.004.009,Itacurubí de la Cordillera,Itacurubi De La Cordillera,name,0.018,0.1,N,N
+PRY.004.010,Juan de Mena,Juan De Mena,name,0.0,0.0,N,N
+PRY.004.011,Loma Grande,Loma Grande,name,0.0,0.0,N,N
+PRY.004.012,Mbocayaty del Yhaguy,Mbocayaty Del Yhaguy,name,0.0,0.0,N,N
+PRY.004.013,Nueva Colombia,Nueva Colombia,name,0.001,0.001,N,N
+PRY.004.014,Piribebuy,Piribebuy,name,0.0,0.001,N,N
+PRY.004.015,Primero de Marzo,Primero De Marzo,name,0.001,0.001,N,N
+PRY.004.016,San Bernardino,San Bernardino,name,0.001,0.001,N,N
+PRY.004.017,Santa Elena,Santa Elena,name,0.0,0.001,N,N
+PRY.004.018,Tobatí,Tobati,name,0.001,0.001,N,N
+PRY.004.019,Valenzuela,Valenzuela,name,0.116,0.062,N,N
+PRY.004.020,San José Obrero,San Jose Obrero,name,0.0,0.0,N,N
+PRY.005,Guairá,GUAIRA,name,0.0,0.0,N,N
+PRY.005.001,Villarrica,Villarrica,name,0.0,0.0,N,N
+PRY.005.002,Borja,Borja,name,0.0,0.0,N,N
+PRY.005.003,Capitán Mauricio José Troche,Mauricio Jose Troche,name,0.001,0.0,N,N
+PRY.005.004,Coronel Martínez,Coronel Martinez,name,0.001,0.001,N,N
+PRY.005.005,Félix Pérez Cardozo,Felix Perez Cardozo,name,0.0,0.0,N,N
+PRY.005.006,Gral. Eugenio A. Garay,General Eugenio A. Garay,name,0.0,0.0,N,N
+PRY.005.007,Independencia,Colonia Independencia,area,0.0,0.0,N,N
+PRY.005.008,Itapé,Itape,name,0.001,0.001,N,N
+PRY.005.009,Iturbe,Iturbe,name,0.0,0.001,N,N
+PRY.005.010,José Fassardi,Jose Fassardi,name,0.001,0.001,N,N
+PRY.005.011,Mbocayaty,Mbocayaty,name,0.0,0.001,N,N
+PRY.005.012,Natalicio Talavera,Natalicio Talavera,name,0.001,0.001,N,N
+PRY.005.013,Ñumí,Ñumi,name,0.0,0.0,N,N
+PRY.005.014,San Salvador,San Salvador,name,0.0,0.0,N,N
+PRY.005.015,Yataity,Yataity,name,0.0,0.0,N,N
+PRY.005.016,Doctor Bottrell,Dr. Bottrell,name,0.001,0.001,N,N
+PRY.005.017,Paso Yobai,Paso Yobai,name,0.0,0.0,N,N
+PRY.005.018,Tebicuary,Tebicuary,name,0.001,0.001,N,N
+PRY.006,Caaguazú,CAAGUAZU,name,0.002,0.002,N,N
+PRY.006.001,Coronel Oviedo,Coronel Oviedo,name,0.0,0.0,N,N
+PRY.006.002,Caaguazú,Caaguazu,name,0.0,0.0,N,N
+PRY.006.003,Carayaó,Carayao,name,0.0,0.0,N,N
+PRY.006.004,Dr. Cecilio Báez,Cecilio Baez,name,0.001,0.001,N,N
+PRY.006.005,Santa Rosa del Mbutuy,Santa Rosa Del Mbutuy,name,0.0,0.001,N,N
+PRY.006.006,Dr. Juan Manuel Frutos,Dr. Juan Manuel Frutos,name,0.0,0.0,N,N
+PRY.006.007,Repatriación,Repatriacion,name,0.0,0.0,N,N
+PRY.006.008,Nueva Londres,Nueva Londres,name,0.0,0.0,N,N
+PRY.006.009,San Joaquín,San Joaquin,name,0.0,0.0,N,N
+PRY.006.010,San José de los Arroyos,San Jose De Los Arroyos,name,0.057,0.056,N,N
+PRY.006.011,Yhú,Yhu,name,0.0,0.0,N,N
+PRY.006.012,Dr. J. Eulogio Estigarribia,J Eulogio Estigarribia,name,0.0,0.0,N,N
+PRY.006.013,R.i. 3 Corrales,R.I. 3 Corrales,name,0.0,0.001,N,N
+PRY.006.014,Raúl Arsenio Oviedo,Raul Arsenio Oviedo,name,0.0,0.0,N,N
+PRY.006.015,José Domingo Ocampos,Jose Domingo Ocampos,name,0.001,0.001,N,N
+PRY.006.016,Mariscal Francisco Solano López,Mcal. Francisco Solano Lopez,name,0.0,0.0,N,N
+PRY.006.017,La Pastora,La Pastora,name,0.0,0.0,N,N
+PRY.006.018,3 de Febrero,3 De Febrero,name,0.0,0.0,N,N
+PRY.006.019,Simón Bolivar,Simon Bolivar,name,0.0,0.0,N,N
+PRY.006.020,Vaquería,Vaqueria,name,0.0,0.0,N,N
+PRY.006.021,Tembiaporá,Tembiapora,name,0.0,0.0,N,N
+PRY.006.022,Nueva Toledo,Nueva Toledo,name,0.0,0.0,N,N
+PRY.007,Caazapá,CAAZAPA,name,0.0,0.0,N,N
+PRY.007.001,Caazapá,Caazapa,name,0.0,0.0,N,N
+PRY.007.002,Abaí,Abai,name,0.0,0.0,N,N
+PRY.007.003,Buena Vista,Buena Vista,name,0.0,0.0,N,N
+PRY.007.004,Dr. Moisés S. Bertoni,Moises Bertoni,name,0.0,0.0,N,N
+PRY.007.005,Gral. Higinio Morinigo,General Higinio Morinigo,name,0.0,0.0,N,N
+PRY.007.006,Maciel,Maciel,name,0.001,0.0,N,N
+PRY.007.007,San Juan Nepomuceno,San Juan Nepomuceno,name,0.0,0.0,N,N
+PRY.007.008,Tavaí,Tavai,name,0.0,0.0,N,N
+PRY.007.009,Yegros,Fulgencio Yegros,area,0.0,0.0,N,N
+PRY.007.010,Yuty,Yuty,name,0.0,0.0,N,N
+PRY.007.011,3 de Mayo,3 De Mayo,name,0.0,0.0,N,N
+PRY.008,Itapúa,ITAPUA,name,0.0,0.0,N,N
+PRY.008.001,Encarnación,Encarnacion,name,0.0,0.001,N,N
+PRY.008.002,Bella Vista,Bella Vista,name,0.924,0.0,Y,N
+PRY.008.003,Cambyretá,Cambyreta,name,0.001,0.0,N,N
+PRY.008.004,Capitán Meza,Capitan Meza,name,0.0,0.0,N,N
+PRY.008.005,Capitán Miranda,Capitan Miranda,name,0.001,0.001,N,N
+PRY.008.006,Nueva Alborada,Nueva Alborada,name,0.001,0.001,N,N
+PRY.008.007,Carmen del Paraná,Carmen Del Parana,name,0.0,0.0,N,N
+PRY.008.008,Coronel Bogado,Coronel Bogado,name,0.0,0.0,N,N
+PRY.008.009,Carlos Antonio López,Carlos Antonio Lopez,name,0.0,0.0,N,N
+PRY.008.010,Natalio,Natalio,name,0.0,0.0,N,N
+PRY.008.011,Fram,Fram,name,0.0,0.0,N,N
+PRY.008.012,General Artigas,General Artigas,name,0.0,0.0,N,N
+PRY.008.013,General Delgado,General Delgado,name,0.001,0.0,N,N
+PRY.008.014,Hohenau,Hohenau,name,0.001,0.0,N,N
+PRY.008.015,Jesús,Jesus,name,0.001,0.001,N,N
+PRY.008.016,José Leandro Oviedo,Leandro Oviedo,name,0.155,0.001,N,N
+PRY.008.017,Obligado,Obligado,name,0.0,0.001,N,N
+PRY.008.018,Mayor Julio Dionisio Otaño,Mayor Otaño,area,0.0,0.0,N,N
+PRY.008.019,San Cosme y Damián,San Cosme Y Damian,name,0.0,0.0,N,N
+PRY.008.020,San Pedro del Paraná,San Pedro Del Parana,name,0.0,0.013,N,N
+PRY.008.021,San Rafael del Paraná,San Rafael Del Parana,name,0.0,0.0,N,N
+PRY.008.022,Trinidad,Trinidad,name,0.001,0.001,N,N
+PRY.008.023,Edelira,Edelira,name,0.0,0.0,N,N
+PRY.008.024,Tomás Romero Pereira,Tomas Romero Pereira,name,0.0,0.0,N,N
+PRY.008.025,Alto Verá,Alto Vera,name,0.001,0.002,N,N
+PRY.008.026,La Paz,La Paz,name,0.0,0.0,N,N
+PRY.008.027,Yatytay,Yatytay,name,0.0,0.0,N,N
+PRY.008.028,San Juan del Paraná,San Juan Del Parana,name,0.0,0.004,N,N
+PRY.008.029,Pirapó,Pirapo,name,0.001,0.0,N,N
+PRY.008.030,Itapúa Poty,Itapua Poty,name,0.001,0.001,N,N
+PRY.009,Misiones,MISIONES,name,0.0,0.0,N,N
+PRY.009.001,San Juan Bautista de las Misiones,San Juan Bautista,area,0.0,0.0,N,N
+PRY.009.002,Ayolas,Ayolas,name,0.0,0.0,N,N
+PRY.009.003,San Ignacio,San Ignacio,name,0.0,0.0,N,N
+PRY.009.004,San Miguel,San Miguel,name,0.0,0.0,N,N
+PRY.009.005,San Patricio,San Patricio,name,0.002,0.003,N,N
+PRY.009.006,Santa María,Santa Maria,name,0.001,0.001,N,N
+PRY.009.007,Santa Rosa,Santa Rosa,name,0.001,0.001,N,N
+PRY.009.008,Santiago,Santiago,name,0.0,0.001,N,N
+PRY.009.009,Villa Florida,Villa Florida,name,0.0,0.0,N,N
+PRY.009.010,Yabebyry,Yabebyry,name,0.0,0.0,N,N
+PRY.010,Paraguarí,PARAGUARI,name,0.0,0.0,N,N
+PRY.010.001,Paraguarí,Paraguari,name,0.0,0.0,N,N
+PRY.010.002,Acahay,Acahay,name,0.0,0.0,N,N
+PRY.010.003,Caapucú,Caapucu,name,0.0,0.0,N,N
+PRY.010.004,Caballero,General Bernardino Caballero,area,0.0,0.0,N,N
+PRY.010.005,Carapeguá,Carapegua,name,0.0,0.0,N,N
+PRY.010.006,Escobar,Escobar,name,0.001,0.001,N,N
+PRY.010.007,La Colmena,La Colmena,name,0.001,0.001,N,N
+PRY.010.008,Mbuyapey,Mbuyapey,name,0.352,0.0,Y,Y
+PRY.010.009,Pirayú,Pirayu,name,0.0,0.0,N,N
+PRY.010.010,Quiindy,Quiindy,name,0.0,0.0,N,N
+PRY.010.011,Quyquyhó,Quyquyho,name,0.0,0.008,N,N
+PRY.010.012,Roque Gonzalez de Santa Cruz,San Roque Gonzalez,area,0.0,0.0,N,N
+PRY.010.013,Sapucái,Sapucai,name,0.001,0.0,N,N
+PRY.010.014,Tebicuary-mí,Tebicuary-Mi,name,0.001,0.0,N,N
+PRY.010.015,Yaguarón,Yaguaron,name,0.0,0.001,N,N
+PRY.010.016,Ybycuí,Yvycui,name,0.0,0.0,N,N
+PRY.010.017,Ybytymí,Yvytimi,area,0.0,0.0,N,N
+PRY.010.018,María Antonia,Mbuyapey,area,0.654,0.0,Y,N
+PRY.011,Alto Paraná,ALTO PARANA,name,0.0,0.0,N,N
+PRY.011.001,Ciudad del Este,Ciudad Del Este,name,0.001,0.04,N,N
+PRY.011.002,Presidente Franco,Presidente Franco,name,0.033,0.004,N,N
+PRY.011.003,Domingo Martínez de Irala,Domingo Martinez De Irala,name,0.0,0.0,N,N
+PRY.011.004,Dr. Juan León Mallorquín,Dr. Juan Leon Mallorquin,name,0.001,0.001,N,N
+PRY.011.005,Hernandarias,Hernandarias,name,0.001,0.0,N,N
+PRY.011.006,Itakyry,Itakyry,name,0.0,0.0,N,N
+PRY.011.007,Juan E. O'leary,Juan E. O´Leary,name,0.001,0.001,N,N
+PRY.011.008,Ñacunday,Ñacunday,name,0.0,0.0,N,N
+PRY.011.009,Yguazú,Yguazu,name,0.001,0.0,N,N
+PRY.011.010,Los Cedrales,Los Cedrales,name,0.001,0.0,N,N
+PRY.011.011,Minga Guazú,Minga Guazu,name,0.004,0.001,N,N
+PRY.011.012,San Cristóbal,San Cristobal,name,0.024,0.037,N,N
+PRY.011.013,Santa Rita,Santa Rita,name,0.01,0.0,N,N
+PRY.011.014,Naranjal,Naranjal,name,0.054,0.046,N,N
+PRY.011.015,Santa Rosa del Monday,Santa Rosa Del Monday,name,0.0,0.0,N,N
+PRY.011.016,Minga Porá,Minga Pora,name,0.0,0.0,N,N
+PRY.011.017,Mbaracayú,Mbaracayu,name,0.0,0.0,N,N
+PRY.011.018,San Alberto,San Alberto,name,0.0,0.0,N,N
+PRY.011.019,Iruña,Iruña,name,0.0,0.0,N,N
+PRY.011.020,Santa Fe del Paraná,Santa Fe Del Parana,name,0.0,0.0,N,N
+PRY.011.021,Tavapy,Tavapy,name,0.0,0.0,N,N
+PRY.011.022,Dr. Raúl Peña,Dr. Raul Peña,name,0.001,0.001,N,N
+PRY.012,Central,CENTRAL,name,0.0,0.0,N,N
+PRY.012.001,Areguá,Aregua,name,0.003,0.001,N,N
+PRY.012.002,Capiatá,Capiata,name,0.002,0.008,N,N
+PRY.012.003,Fernando de la Mora,Fernando De La Mora,name,0.004,0.003,N,N
+PRY.012.004,Guarambaré,Guarambare,name,0.001,0.001,N,N
+PRY.012.005,Itá,Ita,name,0.001,0.001,N,N
+PRY.012.006,Itauguá,Itaugua,name,0.003,0.001,N,N
+PRY.012.007,Lambaré,Lambare,name,0.005,0.002,N,N
+PRY.012.008,Limpio,Limpio,name,0.003,0.003,N,N
+PRY.012.009,Luque,Luque,name,0.004,0.007,N,N
+PRY.012.010,Mariano Roque Alonso,Mariano Roque Alonso,name,0.014,0.01,N,N
+PRY.012.011,Nueva Italia,Nueva Italia,name,0.001,0.002,N,N
+PRY.012.012,Ñemby,Ñemby,name,0.023,0.01,N,N
+PRY.012.013,San Antonio,San Antonio,name,0.002,0.003,N,N
+PRY.012.014,San Lorenzo,San Lorenzo,name,0.019,0.017,N,N
+PRY.012.015,Villa Elisa,Villa Elisa,name,0.003,0.004,N,N
+PRY.012.016,Villeta,Villeta,name,0.001,0.001,N,N
+PRY.012.017,Ypacaraí,Ypacarai,name,0.001,0.001,N,N
+PRY.012.018,Ypané,Ypane,name,0.003,0.005,N,N
+PRY.012.019,J. Augusto Saldívar,J Augusto Saldivar,name,0.003,0.004,N,N
+PRY.013,Ñeembucú,ÑEEMBUCU,name,0.0,0.0,N,N
+PRY.013.001,Pilar,Pilar,name,0.001,0.001,N,N
+PRY.013.002,Alberdi,Alberdi,name,0.0,0.0,N,N
+PRY.013.003,Cerrito,Cerrito,name,0.0,0.0,N,N
+PRY.013.004,Desmochados,Desmochados,name,0.0,0.0,N,N
+PRY.013.005,Gral. José Eduvigis Díaz,General Diaz,area,0.0,0.0,N,N
+PRY.013.006,Guazú-cuá,Guazu Cua,name,0.0,0.0,N,N
+PRY.013.007,Humaitá,Humaita,name,0.0,0.0,N,N
+PRY.013.008,Isla Umbú,Isla Umbu,name,0.0,0.0,N,N
+PRY.013.009,Laureles,Los Laureles,name,0.0,0.0,N,N
+PRY.013.010,Mayor José Dejesús Martínez,Mayor Martinez,area,0.0,0.0,N,N
+PRY.013.011,Paso de Patria,Paso De Patria,name,0.0,0.0,N,N
+PRY.013.012,San Juan Bautista de Ñeembucú,San Juan Bautista De Ñeembucu,name,0.0,0.0,N,N
+PRY.013.013,Tacuaras,Tacuaras,name,0.0,0.0,N,N
+PRY.013.014,Villa Franca,Villa Franca,name,0.0,0.0,N,N
+PRY.013.015,Villa Oliva,Villa Oliva,name,0.0,0.0,N,N
+PRY.013.016,Villalbín,Villalbin,name,0.0,0.0,N,N
+PRY.014,Amambay,AMAMBAY,name,0.0,0.0,N,N
+PRY.014.001,Pedro Juan Caballero,Pedro Juan Caballero,name,0.306,0.0,Y,Y
+PRY.014.002,Bella Vista,Bella Vista,name,0.075,0.0,N,N
+PRY.014.003,Capitán Bado,Capitan Bado,name,0.186,0.0,N,N
+PRY.014.004,Zanja Pyta,Zanja Pyta,name,0.0,0.0,N,N
+PRY.014.005,Karapaí,Capitan Bado,area,0.813,0.0,Y,N
+PRY.014.006,Cerro Corá,Pedro Juan Caballero,area,0.693,0.0,Y,N
+PRY.015,Canindeyú,CANINDEYU,name,0.0,0.0,N,N
+PRY.015.001,Salto del Guairá,Saltos Del Guaira,name,0.287,0.025,Y,Y
+PRY.015.002,Corpus Christi,Corpus Christi,name,0.092,0.0,N,N
+PRY.015.003,Villa Curuguaty,Curuguaty,area,0.428,0.0,Y,Y
+PRY.015.004,Villa Ygatimí,Villa Ygatimí,name,0.249,0.0,N,N
+PRY.015.005,Itanará,Itanara,name,0.0,0.0,N,N
+PRY.015.006,Ypejhú,Ype Jhu,name,0.0,0.0,N,N
+PRY.015.007,Francisco Caballero Alvarez,Francisco Caballero Alvarez,name,0.005,0.041,N,N
+PRY.015.008,Katueté,Katuete,name,0.0,0.006,N,N
+PRY.015.009,La Paloma del Espíritu Santo,La Paloma,area,0.046,0.0,N,N
+PRY.015.010,Nueva Esperanza,Nueva Esperanza,name,0.232,0.0,N,N
+PRY.015.011,Yasy Cañy,Yasy Kañy,name,0.0,0.0,N,N
+PRY.015.012,Ybyrarobaná,Ybyrarobana,name,0.091,0.0,N,N
+PRY.015.013,Yby Pytá,Villa Ygatimí,area,0.75,0.37,Y,N
+PRY.015.014,Maracaná,Curuguaty,area,0.628,0.0,Y,N
+PRY.015.015,Puerto Adela,Saltos Del Guaira,area,0.716,0.0,Y,N
+PRY.015.016,Laurel,Nueva Esperanza,area,0.768,0.243,Y,N
+PRY.016,Presidente Hayes,PRESIDENTE HAYES,name,0.0,0.0,N,N
+PRY.016.001,Benjamín Aceval,Benjamin Aceval,name,0.0,0.0,N,N
+PRY.016.002,Puerto Pinasco,Puerto Pinasco,name,0.0,0.0,N,N
+PRY.016.003,Villa Hayes,Villa Hayes,name,0.006,0.0,N,N
+PRY.016.004,Nanawa,Nanawa,name,0.001,0.767,Y,N
+PRY.016.005,José Falcón,Jose Falcon,name,0.0,0.0,N,N
+PRY.016.006,Tte. 1° Manuel Irala Fernández,Tte 1Ro Manuel Irala Fernandez,name,0.459,0.0,Y,Y
+PRY.016.007,Teniente Esteban Martínez,Tte. Esteban Martinez,name,0.0,0.0,N,N
+PRY.016.008,General José María Bruguez,General Jose Maria Bruguez,name,0.0,0.0,N,N
+PRY.016.009,Campo Aceval,Tte 1Ro Manuel Irala Fernandez,area,0.541,0.0,Y,N
+PRY.016.010,Nueva Asunción,Villa Hayes,area,0.995,0.001,Y,N
+PRY.017,Boquerón,BOQUERON,name,0.0,0.0,N,N
+PRY.017.001,Mariscal José Félix Estigarribia,Mariscal Estigarribia,name,0.332,0.0,Y,Y
+PRY.017.002,Filadelfia,Filadelfia,name,0.0,0.0,N,N
+PRY.017.003,Loma Plata,Loma Plata,name,0.0,0.002,N,N
+PRY.017.004,Boquerón,Mariscal Estigarribia,area,0.667,0.0,Y,N
+PRY.018,Alto Paraguay,ALTO PARAGUAY,name,0.0,0.0,N,N
+PRY.018.001,Fuerte Olimpo,Fuerte Olimpo,name,0.0,0.184,N,N
+PRY.018.002,Puerto Casado,Puerto Casado,name,0.262,0.002,Y,N
+PRY.018.003,Bahía Negra,Bahia Negra,name,0.0,0.0,N,N
+PRY.018.004,Carmelo Peralta,Carmelo Peralta,name,0.004,0.019,N,N
+VNM.001,Cao Bằng,Cao Bằng,name,0.039,0.005,N,N
+VNM.002,Điện Biên,Điện Biên,name,0.011,0.015,N,N
+VNM.003,Hà Nội,Hà Nội	,name,0.212,0.246,N,N
+VNM.004,Hà Tĩnh,Hà Tĩnh,name,0.018,0.006,N,N
+VNM.005,Lai Châu,Lai Châu,name,0.024,0.005,N,N
+VNM.006,Lạng Sơn,Lạng Sơn,name,0.029,0.107,N,N
+VNM.007,Nghệ An,Nghệ An,name,0.012,0.005,N,N
+VNM.008,Quảng Ninh,Quảng Ninh,name,0.046,0.156,N,N
+VNM.009,Sơn La,Sơn La,name,0.036,0.018,N,N
+VNM.010,Thanh Hóa,Thanh Hóa,name,0.004,0.046,N,N
+VNM.011,Huế,Thừa Thiên Huế,area,0.016,0.021,N,N
+VNM.012,An Giang,An Giang,name,0.031,0.638,Y,Y
+VNM.013,Bắc Ninh,Bắc Ninh,name,0.128,0.813,Y,Y
+VNM.014,Cà Mau,Cà Mau,name,0.037,0.297,Y,Y
+VNM.015,Cần Thơ,Cần Thơ,name,0.098,0.735,Y,N
+VNM.016,Đà Nẵng,Đà Nẵng,name,0.002,0.911,Y,N
+VNM.017,Đắk Lắk,Đắk Lắk,name,0.026,0.301,Y,N
+VNM.018,Đồng Nai,Đồng Nai,name,0.056,0.55,Y,N
+VNM.019,Đồng Tháp,Đồng Tháp,name,0.024,0.461,Y,N
+VNM.020,Gia Lai,Gia Lai,name,0.022,0.272,Y,Y
+VNM.021,Hải Phòng,Hải Phòng,name,0.268,0.665,Y,N
+VNM.022,Hưng Yên,Hưng Yên,name,0.252,0.725,Y,Y
+VNM.023,Khánh Hòa,Khánh Hòa,name,0.01,0.415,Y,Y
+VNM.024,Lâm Đồng,Lâm Đồng,name,0.013,0.603,Y,N
+VNM.025,Lào Cai,Lào Cai,name,0.008,0.511,Y,Y
+VNM.026,Ninh Bình,Ninh Bình,name,0.107,0.65,Y,Y
+VNM.027,Phú Thọ,Phú Thọ,name,0.086,0.64,Y,Y
+VNM.028,Quảng Ngãi,Quảng Ngãi,name,0.013,0.703,Y,Y
+VNM.029,Quảng Trị,Quảng Trị,name,0.019,0.619,Y,Y
+VNM.030,Tây Ninh,Tây Ninh,name,0.037,0.519,Y,Y
+VNM.031,Thái Nguyên,Thái Nguyên,name,0.089,0.622,Y,Y
+VNM.032,TP. Hồ Chí Minh,Ho Chi Minh,name,0.128,0.723,Y,N
+VNM.033,Tuyên Quang,Tuyên Quang,name,0.032,0.594,Y,Y
+VNM.034,Vĩnh Long,Vĩnh Long,name,0.051,0.752,Y,Y
