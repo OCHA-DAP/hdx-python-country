@@ -1176,3 +1176,45 @@ class TestAdminLevel:
         # no p-codes at all for the country, or no such parent: no check
         assert child._get_parent_pcodes(0, "COL") is None
         assert child._get_parent_pcodes(1, "AFG") is None
+
+    def test_pcode_length_several_readings(self):
+        rows = [
+            {
+                "Location": "ARM",
+                "Admin Level": level,
+                "P-Code": pcode,
+                "Legacy P-Code": legacy_pcode,
+                "Name": name,
+                "Parent P-Code": parent,
+            }
+            for level, pcode, legacy_pcode, name, parent in (
+                ("1", "ARM.001", "AM01", "Yerevan", "ARM"),
+                ("1", "ARM.002", "AM02", "Aragatsotn", "ARM"),
+                ("1", "ARM.010", "AM10", "Vayots Dzor", "ARM"),
+                ("2", "ARM.001.001", "AM011", "Yerevan", "ARM.001"),
+                ("2", "ARM.002.001", "AM021", "Ashtarak", "ARM.002"),
+                ("2", "ARM.010.001", "AM101", "Yeghegnadzor", "ARM.010"),
+                ("2", "ARM.010.002", "AM102", "Vayk", "ARM.010"),
+            )
+        ]
+        formats = [
+            {
+                "Location": "ARM",
+                "Country Length": "2",
+                "Admin 1 Length": "2",
+                "Admin 2 Length": "1",
+                "Admin 3 Length": "",
+            }
+        ]
+        adminone = AdminLevel(admin_level=1)
+        adminone.setup_from_iterable(rows)
+        admintwo = AdminLevel(admin_level=2)
+        admintwo.setup_from_iterable(rows)
+        for admin in (adminone, admintwo):
+            admin.load_legacy_pcode_formats_from_iterable(formats)
+        admintwo.set_parent_admins_from_adminlevels([adminone])
+        # AM011 (01, 01) or AM101 (010, 1)
+        assert admintwo.convert_admin_pcode_length("ARM", "AM0101") is None
+        # Only one reading is a known p-code
+        assert admintwo.convert_admin_pcode_length("ARM", "AM0201") == "ARM.002.001"
+        assert admintwo.convert_admin_pcode_length("ARM", "AM1001") == "ARM.010.001"

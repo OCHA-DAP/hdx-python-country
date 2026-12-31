@@ -672,6 +672,37 @@ class AdminLevel:
             f"{countryiso3}: Ambiguous p-code {pcode} could be {legacy_str} or {new_match} (new), not matched!"
         )
 
+    def _has_several_readings(
+        self, countryiso3: str, prefix: str, digits: str, pcode_format: list[int]
+    ) -> bool:
+        """Whether digits which are too long can be read as more than one known
+        legacy p-code depending on which part has an extra leading zero eg. in ARM
+        (1 digit admin 2s), 0101 is AM011 (01, 01) or AM101 (010, 1)."""
+        readings = [(prefix, digits)]
+        for admin_length in pcode_format[1 : self.admin_level + 1]:
+            next_readings = []
+            for start, rest in readings:
+                next_readings.append((start + rest[:admin_length], rest[admin_length:]))
+                if rest[:1] == "0":
+                    next_readings.append(
+                        (
+                            start + rest[1 : admin_length + 1],
+                            rest[admin_length + 1 :],
+                        )
+                    )
+            readings = next_readings
+        repair_index = self._get_repair_index()
+        total_length = sum(pcode_format[: self.admin_level + 1])
+        known = {
+            start
+            for start, rest in readings
+            if not rest
+            and len(start) == total_length
+            and start in repair_index.pcodes
+            and start in repair_index.parent_check.get(countryiso3, set())
+        }
+        return len(known) > 1
+
     def _repair_legacy_pcode_length(
         self, countryiso3: str, pcode: str
     ) -> _LegacyReading | None:
@@ -729,6 +760,10 @@ class AdminLevel:
                     new_pcode = "".join(pcode_parts)
                     break
             candidate = None
+            if admin_no < self.admin_level and self._has_several_readings(
+                countryiso3, pcode_parts[0], digits, pcode_format
+            ):
+                return None
             if len_new_pcode < total_length:
                 if admin_length > 2 and pos in zeroes:
                     candidate = f"0{pcode_part}"

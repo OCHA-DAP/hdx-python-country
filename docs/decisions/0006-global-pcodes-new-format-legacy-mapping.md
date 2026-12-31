@@ -124,4 +124,8 @@ Absheron-Khizi Economic Region and is now Baku).
   new codes; legacy parents are not translated.
 - Legacy codes with a swapped prefix that are also a new code without dots (1,449 at admin 2) need a
   parent or name to match.
+- Legacy codes with an extra zero that can be read as two known codes return no match, so the name can
+  be used instead. For example, ARM `AM0101` is `AM011` (Yerevan) or `AM101` (Yeghegnadzor).
+  Simulating an extra zero in one part of each admin 2 code changed 666 wrong and 666 right matches
+  of 40,542 to no match. Codes with a missing zero are not checked in this way.
 - Admin levels absent from the new file (eg. PRY admin 4) have no new codes to translate to.
