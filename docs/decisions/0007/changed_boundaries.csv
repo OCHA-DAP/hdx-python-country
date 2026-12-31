@@ -775,8 +775,8 @@ CAF.020.004,Bangui-Rapides,Bimbo,area,0.883,0.128,Y,N
 COD.001,Kinshasa,Kinshasa,name,0.054,0.008,N,N
 COD.001.001,Kinshasa,Kinshasa,name,0.083,0.021,N,N
 COD.002,Kongo-Central,Kongo-Central,name,0.001,0.01,N,N
-COD.002.001,Matadi,Matadi,name,0.003,0.784,Y,N
-COD.002.002,Boma,Boma,name,0.374,0.115,Y,N
+COD.002.001,Matadi,Matadi,name,0.003,0.784,Y,Y
+COD.002.002,Boma,Boma,name,0.374,0.115,Y,Y
 COD.002.003,Moanda,Moanda,name,0.075,0.034,N,N
 COD.002.004,Lukula,Lukula,name,0.06,0.059,N,N
 COD.002.005,Tshela,Tshela,name,0.037,0.056,N,N
@@ -794,9 +794,9 @@ COD.003.003,Kahemba,Kahemba,name,0.009,0.023,N,N
 COD.003.004,Kasongo-Lunda,Kasongo-Lunda,name,0.013,0.018,N,N
 COD.003.005,Popokabaka,Popokabaka,name,0.014,0.099,N,N
 COD.004,Kwilu,Kwilu,name,0.012,0.005,N,N
-COD.004.001,Bandundu,Bandundu,name,0.133,0.829,Y,N
+COD.004.001,Bandundu,Bandundu,name,0.133,0.829,Y,Y
 COD.004.002,Bagata,Bagata,name,0.132,0.022,N,N
-COD.004.003,Kikwit,Kikwit,name,0.039,0.631,Y,N
+COD.004.003,Kikwit,Kikwit,name,0.039,0.631,Y,Y
 COD.004.004,Bulungu,Bulungu,name,0.018,0.235,N,N
 COD.004.005,Idiofa,Idiofa,name,0.035,0.133,N,N
 COD.004.006,Gungu,Gungu,name,0.199,0.045,N,N
@@ -808,14 +808,14 @@ COD.005.003,Oshwe,Oshwe,name,0.05,0.096,N,N
 COD.005.004,Kutu,Kutu,name,0.188,0.115,N,N
 COD.005.005,Kwamouth,Kwamouth,name,0.025,0.023,N,N
 COD.005.006,Bolobo,Bolobo,name,0.025,0.108,N,N
-COD.005.007,Yumbi,Yumbi,name,0.079,0.456,Y,N
+COD.005.007,Yumbi,Yumbi,name,0.079,0.456,Y,Y
 COD.005.008,Mushie,Mushie,name,0.23,0.024,N,N
 COD.006,Equateur,Équateur,name,0.051,0.017,N,N
-COD.006.001,Mbandaka,Mbandaka,name,0.144,0.813,Y,N
+COD.006.001,Mbandaka,Mbandaka,name,0.144,0.813,Y,Y
 COD.006.002,Bikoro,Bikoro,name,0.219,0.087,N,N
 COD.006.003,Lukolela,Lukolela,name,0.088,0.129,N,N
 COD.006.004,Bomongo,Bomongo,name,0.199,0.043,N,N
-COD.006.005,Makanza,Makanza,name,0.125,0.285,Y,N
+COD.006.005,Makanza,Makanza,name,0.125,0.285,Y,Y
 COD.006.006,Basankusu,Basankusu,name,0.147,0.075,N,N
 COD.006.007,Bolomba,Bolomba,name,0.114,0.152,N,N
 COD.006.008,Ingende,Ingende,name,0.166,0.103,N,N
@@ -826,7 +826,7 @@ COD.007.003,Kungu,Kungu,name,0.029,0.042,N,N
 COD.007.004,Libenge,Libenge,name,0.051,0.006,N,N
 COD.007.005,Zongo,Zongo,name,0.059,0.199,N,N
 COD.008,Nord-Ubangi,Nord-Ubangi,name,0.017,0.027,N,N
-COD.008.001,Gbadolite,Gbadolite,name,0.009,0.38,Y,N
+COD.008.001,Gbadolite,Gbadolite,name,0.009,0.38,Y,Y
 COD.008.002,Mobayi-Mbongo,Mobayi-Mbongo,name,0.192,0.064,N,N
 COD.008.003,Yakoma,Yakoma,name,0.048,0.102,N,N
 COD.008.004,Businga,Businga,name,0.146,0.114,N,N
@@ -836,14 +836,14 @@ COD.009.001,Lisala,Lisala,name,0.079,0.026,N,N
 COD.009.002,Bumba,Bumba,name,0.009,0.098,N,N
 COD.009.003,Bongandanga,Bongandanga,name,0.051,0.098,N,N
 COD.010,Tshuapa,Tshuapa,name,0.038,0.017,N,N
-COD.010.001,Boende,Boende,name,0.083,0.334,Y,N
+COD.010.001,Boende,Boende,name,0.083,0.334,Y,Y
 COD.010.002,Befale,Befale,name,0.086,0.047,N,N
 COD.010.003,Djolu,Djolu,name,0.105,0.07,N,N
 COD.010.004,Ikela,Ikela,name,0.121,0.178,N,N
 COD.010.005,Bokungu,Bokungu,name,0.085,0.185,N,N
 COD.010.006,Monkoto,Monkoto,name,0.238,0.041,N,N
 COD.011,Tshopo,Tshopo,name,0.022,0.028,N,N
-COD.011.001,Kisangani,Kisangani,name,0.182,0.574,Y,N
+COD.011.001,Kisangani,Kisangani,name,0.182,0.574,Y,Y
 COD.011.002,Ubundu,Ubundu,name,0.173,0.058,N,N
 COD.011.003,Opala,Opala,name,0.14,0.111,N,N
 COD.011.004,Isangi,Isangi,name,0.102,0.129,N,N
@@ -872,14 +872,14 @@ COD.014.003,Djugu,Djugu,name,0.024,0.199,N,N
 COD.014.004,Mahagi,Mahagi,name,0.05,0.041,N,N
 COD.014.005,Aru,Aru,name,0.052,0.047,N,N
 COD.015,Nord-Kivu,North Kivu,name,0.033,0.01,N,N
-COD.015.001,Goma,Goma,name,0.063,0.502,Y,N
+COD.015.001,Goma,Goma,name,0.063,0.502,Y,Y
 COD.015.002,Nyiragongo,Nyiragongo,name,0.116,0.13,N,N
 COD.015.003,Masisi,Masisi,name,0.118,0.07,N,N
 COD.015.004,Walikale,Walikale,name,0.091,0.041,N,N
 COD.015.005,Lubero,Lubero,name,0.08,0.098,N,N
 COD.015.006,Oïcha,Oïcha,name,0.083,0.074,N,N
-COD.015.007,Beni,Beni,name,0.123,0.57,Y,N
-COD.015.008,Butembo,Butembo,name,0.264,0.029,Y,N
+COD.015.007,Beni,Beni,name,0.123,0.57,Y,Y
+COD.015.008,Butembo,Butembo,name,0.264,0.029,Y,Y
 COD.015.009,Rutshuru,Rutshuru,name,0.023,0.15,N,N
 COD.016,Sud-Kivu,South Kivu,area,0.007,0.006,N,N
 COD.016.001,Bukavu,Bukavu,name,0.174,0.036,N,N
@@ -887,12 +887,12 @@ COD.016.002,Kabare,Kabare,name,0.18,0.198,N,N
 COD.016.003,Shabunda,Shabunda,name,0.02,0.025,N,N
 COD.016.004,Kalehe,Kalehe,name,0.063,0.093,N,N
 COD.016.005,Idjwi,Idjwi,name,0.165,0.101,N,N
-COD.016.006,Walungu,Walungu,name,0.294,0.139,Y,N
+COD.016.006,Walungu,Walungu,name,0.294,0.139,Y,Y
 COD.016.007,Uvira,Uvira,name,0.05,0.055,N,N
 COD.016.008,Fizi,Fizi,name,0.028,0.039,N,N
 COD.016.009,Mwenga,Mwenga,name,0.061,0.037,N,N
 COD.017,Maniema,Maniema,name,0.029,0.029,N,N
-COD.017.001,Kindu,Kindu,name,0.17,0.784,Y,N
+COD.017.001,Kindu,Kindu,name,0.17,0.784,Y,Y
 COD.017.002,Kailo,Kailo,name,0.082,0.039,N,N
 COD.017.003,Punia,Punia,name,0.027,0.089,N,N
 COD.017.004,Lubutu,Lubutu,name,0.021,0.088,N,N
@@ -910,7 +910,7 @@ COD.018.006,Kasenga,Kasenga,name,0.036,0.055,N,N
 COD.018.007,Mitwaba,Mitwaba,name,0.034,0.072,N,N
 COD.018.008,Pweto,Pweto,name,0.065,0.039,N,N
 COD.019,Lualaba,Lualaba,name,0.031,0.016,N,N
-COD.019.001,Kolwezi,Kolwezi,name,0.742,0.684,Y,N
+COD.019.001,Kolwezi,Kolwezi,name,0.742,0.684,Y,Y
 COD.019.002,Mutshatsha,Mutshatsha,name,0.064,0.106,N,N
 COD.019.003,Lubudi,Lubudi,name,0.176,0.098,N,N
 COD.019.004,Dilolo,Dilolo,name,0.015,0.034,N,N
@@ -931,7 +931,7 @@ COD.021.005,Kongolo,Kongolo,name,0.067,0.034,N,N
 COD.021.006,Nyunzu,Nyunzu,name,0.066,0.083,N,N
 COD.022,Lomami,Lomami,name,0.032,0.044,N,N
 COD.022.001,Kabinda,Kabinda,name,0.054,0.112,N,N
-COD.022.002,Mwene-Ditu,Mwene-Ditu,name,0.142,0.772,Y,N
+COD.022.002,Mwene-Ditu,Mwene-Ditu,name,0.142,0.772,Y,Y
 COD.022.003,Luilu,Luilu,name,0.064,0.069,N,N
 COD.022.004,Kamiji,Kamiji,name,0.054,0.14,N,N
 COD.022.005,Ngandajika,Ngandajika,name,0.064,0.043,N,N
@@ -941,17 +941,17 @@ COD.023.001,Mbuji-Mayi,Mbuji-Mayi,name,0.065,0.23,N,N
 COD.023.002,Tshilenge,Tshilenge,name,0.044,0.034,N,N
 COD.023.003,Miabi,Miabi,name,0.035,0.135,N,N
 COD.023.004,Kabeya-Kamwanga,Kabeya-Kamwanga,name,0.065,0.18,N,N
-COD.023.005,Lupatapata,Lupatapata,name,0.284,0.064,Y,N
+COD.023.005,Lupatapata,Lupatapata,name,0.284,0.064,Y,Y
 COD.023.006,Katanda,Katanda,name,0.228,0.032,N,N
 COD.024,Sankuru,Sankuru,name,0.022,0.035,N,N
-COD.024.001,Lusambo,Lusambo,name,0.047,0.342,Y,N
-COD.024.002,Lodja,Lodja,name,0.41,0.267,Y,N
+COD.024.001,Lusambo,Lusambo,name,0.047,0.342,Y,Y
+COD.024.002,Lodja,Lodja,name,0.41,0.267,Y,Y
 COD.024.003,Kole,Kole,name,0.153,0.07,N,N
 COD.024.004,Lomela,Lomela,name,0.093,0.062,N,N
-COD.024.005,Katako Kombe,Katako-Kombe,name,0.271,0.102,Y,N
-COD.024.006,Lubefu,Lubefu,name,0.109,0.286,Y,N
+COD.024.005,Katako Kombe,Katako-Kombe,name,0.271,0.102,Y,Y
+COD.024.006,Lubefu,Lubefu,name,0.109,0.286,Y,Y
 COD.025,Kasaï-Central,Kasai-Oriental,name,0.994,0.999,Y,N
-COD.025.001,Kananga,Kananga,name,0.021,0.51,Y,N
+COD.025.001,Kananga,Kananga,name,0.021,0.51,Y,Y
 COD.025.002,Dibaya,Dibaya,name,0.074,0.05,N,N
 COD.025.003,Luiza,Luiza,name,0.032,0.024,N,N
 COD.025.004,Kazumba,Kazumba,name,0.044,0.013,N,N
