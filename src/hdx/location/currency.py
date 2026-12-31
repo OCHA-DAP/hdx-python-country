@@ -386,7 +386,7 @@ class Currency:
             return fx_rate
         timestamp1 = None
         timestamp2 = None
-        for ts in currency_data:
+        for ts in sorted(currency_data):
             if timestamp > ts:
                 timestamp1 = ts
             else:

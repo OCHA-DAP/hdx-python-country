@@ -246,6 +246,35 @@ class TestCurrency:
         # 0.761817697025102 + (0.776276975624903 - 0.761817697025102) * (1582156800-1580428800) / (1582934400 - 1580428800)
         assert Currency.get_historic_rate("gbp", date) == 0.7717896133008268
 
+    def test_secondary_historic_rates_not_in_date_order(
+        self, reset_currency, retrievers
+    ):
+        # The IMF file is grouped by country, so for a currency shared by
+        # several countries, the dates of a country whose rates start late can
+        # come before earlier dates from the next country
+        dates = ("2020-10-31", "2020-11-30", "2001-01-31", "2001-02-28")
+        rates = (0.85, 0.83, 1.06, 1.08)
+        Currency.setup(
+            retriever=retrievers[1],
+            primary_rates_url="",
+            secondary_rates_url="fail",
+            secondary_historic_url=None,
+            secondary_historic_rates={
+                "EUR": {
+                    get_int_timestamp(parse_date(date)): rate
+                    for date, rate in zip(dates, rates)
+                }
+            },
+        )
+        for date, expected in (
+            ("2000-12-31", 1.06),
+            ("2001-02-14", 1.07),
+            ("2020-11-15", 0.84),
+            ("2020-12-31", 0.83),
+        ):
+            rate = Currency.get_historic_rate("EUR", parse_date(date))
+            assert rate == pytest.approx(expected)
+
     def test_broken_rates_no_secondary(self, reset_currency, retrievers):
         Currency._no_historic = False
         Currency.setup(secondary_historic_url="fail")
